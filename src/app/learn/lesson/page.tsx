@@ -9,6 +9,9 @@ import { useLearnData, useLearnProgress, useNow, useUsableTopics } from '../../.
 import { LearnFrame, LoadingOrError, StatusChip, useLearnSplit } from '../../../components/learn/LearnChrome';
 import LearnCheck from '../../../components/learn/LearnCheck';
 import ScripturePassage from '../../../components/learn/ScripturePassage';
+import { FamilyIntro, FamilyTogether } from '../../../components/learn/FamilySession';
+import ListenWholeLesson from '../../../components/learn/ListenWholeLesson';
+import PerfectScore from '../../../components/learn/PerfectScore';
 import { BODY_FS, fs } from '../../../lib/learn/textScale';
 
 const sectionStyle = {
@@ -100,9 +103,12 @@ function LessonScreen() {
 
   if (mode === 'result' && result) {
     const passed = isPassingCheck(result.correct, result.total);
+    // Family lessons: a small celebration for a perfect score (children will often answer).
+    const perfect = !!lesson.family && result.total > 0 && result.correct === result.total;
     return (
       <LearnFrame back={back} preview={data.preview} aside={aside}>
         <h1 ref={titleRef} tabIndex={-1} className="learn-h1" style={{ marginTop: 0, outline: 'none' }}>{lesson.title}</h1>
+        {perfect && <PerfectScore total={result.total} />}
         <div role="status" style={{ ...sectionStyle, marginTop: 8 }}>
           <div style={{ fontSize: fs(18), fontWeight: 800 }}>
             {result.correct} of {result.total} correct
@@ -147,6 +153,9 @@ function LessonScreen() {
       </div>
       <h1 ref={titleRef} tabIndex={-1} className="learn-h1" style={{ marginTop: 4, marginBottom: 0, outline: 'none' }}>{lesson.title}</h1>
 
+      {lesson.family && <ListenWholeLesson lesson={lesson} />}
+      {lesson.family && <FamilyIntro family={lesson.family} />}
+
       {!split && scripture}
 
       <section style={sectionStyle} aria-label="Explanation">
@@ -165,6 +174,8 @@ function LessonScreen() {
           <p style={{ marginBottom: 0, lineHeight: 1.55, fontSize: BODY_FS }}>{lesson.deeper.text}</p>
         </details>
       )}
+
+      {lesson.family && <FamilyTogether family={lesson.family} />}
 
       {lesson.reflectPrompt && (
         <section style={sectionStyle} aria-label="Reflect">

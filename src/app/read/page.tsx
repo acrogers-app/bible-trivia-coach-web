@@ -9,6 +9,7 @@ import { apiUrl } from '../../lib/apiBase';
 import { chapterCount, verseCount } from '../../lib/bibleStructure';
 import { useDuoSplit } from '../../lib/duoLayout';
 import DuoSplit from '../../components/duo/DuoSplit';
+import { nativeSpeak, nativeStop, nativeTtsAvailable, pickNativeVoice, type NativeVoice } from '../../lib/nativeTts';
 
 type VerseLine = { chapter: number; verse: number; text: string };
 
@@ -268,20 +269,33 @@ export default function ReadPage() {
     try { a.load(); } catch {}
   }
 
+  // iOS app: read with the native engine, which can use downloaded Premium/Enhanced voices.
+  // It has no word-by-word events or pause, so it highlights by verse and resumes at the verse.
+  const native = nativeTtsAvailable();
+  const nativeVoiceRef = useRef<NativeVoice | null | undefined>(undefined);
+
   function stop() {
     runIdRef.current++;
     stopAudio();
-    try { window.speechSynthesis?.cancel(); } catch {}
+    nativeVoiceRef.current = undefined; // re-read the Settings voice on the next Listen
+    if (native) void nativeStop();
+    else { try { window.speechSynthesis?.cancel(); } catch {} }
     setTtsState('idle'); setActiveIdx(null); setActiveChar(null); setBoundarySupported(true);
   }
 
   function pause() {
+    if (native && !recordedUrls) { runIdRef.current++; void nativeStop(); setTtsState('paused'); return; }
     if (recordedUrls) { try { audioRef.current?.pause(); } catch {} }
     else { try { window.speechSynthesis?.pause(); } catch {} }
     setTtsState('paused');
   }
 
   function resume() {
+    if (native && !recordedUrls) {
+      runIdRef.current++;
+      speakVerse(activeIdx ?? 0, runIdRef.current);
+      return;
+    }
     if (recordedUrls) { audioRef.current?.play().catch(() => stop()); }
     else { try { window.speechSynthesis?.resume(); } catch {} }
     setTtsState('speaking');
@@ -292,6 +306,23 @@ export default function ReadPage() {
     if (i >= lines.length) { setTtsState('idle'); setActiveIdx(null); setActiveChar(null); return; }
     const line = lines[i];
     setActiveIdx(i); setSel({ lines, idx: i }); setActiveChar(0); setTtsState('speaking');
+    if (native) {
+      setActiveChar(null); setBoundarySupported(false);
+      void (async () => {
+        if (nativeVoiceRef.current === undefined) {
+          nativeVoiceRef.current = await pickNativeVoice(settings).catch(() => null);
+        }
+        if (runIdRef.current !== runId) return;
+        try {
+          await nativeSpeak(line.text, nativeVoiceRef.current ?? null, settings.readerRate);
+        } catch {
+          if (runIdRef.current === runId) setTtsState('idle');
+          return;
+        }
+        if (runIdRef.current === runId) speakVerse(i + 1, runId);
+      })();
+      return;
+    }
     const u = new SpeechSynthesisUtterance(line.text);
     u.lang = settings.readerLang || 'en-US';
     u.rate = settings.readerRate;

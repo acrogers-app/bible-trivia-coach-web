@@ -11,20 +11,21 @@ import React, {
   useSyncExternalStore,
 } from 'react';
 import {
-  getTodayCoachTip,
   getQuizSummaryLine,
   getDailyChallengeNudgeLine,
 } from '@/lib/coachVoice';
 import BottomNav from '../../components/BottomNav';
+import ReadingControlsBar from '../../components/ReadingControlsBar';
 import { sendQuizAnalytics, makeSessionId } from '../../lib/analytics';
 import { apiUrl } from '../../lib/apiBase';
 import { hapticTap } from '../../lib/haptics';
 import { loadSettings } from '../../lib/appSettings';
 import { getTodayKey, updateStreakForToday, getStreakInfo } from '../../lib/streakUtils';
 import { stopSpeech } from '../../lib/speech';
-import { useIsPro } from '../../lib/pro';
 import { usePurchasesAvailable } from '../../lib/iap';
 import LearnCard from '../../components/learn/LearnCard';
+import { useLearnData, useUsableTopics } from '../../lib/learn/useLearn';
+import FamilyLessonsLink from '../../components/learn/FamilyLessonsLink';
 import {
   APP_VERSION,
   VERSION_SEEN_KEY,
@@ -46,6 +47,7 @@ import {
   type PathKey,
 } from '../../lib/gameFx';
 import { useDuoSplit } from '../../lib/duoLayout';
+import { nativeReadLines, nativeStop, nativeTtsAvailable } from '../../lib/nativeTts';
 import DuoSplit from '../../components/duo/DuoSplit';
 
 // btc:voice-helpers
@@ -1827,6 +1829,8 @@ export default function PlayPage() {
         {!loading && !error && screen.name === 'reading' && (
           <DailyReadingScreen
             day={screen.day}
+            plan={plan}
+            onOpenReadingForDay={(day) => setScreen({ name: 'reading', day })}
             onBack={() => setScreen({ name: 'home' })}
             onStartQuiz={() => startReadingQuiz(screen.day)}
           />
@@ -2055,12 +2059,10 @@ function HomeScreen(props: {
   const medCount = availableCount(pack, 'medium', 'scripture');
   const hardCount = availableCount(pack, 'hard', 'scripture');
   const mixedCount = availableCount(pack, 'mixed', 'scripture');
-  const coachTip = getTodayCoachTip();
+  const hasLessons = useUsableTopics(useLearnData().data).length > 0;
+  const [moreQuizzes, setMoreQuizzes] = useState(false);
   const dailyNudgeText = getDailyChallengeNudgeLine();
-  const pro = useIsPro();
   const duo = useDuoSplit();
-  // Android free-tier build: hide Pro upsells when no purchase path exists.
-  const purchasable = usePurchasesAvailable();
 
   const [streakInfo] = useState(() => getStreakInfo());
   const streak = streakInfo.current > 0 ? streakInfo.current : null;
@@ -2226,28 +2228,7 @@ function HomeScreen(props: {
                     Change
                   </button>
                 </>
-              ) : (
-                <button
-                  type="button"
-                  onClick={handleEditName}
-                  style={{
-                    marginTop: 2,
-                    borderRadius: 12,
-                    border: '1px solid var(--btc-border-strong)',
-                    background: 'var(--btc-elevated)',
-                    color: 'var(--btc-text-subtle)',
-                    cursor: 'pointer',
-                    fontSize: 14,
-                    padding: '12px 16px',
-                    minHeight: 44,
-                    width: '100%',
-                    maxWidth: 320,
-                    textAlign: 'left',
-                  }}
-                >
-                  Tap here to add your name
-                </button>
-              )}
+              ) : null}
             </div>
             {level != null && (
               <div
@@ -2307,39 +2288,39 @@ function HomeScreen(props: {
             borderLeft: '4px solid var(--btc-accent)',
             boxShadow: 'var(--btc-shadow)',
             background: 'var(--btc-hero-grad)',
-            display: 'flex',
-            alignItems: 'center',
-            gap: 14,
-            flexWrap: 'wrap',
           }}
         >
-          <Image
-            src="/bsc2.png"
-            alt="Bible Study Coach"
-            width={104}
-            height={104}
-            priority
-            style={{
-              width: 104,
-              height: 104,
-              borderRadius: 16,
-              flexShrink: 0,
-            }}
-          />
-          <div style={{ flex: 1, minWidth: 200 }}>
-            <div style={{ fontWeight: 800, fontSize: 17, color: 'var(--btc-ink)' }}>
-              ⚡ Daily Challenge
-              {dailyChallengeCompletedToday && <span> ✅</span>}
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 12 }}>
+            <Image
+              src="/bsc2.png"
+              alt="Bible Study Coach"
+              width={56}
+              height={56}
+              priority
+              style={{
+                width: 56,
+                height: 56,
+                borderRadius: 12,
+                flexShrink: 0,
+              }}
+            />
+            <div style={{ flex: 1, minWidth: 0 }}>
+              <div style={{ fontWeight: 800, fontSize: 17, color: 'var(--btc-ink)' }}>
+                ⚡ Daily Challenge
+                {dailyChallengeCompletedToday && <span> ✅</span>}
+              </div>
+              <p
+                className="btc-text-muted"
+                style={{ margin: '2px 0 0', fontSize: 13 }}
+              >
+                {dailyChallengeCompletedToday
+                  ? 'Done for today — well planted! Fresh questions tomorrow.'
+                  : dailyNudgeText ||
+                    'Today’s 5-question challenge is ready—just a few minutes in God’s Word.'}
+              </p>
             </div>
-            <p
-              className="btc-text-muted"
-              style={{ margin: '4px 0 10px', fontSize: 13 }}
-            >
-              {dailyChallengeCompletedToday
-                ? 'Done for today — well planted! Fresh questions tomorrow.'
-                : dailyNudgeText ||
-                  'Today’s 5-question challenge is ready—just a few minutes in God’s Word.'}
-            </p>
+          </div>
+          <div>
             {!dailyChallengeCompletedToday ? (
               <button
                 type="button"
@@ -2404,11 +2385,11 @@ function HomeScreen(props: {
         )}
       </section>
 
-      <Section title="Today" tint="var(--btc-section-tint)">
+      <Section title="Today">
         {today && (
           <Row
             title={`${readingDoneToday ? '✓ ' : ''}Daily Reading: ${today.title}`}
-            subtitle={`${today.start} – ${today.end}`}
+            subtitle={`${today.start} – ${today.end} · read or listen`}
             onClick={props.onOpenDailyReading}
           />
         )}
@@ -2418,32 +2399,6 @@ function HomeScreen(props: {
             subtitle="Short 3‑question quiz on this verse"
             onClick={props.onStartVerseQuiz}
           />
-        )}
-        {props.plan && (
-          <DayPickerRow
-            plan={props.plan}
-            onOpenReadingForDay={props.onOpenReadingForDay}
-          />
-        )}
-
-        {/* btc:read-listen-today-rows-v2 */}
-        {today && (
-          <>
-            <Row
-              title="Read today"
-              subtitle="Open today's passage in the Reader"
-              onClick={() => {
-                router.push(`/read?start=${encodeURIComponent(today.start)}&end=${encodeURIComponent(today.end)}`);
-              }}
-            />
-            <Row
-              title="Listen now"
-              subtitle="Read aloud with follow‑along highlighting"
-              onClick={() => {
-                router.push(`/read?start=${encodeURIComponent(today.start)}&end=${encodeURIComponent(today.end)}&autoplay=1`);
-              }}
-            />
-          </>
         )}
 
       </Section>
@@ -2459,6 +2414,9 @@ function HomeScreen(props: {
             gap: 10,
           }}
         >
+          {/* Learn takes the first tile when lessons exist (the Daily Challenge card above
+              already starts today's challenge); otherwise the Daily Challenge tile stays. */}
+          {hasLessons ? <LearnCard /> : (<>
           {/* ⚡ Daily Challenge */}
           <button
             type="button"
@@ -2484,6 +2442,7 @@ function HomeScreen(props: {
               5-question Scripture quiz
             </div>
           </button>
+          </>)}
 
           <button
             type="button"
@@ -2507,6 +2466,20 @@ function HomeScreen(props: {
             <div className="btc-text-muted" style={{ marginTop:4, fontSize:12 }}>Take turns, shared score</div>
           </button>
 
+          <button
+            type="button"
+            aria-expanded={moreQuizzes}
+            onClick={() => setMoreQuizzes((o) => !o)}
+            style={{ textAlign:'left', padding:14, borderRadius:16, cursor:'pointer',
+              border: moreQuizzes ? '1.5px solid var(--btc-accent)' : '1px solid var(--btc-border)',
+              background:'var(--btc-surface)', color:'var(--btc-ink)', minHeight:90 }}
+          >
+            <div style={{ fontSize:24, marginBottom:4 }}>🧩</div>
+            <div style={{ fontWeight:800 }}>More quizzes {moreQuizzes ? '▴' : '▾'}</div>
+            <div className="btc-text-muted" style={{ marginTop:4, fontSize:12 }}>By book, history, levels</div>
+          </button>
+
+          {moreQuizzes && (<>
           <button
             type="button"
             onClick={props.onOpenBookPicker}
@@ -2539,86 +2512,13 @@ function HomeScreen(props: {
             <div style={{ fontWeight:800 }}>Levels</div>
             <div className="btc-text-muted" style={{ marginTop:4, fontSize:12 }}>Easy / Medium / Hard / Mixed</div>
           </button>
+          </>)}
         </div>
-
-        {/* ── Learn: guided topic lessons (hidden until reviewed lessons exist) ── */}
-        <LearnCard />
 
         {/* ── Your Path: difficulty progression (device-local) ───── */}
         <PathSection onStartPathQuiz={props.onStartPathQuiz} />
 
-        {/* ── Bible Study Coach Pro: upsell for free users, thank-you once
-            unlocked. Entitlement via useIsPro (localStorage + cookie,
-            set only after server-side Stripe verification). Hidden entirely
-            when no purchase path exists (Android free-tier build). ─ */}
-        {(pro || purchasable) && (
-        <div
-          style={{
-            marginTop: 14,
-            padding: 14,
-            borderRadius: 16,
-            border: '1px solid var(--btc-accent-border)',
-            background: 'var(--btc-accent-soft)',
-          }}
-        >
-          {pro ? (
-            <>
-              <div style={{ fontWeight: 800, color: 'var(--btc-accent-deep)' }}>
-                ✨ Bible Study Coach Pro — unlocked
-              </div>
-              <div className="btc-text-muted" style={{ marginTop: 4, fontSize: 12 }}>
-                Unlimited challenges, every difficulty level, and family game
-                history are yours. Thank you for supporting Bible Study Coach!
-              </div>
-            </>
-          ) : (
-            <>
-              <div style={{ fontWeight: 800, color: 'var(--btc-accent-deep)' }}>🔒 Bible Study Coach Pro</div>
-              <div
-                className="btc-text-muted"
-                style={{ marginTop: 4, fontSize: 12 }}
-              >
-                Unlock unlimited challenges, all difficulty levels, family game
-                history, and more.
-              </div>
-              <Link
-                href="/pricing"
-                style={{
-                  display: 'inline-block',
-                  marginTop: 10,
-                  padding: '8px 14px',
-                  borderRadius: 10,
-                  background: 'var(--btc-accent-deep)',
-                  color: 'var(--btc-on-accent-deep)',
-                  fontWeight: 700,
-                  fontSize: 12,
-                  textDecoration: 'none',
-                }}
-              >
-                Unlock Pro →
-              </Link>
-            </>
-          )}
-        </div>
-        )}
 
-        {/* ── Coach's tip (collapsible) ──────────────────────────── */}
-        <details style={{ marginTop:14, borderRadius:14, overflow:'hidden',
-          border:'1.5px solid var(--btc-tip-border)', background:'var(--btc-tip-bg)',
-          color:'var(--btc-tip-ink)' }}
-        >
-          <summary style={{ cursor:'pointer', padding:'10px 14px',
-            fontWeight:800, listStyle:'none', display:'flex',
-            alignItems:'center', gap:8 }}
-          >
-            <span>💡</span>
-            <span>Coach&apos;s tip</span>
-          </summary>
-          <div style={{ padding:'8px 14px 12px', fontSize:13, lineHeight:1.55,
-            fontWeight:500, color:'var(--btc-tip-text)' }}>
-            {coachTip}
-          </div>
-        </details>
 
       </div>
       </>}
@@ -2640,10 +2540,47 @@ function PathSection(props: { onStartPathQuiz: (key: PathKey) => void }) {
     () => null,
   );
   const progress = useMemo(() => parsePathProgress(rawProgress), [rawProgress]);
+  const [open, setOpen] = useState(false);
+  // The path to play next: the first unlocked one not yet completed (else the last).
+  const current =
+    PATHS.find((p) => isPathUnlocked(p.key, progress) && !progress[p.key]?.completed) ??
+    PATHS[PATHS.length - 1];
+  const doneCount = PATHS.filter((p) => progress[p.key]?.completed).length;
 
   return (
     <div style={{ marginTop: 14 }}>
-      <div style={{ fontWeight: 800, marginBottom: 8 }}>🗺️ Your Path</div>
+      <div
+        style={{
+          display: 'flex', alignItems: 'center', gap: 12, padding: 14, borderRadius: 16,
+          border: '1px solid var(--btc-border)', background: 'var(--btc-surface)', color: 'var(--btc-ink)',
+        }}
+      >
+        <div aria-hidden="true" style={{ fontSize: 24 }}>🗺️</div>
+        <div style={{ flex: 1, minWidth: 0 }}>
+          <div style={{ fontWeight: 800 }}>Your Path: {current.label}</div>
+          <div className="btc-text-muted" style={{ marginTop: 2, fontSize: 12 }}>
+            {doneCount} of {PATHS.length} complete ·{' '}
+            <button
+              type="button"
+              aria-expanded={open}
+              onClick={() => setOpen((o) => !o)}
+              style={{ border: 'none', background: 'none', padding: 0, font: 'inherit', color: 'var(--btc-accent)', cursor: 'pointer', minHeight: 32 }}
+            >
+              {open ? 'Hide levels ▴' : 'All levels ▾'}
+            </button>
+          </div>
+        </div>
+        <button
+          type="button"
+          className="btc-btn"
+          onClick={() => props.onStartPathQuiz(current.key)}
+          style={{ minHeight: 44, padding: '0 16px', fontSize: 15, borderRadius: 22 }}
+        >
+          Play
+        </button>
+      </div>
+      {open && (<>
+      <div style={{ marginTop: 10 }} />
       <div
         style={{
           display: 'grid',
@@ -2703,6 +2640,7 @@ function PathSection(props: { onStartPathQuiz: (key: PathKey) => void }) {
       <div className="btc-text-muted" style={{ marginTop: 6, fontSize: 12 }}>
         Score 70% or better to complete a path and unlock the next.
       </div>
+      </>)}
     </div>
   );
 }
@@ -2772,17 +2710,14 @@ function DayPickerRow(props: {
 
 function Section(props: {
   title: string;
-  tint: string;
   children: React.ReactNode;
 }) {
   return (
     <section
       style={{
+        // No side padding or tint box, so the rows line up with the cards above and below.
         marginTop: 24,
         marginBottom: 6,
-        padding: 16,
-        borderRadius: 16,
-        backgroundColor: props.tint,
       }}
     >
       <h2
@@ -2861,6 +2796,8 @@ function DisabledRow(props: { title: string }) {
 
 function DailyReadingScreen(props: {
   day: ReadingDay;
+  plan?: { days: ReadingDay[] } | null;
+  onOpenReadingForDay?: (day: ReadingDay) => void;
   onBack: () => void;
   onStartQuiz: () => void;
 }) {
@@ -2877,6 +2814,10 @@ function DailyReadingScreen(props: {
   const [activeWordIdx, setActiveWordIdx] = useState<number | null>(null);
   const synthRef = useRef<SpeechSynthesis | null>(null);
   const verseRefs = useRef<(HTMLDivElement | null)[]>([]);
+  // iOS app: native engine (downloaded Premium voices such as Ava). No word events or pause
+  // there, so it highlights by verse and Resume restarts the current verse.
+  const native = nativeTtsAvailable();
+  const nativeRunRef = useRef(0);
 
   useEffect(() => {
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
@@ -2934,6 +2875,8 @@ function DailyReadingScreen(props: {
   }, [day.start, day.end]);
 
   function stopSpeaking() {
+    nativeRunRef.current++;
+    if (native) void nativeStop();
     const synth = synthRef.current;
     if (synth) synth.cancel();
     setIsSpeaking(false);
@@ -2942,7 +2885,36 @@ function DailyReadingScreen(props: {
     setActiveWordIdx(null);
   }
 
+  function readNative(from: number) {
+    const runId = ++nativeRunRef.current;
+    setIsSpeaking(true);
+    setIsPaused(false);
+    setActiveWordIdx(null);
+    void nativeReadLines(
+      lines.map((l) => l.text),
+      from,
+      loadSettings(),
+      () => nativeRunRef.current === runId,
+      (i) => setActiveVerseIdx(i),
+    ).then((done) => {
+      if (!done) return;
+      setIsSpeaking(false);
+      setActiveVerseIdx(null);
+    });
+  }
+
   function pauseOrResume() {
+    if (native) {
+      if (!isSpeaking) return;
+      if (!isPaused) {
+        nativeRunRef.current++;
+        void nativeStop();
+        setIsPaused(true);
+      } else {
+        readNative(activeVerseIdx ?? 0);
+      }
+      return;
+    }
     const synth = synthRef.current;
     if (!synth || !isSpeaking) return;
     if (!isPaused) {
@@ -2956,6 +2928,12 @@ function DailyReadingScreen(props: {
 
   function startSpeaking() {
     if (typeof window === 'undefined') return;
+    if (native) {
+      if (!lines.length) return;
+      void nativeStop();
+      readNative(0);
+      return;
+    }
     const synth = synthRef.current;
     if (!synth || !('SpeechSynthesisUtterance' in window)) return;
     if (!lines.length) return;
@@ -3086,6 +3064,10 @@ function DailyReadingScreen(props: {
                   marginBottom: 6,
                   fontSize: 15,
                   color: 'var(--btc-ink)',
+                  // Native voice: no word events, so the verse being read is highlighted.
+                  ...(native && activeVerseIdx === idx
+                    ? { backgroundColor: 'var(--btc-selected-bg)', borderRadius: 8, padding: '2px 6px', margin: '0 -6px 6px' }
+                    : {}),
                 }}
               >
                 <span
@@ -3133,47 +3115,23 @@ function DailyReadingScreen(props: {
           flexWrap: 'wrap',
         }}
       >
-        <div style={{ display: 'flex', gap: 8 }}>
-          <button
-            onClick={startSpeaking}
-            disabled={isSpeaking && !isPaused}
-            style={{
-              padding: '8px 14px',
-              borderRadius: 22,
-              border: '1px solid var(--btc-border)',
-              backgroundColor:
-                isSpeaking && !isPaused ? 'var(--btc-border)' : 'var(--btc-panel-bg)',
-              cursor: isSpeaking && !isPaused ? 'default' : 'pointer',
-            }}
-          >
-            Listen
-          </button>
-          <button
-            onClick={pauseOrResume}
-            disabled={!isSpeaking}
-            style={{
-              padding: '8px 14px',
-              borderRadius: 22,
-              border: '1px solid var(--btc-border)',
-              backgroundColor: 'var(--btc-panel-bg)',
-              cursor: !isSpeaking ? 'default' : 'pointer',
-            }}
-          >
-            {isPaused ? 'Resume' : 'Pause'}
-          </button>
-          <button
-            onClick={stopSpeaking}
-            style={{
-              padding: '8px 14px',
-              borderRadius: 22,
-              border: '1px solid var(--btc-border)',
-              backgroundColor: 'var(--btc-panel-bg)',
-              cursor: 'pointer',
-            }}
-          >
-            Stop
-          </button>
-        </div>
+        <button
+          type="button"
+          className="btc-btn btc-btn-secondary"
+          onClick={isSpeaking ? stopSpeaking : startSpeaking}
+          disabled={!lines.length}
+          style={{ minHeight: 44, padding: '0 16px', fontSize: 15, borderRadius: 22 }}
+        >
+          <span aria-hidden="true">{isSpeaking ? '■ ' : '▶ '}</span>{isSpeaking ? 'Stop' : 'Listen'}
+        </button>
+        {isSpeaking && (
+          <ReadingControlsBar
+            label={activeVerseIdx != null && lines[activeVerseIdx] ? `${day.start.replace(/\s+\d+:\d+$/, '')} ${lines[activeVerseIdx].chapter}:${lines[activeVerseIdx].verse}` : ''}
+            paused={isPaused}
+            onPauseResume={pauseOrResume}
+            onStop={stopSpeaking}
+          />
+        )}
 
         <button
           onClick={props.onStartQuiz}
@@ -3189,6 +3147,13 @@ function DailyReadingScreen(props: {
           Quiz on today&apos;s reading
         </button>
       </div>
+
+      {/* Read a different day of the plan (moved here from the Play home page). */}
+      {props.plan && props.onOpenReadingForDay && (
+        <div style={{ marginTop: 18 }}>
+          <DayPickerRow plan={props.plan} onOpenReadingForDay={props.onOpenReadingForDay} />
+        </div>
+      )}
     </div>
   );
 }
@@ -4112,6 +4077,7 @@ function FamilySetupScreen(props: {
         Choose Bible names and how many questions to play together. Nicknames
         only — everything stays on this device.
       </p>
+      <FamilyLessonsLink variant="setup" />
 
       <div
         style={{
@@ -4511,6 +4477,7 @@ function FamilyGameScreen(props: {
                 : `${topScore} correct ${topScore === 1 ? 'answer' : 'answers'} · ${totalQuestions} questions played together`}
             </p>
             <MiniLeaderboard entries={combined} />
+            <FamilyLessonsLink variant="winner" />
             <p
               style={{
                 marginTop: 12,
@@ -4594,6 +4561,10 @@ function PassageInline(props: {
   const [activeWordIdx, setActiveWordIdx] = useState<number | null>(null);
   const synthRef = useRef<SpeechSynthesis | null>(null);
   const verseRefs = useRef<(HTMLDivElement | null)[]>([]);
+  // iOS app: native engine (downloaded Premium voices such as Ava). No word events or pause
+  // there, so it highlights by verse and Resume restarts the current verse.
+  const native = nativeTtsAvailable();
+  const nativeRunRef = useRef(0);
 
   useEffect(() => {
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
@@ -4651,6 +4622,8 @@ function PassageInline(props: {
   }, [refStart, refEnd]);
 
   function stopSpeaking() {
+    nativeRunRef.current++;
+    if (native) void nativeStop();
     const synth = synthRef.current;
     if (synth) synth.cancel();
     setIsSpeaking(false);
@@ -4659,7 +4632,36 @@ function PassageInline(props: {
     setActiveWordIdx(null);
   }
 
+  function readNative(from: number) {
+    const runId = ++nativeRunRef.current;
+    setIsSpeaking(true);
+    setIsPaused(false);
+    setActiveWordIdx(null);
+    void nativeReadLines(
+      lines.map((l) => l.text),
+      from,
+      loadSettings(),
+      () => nativeRunRef.current === runId,
+      (i) => setActiveVerseIdx(i),
+    ).then((done) => {
+      if (!done) return;
+      setIsSpeaking(false);
+      setActiveVerseIdx(null);
+    });
+  }
+
   function pauseOrResume() {
+    if (native) {
+      if (!isSpeaking) return;
+      if (!isPaused) {
+        nativeRunRef.current++;
+        void nativeStop();
+        setIsPaused(true);
+      } else {
+        readNative(activeVerseIdx ?? 0);
+      }
+      return;
+    }
     const synth = synthRef.current;
     if (!synth || !isSpeaking) return;
     if (!isPaused) {
@@ -4673,6 +4675,12 @@ function PassageInline(props: {
 
   function startSpeaking() {
     if (typeof window === 'undefined') return;
+    if (native) {
+      if (!lines.length) return;
+      void nativeStop();
+      readNative(0);
+      return;
+    }
     const synth = synthRef.current;
     if (!synth || !('SpeechSynthesisUtterance' in window)) return;
     if (!lines.length) return;
@@ -4768,53 +4776,25 @@ function PassageInline(props: {
           <div style={{ fontSize: 12, color: 'var(--btc-text-subtle)' }}>
             {refStart} – {refEnd}
           </div>
-          {isSpeaking && !isPaused && (
-            <span className="tts-playing-indicator">🔊 Reading aloud…</span>
-          )}
         </div>
         <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
           <button
-            onClick={startSpeaking}
-            disabled={isSpeaking && !isPaused}
-            style={{
-              padding: '4px 10px',
-              borderRadius: 22,
-              border: '1px solid var(--btc-border)',
-              backgroundColor:
-                isSpeaking && !isPaused ? 'var(--btc-border)' : 'var(--btc-surface)',
-              cursor: isSpeaking && !isPaused ? 'default' : 'pointer',
-              fontSize: 12,
-            }}
+            type="button"
+            className="btc-btn btc-btn-secondary"
+            onClick={isSpeaking ? stopSpeaking : startSpeaking}
+            disabled={!lines.length}
+            style={{ minHeight: 44, padding: '0 14px', fontSize: 14, borderRadius: 22 }}
           >
-            Play
+            <span aria-hidden="true">{isSpeaking ? '■ ' : '▶ '}</span>{isSpeaking ? 'Stop' : 'Listen'}
           </button>
-          <button
-            onClick={pauseOrResume}
-            disabled={!isSpeaking}
-            style={{
-              padding: '4px 10px',
-              borderRadius: 22,
-              border: '1px solid var(--btc-border)',
-              backgroundColor: 'var(--btc-surface)',
-              cursor: !isSpeaking ? 'default' : 'pointer',
-              fontSize: 12,
-            }}
-          >
-            {isPaused ? 'Resume' : 'Pause'}
-          </button>
-          <button
-            onClick={stopSpeaking}
-            style={{
-              padding: '4px 10px',
-              borderRadius: 22,
-              border: '1px solid var(--btc-border)',
-              backgroundColor: 'var(--btc-surface)',
-              cursor: 'pointer',
-              fontSize: 12,
-            }}
-          >
-            Stop
-          </button>
+          {isSpeaking && (
+            <ReadingControlsBar
+              label={activeVerseIdx != null && lines[activeVerseIdx] ? `${refStart.replace(/\s+\d+:\d+$/, '')} ${lines[activeVerseIdx].chapter}:${lines[activeVerseIdx].verse}` : ''}
+              paused={isPaused}
+              onPauseResume={pauseOrResume}
+              onStop={stopSpeaking}
+            />
+          )}
           <button
             onClick={onClose}
             style={{
@@ -4858,7 +4838,12 @@ function PassageInline(props: {
                 ref={(el) => {
                   verseRefs.current[idx] = el;
                 }}
-                style={{ marginBottom: 4, fontSize: 13, color: 'var(--btc-ink)' }}
+                style={{
+                  marginBottom: 4, fontSize: 13, color: 'var(--btc-ink)',
+                  ...(native && activeVerseIdx === idx
+                    ? { backgroundColor: 'var(--btc-selected-bg)', borderRadius: 8, padding: '2px 6px', margin: '0 -6px 4px' }
+                    : {}),
+                }}
               >
                 <span
                   style={{

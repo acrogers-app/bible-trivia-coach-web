@@ -27,7 +27,82 @@ export interface LearnLesson {
   reflectPrompt?: string;
   /** Existing trivia question ids. The check uses the first CHECK_SIZE of them. */
   questionIds: string[];
+  /** Optional parent-and-child session. Never scored: it is separate from the check. */
+  family?: FamilySession;
   review: { status: ReviewStatus; /** The approver (internal record; never displayed). */ reviewer?: string; reviewedAt?: string };
+}
+
+/**
+ * A short parent-and-child session attached to a lesson. Everything here is talk and
+ * practice: none of it feeds the check, progress or any score.
+ */
+export interface FamilySession {
+  /** e.g. "About 6–11, with a parent". Guidance only, not a rule. */
+  ages: string;
+  /** e.g. "5–10 minutes". */
+  minutes: string;
+  /** Read by the parent before the passage. */
+  parentIntro: string;
+  /** Required: tells the child they can go to a trusted adult if something feels unsafe. */
+  safetyNote: string;
+  /** Open-ended talk-together questions (2–4). No right answers; never scored. */
+  discussion: string[];
+  activity: { title: string; intro: string; steps: string[]; followUp?: string };
+  /** Optional short prayer. */
+  prayer?: string;
+}
+
+export const FAMILY_DISCUSSION_MIN = 2;
+export const FAMILY_DISCUSSION_MAX = 4;
+
+/**
+ * Structural problems with a family session (empty = fine). Pure, so the validator
+ * and tests share the same rules.
+ */
+export function familySessionProblems(f: unknown): string[] {
+  const out: string[] = [];
+  const s = f as Partial<FamilySession> | null;
+  if (!s || typeof s !== 'object') return ['family must be an object'];
+  for (const k of ['ages', 'minutes', 'parentIntro', 'safetyNote'] as const) {
+    const v = s[k];
+    if (typeof v !== 'string' || !v.trim()) out.push(`family.${k} is required`);
+  }
+  if (typeof s.safetyNote === 'string' && !/trusted adult/i.test(s.safetyNote)) {
+    out.push('family.safetyNote must tell children they can ask a trusted adult for help');
+  }
+  const d = s.discussion;
+  if (!Array.isArray(d) || d.length < FAMILY_DISCUSSION_MIN || d.length > FAMILY_DISCUSSION_MAX
+    || d.some((q) => typeof q !== 'string' || !q.trim())) {
+    out.push(`family.discussion needs ${FAMILY_DISCUSSION_MIN}–${FAMILY_DISCUSSION_MAX} questions`);
+  }
+  const a = s.activity;
+  if (!a || typeof a.title !== 'string' || !a.title.trim() || typeof a.intro !== 'string' || !a.intro.trim()
+    || !Array.isArray(a.steps) || a.steps.length === 0 || a.steps.some((x) => typeof x !== 'string' || !x.trim())) {
+    out.push('family.activity needs a title, intro and at least one step');
+  }
+  if (s.prayer !== undefined && (typeof s.prayer !== 'string' || !s.prayer.trim())) {
+    out.push('family.prayer, when present, must be text');
+  }
+  return out;
+}
+
+/**
+ * Preview builds only: merges a draft fixture into the shipped topics. A fixture topic
+ * replaces the shipped topic with the same id; new topics are appended. Draft check
+ * questions carried by the fixture join the bank (shipped questions win on id clash).
+ */
+export function mergePreviewFixture<Q extends { id: string }>(
+  topics: LearnTopic[],
+  bank: Map<string, Q>,
+  fixture: { topics: LearnTopic[]; questions?: Q[] },
+): { topics: LearnTopic[]; bank: Map<string, Q> } {
+  const byId = new Map(fixture.topics.map((t) => [t.id, t]));
+  const merged = topics.map((t) => byId.get(t.id) ?? t);
+  const shippedIds = new Set(topics.map((t) => t.id));
+  for (const t of fixture.topics) if (!shippedIds.has(t.id)) merged.push(t);
+  const nextBank = new Map(bank);
+  for (const q of fixture.questions ?? []) if (!nextBank.has(q.id)) nextBank.set(q.id, q);
+  return { topics: merged, bank: nextBank };
 }
 
 export interface LearnTopic {

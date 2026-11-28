@@ -25,7 +25,7 @@ export function LearnFrame({
   children,
   aside,
 }: {
-  back: { href: string; label: string };
+  back?: { href: string; label: string } | null;
   preview: boolean;
   children: ReactNode;
   aside?: { label: string; content: ReactNode } | null;
@@ -43,9 +43,11 @@ export function LearnFrame({
           primaryLabel={aside?.label ?? 'Scripture'}
           secondaryLabel="Lesson"
           secondary={<>
+        {back && (
         <Link href={back.href} style={{ fontSize: fs(14), opacity: 0.75, textDecoration: 'none', color: 'inherit', display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>
           <span aria-hidden="true">‹&nbsp;</span>{back.label}
         </Link>
+        )}
         {preview && (
           <div
             role="note"

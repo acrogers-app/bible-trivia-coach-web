@@ -4,6 +4,11 @@
 // the next screen (the v1.2.0 "TTS keeps reading on Next" bug).
 
 export function stopSpeech() {
+  // iOS app: speech may be playing through the native engine (lib/nativeTts). Loaded lazily
+  // to avoid a circular import and to keep the plugin out of the static export.
+  if (typeof window !== 'undefined' && (window as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor?.isNativePlatform?.()) {
+    void import('./nativeTts').then((m) => (m.nativeTtsAvailable() ? m.nativeStop() : undefined)).catch(() => {});
+  }
   if (
     typeof window !== 'undefined' &&
     window.speechSynthesis &&
