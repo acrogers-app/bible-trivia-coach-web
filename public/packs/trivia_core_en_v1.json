@@ -3589,7 +3589,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What did Paul say was his hope for the Jewish people?",
+      "text": "In Acts 24:15, what hope toward God did Paul say his accusers also looked for?",
       "options": [
         "To become Roman citizens",
         "The resurrection of the dead",
@@ -3597,7 +3597,7 @@
         "To leave Jerusalem"
       ],
       "correctIndex": 1,
-      "explanation": "Paul spoke of his hope in the resurrection, which was a key part of his faith (Acts 24:15).",
+      "explanation": "Acts 24:15: having hope toward God, which these also themselves look for, that there will be a resurrection of the dead.",
       "refStart": "Acts 24:15",
       "refEnd": "Acts 24:16"
     },
@@ -8529,7 +8529,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Which part of the chapter describes the gathering after David was anointed king?",
+      "text": "Which part of 1 Chronicles 12 describes the armed men who came to Hebron to make David king?",
       "options": [
         "Verses 1-7",
         "Verses 16-22",
@@ -8537,7 +8537,7 @@
         "Verses 8-15"
       ],
       "correctIndex": 2,
-      "explanation": "Verses 23-40 describe how these armed men gathered to support David's reign after his anointing, illustrating unity and allegiance.",
+      "explanation": "1 Chronicles 12:23, 38: armed men came to David at Hebron to turn the kingdom of Saul to him and make David king over all Israel.",
       "refStart": "1 Chronicles 12:23",
       "refEnd": "1 Chronicles 12:40"
     },
@@ -21449,7 +21449,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was Saul's initial reaction when David played his harp?",
+      "text": "In 1 Samuel 19:9-10, what did Saul do while David was playing music?",
       "options": [
         "He rejoiced and praised David",
         "He fell asleep",
@@ -21457,7 +21457,7 @@
         "He dismissed him"
       ],
       "correctIndex": 2,
-      "explanation": "Saul’s spirit became disturbed, and he attempted to kill David with a spear while David played the harp (1 Samuel 19:9).",
+      "explanation": "1 Samuel 19:9-10: while David was playing music, Saul sought to pin David to the wall with the spear, but David slipped away.",
       "refStart": "1 Samuel 19:9",
       "refEnd": "1 Samuel 19:10"
     },
@@ -23872,7 +23872,7 @@
       "text": "What affliction did the Philistines experience after taking the Ark to their territory?",
       "options": [
         "Swelling tumors",
-        "A plague of mice",
+        "A plague of frogs",
         "Licking boils on skin",
         "Loss of crops"
       ],
@@ -46177,7 +46177,7 @@
         "Cyrus"
       ],
       "correctIndex": 0,
-      "explanation": "The chapter is written by King Nebuchadnezzar himself, recognizing his role in the events described. Verse 1 introduces him as the king of Babylon.",
+      "explanation": "Daniel 4 opens, 'Nebuchadnezzar the king, to all the peoples, nations, and languages, who dwell in all the earth' (Daniel 4:1).",
       "refStart": "Daniel 4:1",
       "refEnd": "Daniel 4:3"
     },
@@ -51352,12 +51352,12 @@
       "text": "What characterized Moses' relationship with God at the end of his life?",
       "options": [
         "He doubted God's plan",
-        "He spoke with God face to face",
+        "The LORD knew him face to face",
         "He was distant from God",
         "He received no more revelations"
       ],
       "correctIndex": 1,
-      "explanation": "Deuteronomy 34:10 notes that there was never a prophet in Israel like Moses, who spoke with God face to face, emphasizing the closeness of their relationship.",
+      "explanation": "'There has not arisen a prophet in Israel like Moses, whom the LORD knew face to face' (Deuteronomy 34:10).",
       "refStart": "Deuteronomy 34:10",
       "refEnd": "Deuteronomy 34:10"
     },
@@ -57905,9 +57905,9 @@
         "Quail and bitter herbs"
       ],
       "correctIndex": 0,
-      "explanation": "In Exodus 16:14-15, the Israelites found manna and quail in the desert after complaining about lack of food during their journey.",
+      "explanation": "In the evening quail came up and covered the camp, and in the morning the manna lay on the ground (Exodus 16:13-15).",
       "refStart": "Exodus 16:1",
-      "refEnd": "Exodus 16:10"
+      "refEnd": "Exodus 16:15"
     },
     {
       "id": "exodus-16-2",
@@ -58037,17 +58037,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Where did Moses say the manna came from?",
+      "text": "According to Exodus 16:4, from where did the LORD say he would rain bread for Israel?",
       "options": [
-        "Heaven",
+        "The sky",
         "The ground",
         "The land of Egypt",
         "The wilderness springs"
       ],
       "correctIndex": 0,
-      "explanation": "Moses explained that the manna was from heaven, sent by God to provide for their needs (Exodus 16:4).",
+      "explanation": "'Behold, I will rain bread from the sky for you' (Exodus 16:4).",
       "refStart": "Exodus 16:4",
-      "refEnd": "Exodus 16:10"
+      "refEnd": "Exodus 16:4"
     },
     {
       "id": "exodus-17-1",
@@ -58825,7 +58825,7 @@
         "It is the least important command"
       ],
       "correctIndex": 1,
-      "explanation": "Exodus 20:12 instructs to honor father and mother, with a promise that it may go well and you may live long in the land.",
+      "explanation": "'Honor your father and your mother, that your days may be long in the land which the LORD your God gives you' (Exodus 20:12).",
       "refStart": "Exodus 20:12",
       "refEnd": "Exodus 20:12"
     },
@@ -84137,17 +84137,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to Hosea 14:6, what will Israel's roots and branches do when restored?",
+      "text": "According to Hosea 14:6, what will Israel's branches do when restored?",
       "options": [
-        "Send forth new shoots and bear fruit",
-        "Remain barren and wither away",
-        "Disappear into obscurity",
-        "Remain unchanged"
+        "Spread, with beauty like the olive tree",
+        "Wither and be burned",
+        "Be cut off by the enemy",
+        "Be carried away to Assyria"
       ],
       "correctIndex": 0,
-      "explanation": "Hosea 14:6 likens Israel's restoration to a tree with fruitful roots and branches, symbolizing renewal and vitality in their relationship with God.",
+      "explanation": "\"His branches will spread, and his beauty will be like the olive tree, and his fragrance like Lebanon\" (Hosea 14:6).",
       "refStart": "Hosea 14:6",
-      "refEnd": "Hosea 14:8"
+      "refEnd": "Hosea 14:6"
     },
     {
       "id": "hosea-14-6",
@@ -91965,7 +91965,7 @@
         "He hides His plans from everyone"
       ],
       "correctIndex": 0,
-      "explanation": "Isaiah 48:6 highlights God's declaration that He reveals new and previous things, emphasizing His openness and sovereignty in disclosure.",
+      "explanation": "Isaiah 48:6: 'I have shown you new things from this time, even hidden things, which you have not known.'",
       "refStart": "Isaiah 48:5",
       "refEnd": "Isaiah 48:7"
     },
@@ -101940,12 +101940,12 @@
       "text": "What consequence did Jeremiah warn about if the people decided to go to Egypt?",
       "options": [
         "Their enemies would capture them",
-        "They would experience famine",
+        "They would grow rich in Egypt",
         "They would die by the sword or famine",
         "They would be protected from all harm"
       ],
       "correctIndex": 2,
-      "explanation": "Jeremiah warned that going to Egypt would lead to death by sword or famine, as part of God's punishment for disobedience (verses 13–22).",
+      "explanation": "Jeremiah 42:22: 'you will die by the sword, by the famine, and by the pestilence in the place where you desire to go to live.'",
       "refStart": "Jeremiah 42:19",
       "refEnd": "Jeremiah 42:22"
     },
@@ -103545,7 +103545,7 @@
         "He fled to Egypt"
       ],
       "correctIndex": 1,
-      "explanation": "Zedekiah attempted to escape by night but was caught near Jericho, as described in Jeremiah 52:7.",
+      "explanation": "Jeremiah 52:7-8: the men of war fled the city by night, but the Chaldeans pursued and overtook Zedekiah in the plains of Jericho.",
       "refStart": "Jeremiah 52:7",
       "refEnd": "Jeremiah 52:8"
     },
@@ -124459,13 +124459,13 @@
       "sources": [],
       "text": "How does Leviticus 17 describe the attitude toward the blood of sacrifices?",
       "options": [
-        "It should be poured out on the altar",
+        "It is given on the altar to make atonement",
         "It should be consumed by the priests",
         "It should be stored for future use",
         "It is to be spilled on the ground outside"
       ],
       "correctIndex": 0,
-      "explanation": "Leviticus notes that the blood of sacrifices is to be poured out on the altar to make atonement, signifying its sacred role (v. 11).",
+      "explanation": "'I have given it to you on the altar to make atonement for your souls; for it is the blood that makes atonement by reason of the life' (Leviticus 17:11).",
       "refStart": "Leviticus 17:10",
       "refEnd": "Leviticus 17:14"
     },
@@ -124937,7 +124937,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "In what manner must the grain be prepared for the offering, according to Leviticus 2?",
+      "text": "Besides plain fine flour with oil and frankincense, how else could a grain offering be prepared, according to Leviticus 2?",
       "options": [
         "Boiled in milk",
         "Baked, or made on a griddle or in a pan",
@@ -124945,9 +124945,9 @@
         "Mixed with wine"
       ],
       "correctIndex": 1,
-      "explanation": "Leviticus 2:4-5 specify that the grain should be baked or prepared in a pan, not raw or fermented, for offering on the altar.",
-      "refStart": "Leviticus 2:4",
-      "refEnd": "Leviticus 2:5"
+      "explanation": "Besides fine flour with oil and frankincense (Leviticus 2:1), a meal offering could be baked in the oven, made on a griddle, or made in a pan (Leviticus 2:4-7).",
+      "refStart": "Leviticus 2:1",
+      "refEnd": "Leviticus 2:7"
     },
     {
       "id": "leviticus-2-8",
@@ -125485,7 +125485,7 @@
         "Tabernacles"
       ],
       "correctIndex": 1,
-      "explanation": "The Feast of Trumpets, also called Rosh Hashanah, is to be observed on the first day of the seventh month, as commanded in Leviticus 23:23–25. It marks the beginning of the civil new year and is announced with trumpets.",
+      "explanation": "'In the seventh month, on the first day of the month, there shall be a solemn rest for you, a memorial of blowing of trumpets, a holy convocation' (Leviticus 23:24).",
       "refStart": "Leviticus 23:23",
       "refEnd": "Leviticus 23:25"
     },
@@ -129200,12 +129200,12 @@
       "text": "What sign did the angels tell the shepherds to look for regarding Jesus' birth?",
       "options": [
         "A star over Bethlehem",
-        "A baby wrapped in swaddling clothes",
+        "A baby wrapped in strips of cloth, lying in a feeding trough",
         "A bright light in the sky",
         "A new star rising"
       ],
       "correctIndex": 1,
-      "explanation": "Luke 2:12 states that the sign would be a baby wrapped in cloth and lying in a manger, which the shepherds could find in Bethlehem.",
+      "explanation": "'This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough' (Luke 2:12).",
       "refStart": "Luke 2:12",
       "refEnd": "Luke 2:12"
     },
@@ -129981,11 +129981,11 @@
       "options": [
         "They believed immediately",
         "They went to tell the priests",
-        "They considered it an idle tale",
+        "They thought the words were nonsense",
         "They were confused but believed"
       ],
       "correctIndex": 2,
-      "explanation": "Luke 24:11 states that the disciples considered the women’s words as an idle tale and did not believe them initially.",
+      "explanation": "'These words seemed to them to be nonsense, and they didn't believe them' (Luke 24:11).",
       "refStart": "Luke 24:11",
       "refEnd": "Luke 24:11"
     },
@@ -130365,7 +130365,7 @@
         "Sleeping"
       ],
       "correctIndex": 0,
-      "explanation": "Simon was cleaning and repairing his nets when Jesus approached, as stated in Luke 5:2-3.",
+      "explanation": "The fishermen had gone out of the boats and were washing their nets (Luke 5:2); one of the boats was Simon's (Luke 5:3).",
       "refStart": "Luke 5:2",
       "refEnd": "Luke 5:3"
     },
@@ -131325,7 +131325,7 @@
         "They refused to serve in the temple"
       ],
       "correctIndex": 1,
-      "explanation": "Malachi 2:8 criticizes the priests for turning from the way and causing many to stumble by changing the law, thus compromising their spiritual leadership.",
+      "explanation": "'You have turned away from the path. You have caused many to stumble in the law. You have corrupted the covenant of Levi' (Malachi 2:8).",
       "refStart": "Malachi 2:8",
       "refEnd": "Malachi 2:9"
     },
@@ -170202,7 +170202,7 @@
         "Bethel",
         "Bethlehem",
         "Zion",
-        "Samuel"
+        "Samaria"
       ],
       "correctIndex": 2,
       "explanation": "Psalms 87 speaks of Zion being founded by the Lord, highlighting its significance as the Lord's chosen city (verse 2).",
@@ -174365,7 +174365,7 @@
         "Evil never existed"
       ],
       "correctIndex": 2,
-      "explanation": "Revelation 20 shows that evil is ultimately defeated and judged, leading to God's eternal reign and the creation of a new heaven and earth.",
+      "explanation": "Revelation 20:10, 14: 'The devil who deceived them was thrown into the lake of fire and sulfur... Death and Hades were thrown into the lake of fire.' Evil is finally and permanently defeated.",
       "refStart": "Revelation 20:10",
       "refEnd": "Revelation 20:15"
     },
@@ -176562,7 +176562,7 @@
         "Honoring one another’s convictions",
         "Criticizing others' practices",
         "Supporting weaker believers",
-        "Living with a conscious of the Lord"
+        "Living with a conscience toward the Lord"
       ],
       "correctIndex": 1,
       "explanation": "Romans 14 warns against criticizing or despising one another over disputable matters (Romans 14:3-4).",
