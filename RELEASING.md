@@ -74,6 +74,37 @@ Upload the exported `.ipa` with Xcode's Organizer or
 `xcrun altool`/Transporter. Run a TestFlight round before submitting for
 review.
 
+Every upload needs a build number App Store Connect hasn't seen for that
+version, even if the earlier upload never shipped (1.2.7 (8) was rejected as
+a "Redundant Binary Upload" and went out as (9)).
+
+### App Store screenshots
+
+Check the current list in App Store Connect (app → iOS version → Previews and
+Screenshots) and Apple's
+[screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications)
+before each new set. As of Nov 2026 the version page shows four slots:
+iPhone with Dynamic Island (medium), **iPhone Duo** (new), iPad 13″ and
+Apple Watch Ultra 4. Other sizes are under "View All Sizes in Media Manager"
+and scale from these if left empty. The sizes we capture (portrait unless
+noted) are:
+
+| Display | Size (px) | Simulator | Status |
+|---|---|---|---|
+| iPhone Duo, outer (folded) | 1398 × 2034 | iPhone Duo, folded | **New.** Required from April 2027 for apps built with the iOS 27.1 SDK; earns the "made for iPhone Duo" badge |
+| iPhone Duo, inner (open) | 2853 × 2007 landscape (or 2007 × 2853) | iPhone Duo, open | **New**, same as above |
+| iPhone, Dynamic Island, medium (6.3″) | 1206 × 2622 | iPhone 17 / 18 Pro | **Required** |
+| iPhone, Dynamic Island, large (6.9″) | 1320 × 2868 | iPhone 18 Pro Max | Optional; scaled from Face ID large if missing |
+| iPhone, Face ID, large (6.5″) | 1284 × 2778 or 1242 × 2688 | iPhone 14 Plus | Optional; scaled from 6.9″ if missing |
+| iPad 13″ | 2064 × 2752 | iPad Pro 13-inch (M5) | **Required** (the app runs on iPad) |
+| Apple Watch | e.g. 422 × 514 (Ultra 3/4) or 416 × 496 (Series 10–12) | Apple Watch sim | **Required** (the app ships a Watch app) |
+
+Capture from a Release build without `NEXT_PUBLIC_LEARN_PREVIEW`, with the
+status bar set to 9:41 and full battery
+(`xcrun simctl status_bar <udid> override --time 9:41 --batteryState charged --batteryLevel 100`).
+1–10 images per size, PNG or JPEG, no transparency. Sets live in
+`store-assets/screenshots/<size>/`.
+
 ## Pre-submission checklist
 
 - [ ] `npm run check` passes
