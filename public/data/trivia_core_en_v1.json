@@ -9529,15 +9529,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How did the Syrians respond to David's victory?",
+      "text": "In 1 Chronicles 19:16, what did the Syrians do when they saw that they were defeated by Israel?",
       "options": [
-        "They fled",
-        "They formed an alliance",
-        "They sent more troops",
-        "They surrendered completely"
+        "Made peace with Hanun",
+        "Burned their chariots",
+        "Called out the Syrians beyond the River",
+        "Fled to Egypt"
       ],
       "correctIndex": 2,
-      "explanation": "The Syrians gathered more troops after their defeat, indicating they prepared for further conflict, as described in verse 16.",
+      "explanation": "1 Chronicles 19:16: they sent messengers and called out the Syrians who were beyond the River, with Shophach leading them.",
       "refStart": "1 Chronicles 19:16",
       "refEnd": "1 Chronicles 19:19"
     },
@@ -30697,9 +30697,9 @@
         "Prophets of Israel"
       ],
       "correctIndex": 0,
-      "explanation": "The priests and Levites were responsible for officiating the Passover as described in verses 8-9.",
-      "refStart": "2 Chronicles 35:8",
-      "refEnd": "2 Chronicles 35:9"
+      "explanation": "The priests stood in their place and the Levites by their divisions; they killed the Passover lambs, the priests sprinkled the blood, and the Levites skinned them (2 Chronicles 35:10-11).",
+      "refStart": "2 Chronicles 35:10",
+      "refEnd": "2 Chronicles 35:11"
     },
     {
       "id": "2_chronicles-35-5",
@@ -34477,9 +34477,9 @@
         "A different son of Athaliah"
       ],
       "correctIndex": 1,
-      "explanation": "Joash, the rightful heir and protected child, was crowned king after Athaliah was removed (2 Kings 11:16).",
-      "refStart": "2 Kings 11:16",
-      "refEnd": "2 Kings 11:16"
+      "explanation": "After Athaliah was killed, they brought the king down from the LORD's house to the king's house, and he sat on the throne of the kings (2 Kings 11:19).",
+      "refStart": "2 Kings 11:19",
+      "refEnd": "2 Kings 11:19"
     },
     {
       "id": "2_kings-11-7",
@@ -34757,9 +34757,9 @@
         "Bowed in humility"
       ],
       "correctIndex": 2,
-      "explanation": "After receiving the prophecy and instructions from Elisha, Jehoash engaged in battle against Aram, fulfilling the prophetic guidance (2 Kings 13:17-19).",
-      "refStart": "2 Kings 13:17",
-      "refEnd": "2 Kings 13:19"
+      "explanation": "Jehoash took back from Benhadad the cities Hazael had taken; he struck him three times and recovered the cities of Israel (2 Kings 13:25).",
+      "refStart": "2 Kings 13:25",
+      "refEnd": "2 Kings 13:25"
     },
     {
       "id": "2_kings-13-7",
@@ -40589,7 +40589,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was one of the special feats performed by Josheb-Bashesheth?",
+      "text": "What was one of the special feats performed by Josheb Basshebeth?",
       "options": [
         "Killed 800 men at one time",
         "Fought the Philistines",
@@ -40597,7 +40597,7 @@
         "Led a victorious army"
       ],
       "correctIndex": 0,
-      "explanation": "Josheb-Bashesheth, one of David’s mighty men, is noted for killing 800 men in a single encounter (verse 8).",
+      "explanation": "Josheb Basshebeth, chief of the captains, killed eight hundred at one time (2 Samuel 23:8).",
       "refStart": "2 Samuel 23:8",
       "refEnd": "2 Samuel 23:8"
     },
@@ -41937,7 +41937,7 @@
         "Personal ambition"
       ],
       "correctIndex": 2,
-      "explanation": "David’s kindness is motivated by his loyalty to Jonathan and his covenant with Saul, as seen in verse 1 and 7.",
+      "explanation": "David said he would show kindness \"for Jonathan's sake\" (2 Samuel 9:1) and \"for Jonathan your father's sake\" (2 Samuel 9:7).",
       "refStart": "2 Samuel 9:1",
       "refEnd": "2 Samuel 9:13"
     },
@@ -43097,7 +43097,7 @@
         "The churches of Asia"
       ],
       "correctIndex": 1,
-      "explanation": "The letter is addressed specifically to Gaius, whom the writer calls 'my beloved', indicating a personal relationship (3 John 1:1).",
+      "explanation": "The letter is addressed \"to Gaius the beloved, whom I love in truth\" (3 John 1:1).",
       "refStart": "3 John 1:1",
       "refEnd": "3 John 1:1"
     },
@@ -43269,7 +43269,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Which nations are judges in Amos 1 for their actions?",
+      "text": "Which nations are judged in Amos 1 for their actions?",
       "options": [
         "Damascus, Gaza, Tyre, Edom, Ammon",
         "Egypt, Babylon, Assyria, Persia",
@@ -44049,7 +44049,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to Amos 6, what attitude do the wealthy Israelite are accused of having?",
+      "text": "According to Amos 6, what attitude are the wealthy Israelites accused of having?",
       "options": [
         "Seeking justice",
         "Lamenting sins",
@@ -46818,8 +46818,8 @@
       ],
       "correctIndex": 1,
       "explanation": "The two horns of the ram represent the Medes and Persians, which were the major powers at the time (verse 20).",
-      "refStart": "Daniel 8:3",
-      "refEnd": "Daniel 8:4"
+      "refStart": "Daniel 8:20",
+      "refEnd": "Daniel 8:20"
     },
     {
       "id": "daniel-8-3",
@@ -46838,8 +46838,8 @@
       ],
       "correctIndex": 1,
       "explanation": "The male goat in Daniel 8 specifically represents Greece, especially under Alexander the Great (verse 21).",
-      "refStart": "Daniel 8:5",
-      "refEnd": "Daniel 8:8"
+      "refStart": "Daniel 8:21",
+      "refEnd": "Daniel 8:21"
     },
     {
       "id": "daniel-9-1",
@@ -47439,7 +47439,7 @@
       "correctIndex": 0,
       "explanation": "'I set before you today a blessing and a curse: the blessing, if you listen to the commandments of the LORD your God' (Deuteronomy 11:26-27).",
       "refStart": "Deuteronomy 11:26",
-      "refEnd": "Deuteronomy 11:26"
+      "refEnd": "Deuteronomy 11:27"
     },
     {
       "id": "deuteronomy-11-7",
@@ -48289,7 +48289,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is required for a king chosen by God according to Deuteronomy 17:14-15?",
+      "text": "What is required for a king chosen by God according to Deuteronomy 17:14-17?",
       "options": [
         "He must be a Levite",
         "He should be appointed by prophets",
@@ -48497,9 +48497,9 @@
         "Report it as false"
       ],
       "correctIndex": 2,
-      "explanation": "Deuteronomy 18:20-22 emphasizes that if a prophet's words come true and they claim to speak in God's name, the people should listen and obey.",
-      "refStart": "Deuteronomy 18:20",
-      "refEnd": "Deuteronomy 18:22"
+      "explanation": "Of the prophet the LORD raises up, Moses says, 'You shall listen to him' (Deuteronomy 18:15), and God will require it of whoever will not listen to his words (18:19).",
+      "refStart": "Deuteronomy 18:15",
+      "refEnd": "Deuteronomy 18:19"
     },
     {
       "id": "deuteronomy-18-5",
@@ -50212,12 +50212,12 @@
       "text": "Which of the following is listed as a curse for disobedience in Deuteronomy 28?",
       "options": [
         "The Lord causing confusion among enemies",
-        "Your enemies pursuing and overtaking you",
+        "Being struck before your enemies",
         "Receiving abundant harvests",
         "Living long in prosperity"
       ],
       "correctIndex": 1,
-      "explanation": "Verse 25 describes that enemies will pursue, defeat, and overtake Israel as a curse for disobedience (verse 25).",
+      "explanation": "'The LORD will cause you to be struck before your enemies' (Deuteronomy 28:25).",
       "refStart": "Deuteronomy 28:25",
       "refEnd": "Deuteronomy 28:29"
     },
@@ -50657,7 +50657,7 @@
         "They are found only in the temple"
       ],
       "correctIndex": 1,
-      "explanation": "The word is very near you, in your mouth and in your heart, that you may do it (Deuteronomy 30:14).",
+      "explanation": "'The word is very near to you, in your mouth and in your heart, that you may do it' (Deuteronomy 30:14).",
       "refStart": "Deuteronomy 30:11",
       "refEnd": "Deuteronomy 30:20"
     },
@@ -55897,9 +55897,9 @@
         "Esther's brother"
       ],
       "correctIndex": 2,
-      "explanation": "Haman is the antagonist who has plotted to destroy the Jews, and is the one whose plan prompts Esther’s courageous response (Esther 4:5-6).",
-      "refStart": "Esther 4:5",
-      "refEnd": "Esther 4:6"
+      "explanation": "Mordecai told of the money Haman had promised to pay to the king's treasuries for the destruction of the Jews (Esther 4:7).",
+      "refStart": "Esther 4:7",
+      "refEnd": "Esther 4:8"
     },
     {
       "id": "esther-4-7",
@@ -57197,7 +57197,7 @@
         "Flee to the wilderness"
       ],
       "correctIndex": 0,
-      "explanation": "'All these your servants will come down to me, and bow down themselves to me, saying, \"Get out, with all the people who follow you\"; and after that I will go out' (Exodus 11:8).",
+      "explanation": "'All these servants of yours will come down to me, and bow down themselves to me, saying, \"Get out, with all the people who follow you;\" and after that I will go out' (Exodus 11:8).",
       "refStart": "Exodus 11:8",
       "refEnd": "Exodus 11:8"
     },
@@ -63597,7 +63597,7 @@
         "They will be taken to heaven"
       ],
       "correctIndex": 1,
-      "explanation": "God declares that their lies will be exposed and fall, and they will no longer deceive people (verse 17).",
+      "explanation": "God says, 'I will break down the wall that you have plastered with whitewash, and bring it down to the ground' (Ezekiel 13:14).",
       "refStart": "Ezekiel 13:10",
       "refEnd": "Ezekiel 13:16"
     },
@@ -64749,7 +64749,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What reason did God give for bringing Israel into the wilderness in Ezekiel 20:10?",
+      "text": "What did God give Israel after bringing them into the wilderness (Ezekiel 20:10-11)?",
       "options": [
         "To teach them His statutes",
         "To test their obedience",
@@ -64757,9 +64757,9 @@
         "To give them a promised land"
       ],
       "correctIndex": 0,
-      "explanation": "Ezekiel 20:10 states that God brought Israel into the wilderness to give them His statutes and teaching them His ways.",
+      "explanation": "God brought Israel into the wilderness and gave them his statutes and showed them his ordinances (Ezekiel 20:10-11).",
       "refStart": "Ezekiel 20:10",
-      "refEnd": "Ezekiel 20:10"
+      "refEnd": "Ezekiel 20:11"
     },
     {
       "id": "ezekiel-20-3",
@@ -65877,7 +65877,7 @@
         "A glittering jewel"
       ],
       "correctIndex": 1,
-      "explanation": "Tyre is pictured as a ship built of fir from Senir, a cedar mast from Lebanon, and oars of oak from Bashan (Ezekiel 27:4-6).",
+      "explanation": "Tyre is pictured as a ship with planks of cypress from Senir, a cedar mast from Lebanon, and oars of oak from Bashan (Ezekiel 27:5-6).",
       "refStart": "Ezekiel 27:3",
       "refEnd": "Ezekiel 27:36"
     },
@@ -66534,10 +66534,10 @@
         "Like a man seeking mercy",
         "Like a man in battle",
         "Like a man defiant",
-        "Like a deadly wounded man"
+        "Like a mortally wounded man"
       ],
       "correctIndex": 3,
-      "explanation": "He will groan before him with the groaning of a deadly wounded man (Ezekiel 30:24).",
+      "explanation": "He will groan before the king of Babylon with the groaning of a mortally wounded man (Ezekiel 30:24).",
       "refStart": "Ezekiel 30:24",
       "refEnd": "Ezekiel 30:24"
     },
@@ -67298,8 +67298,8 @@
       ],
       "correctIndex": 2,
       "explanation": "Ezekiel 35:15 indicates that Edom rejoiced over Israel’s desolation, showing their malicious attitude and opposition toward Israel.",
-      "refStart": "Ezekiel 35:1",
-      "refEnd": "Ezekiel 35:10"
+      "refStart": "Ezekiel 35:15",
+      "refEnd": "Ezekiel 35:15"
     },
     {
       "id": "ezekiel-35-6",
@@ -70633,11 +70633,11 @@
       "options": [
         "They were made Levites",
         "They were sent back to Babylon",
-        "They were excluded from the priesthood as unclean",
+        "They were deemed disqualified and removed from the priesthood",
         "They were made governors"
       ],
       "correctIndex": 2,
-      "explanation": "They sought their record but it was not found, so they were deemed unclean and put from the priesthood (Ezra 2:62).",
+      "explanation": "They sought their place among those registered by genealogy but were not found, so \"they were deemed disqualified and removed from the priesthood\" (Ezra 2:62).",
       "refStart": "Ezra 2:61",
       "refEnd": "Ezra 2:63"
     },
@@ -77412,12 +77412,12 @@
       "text": "How did Joseph's brothers react to his dreams?",
       "options": [
         "They rejoiced",
-        "They plotted against him",
+        "They envied him",
         "They told him to keep dreaming",
         "They ignored him"
       ],
       "correctIndex": 1,
-      "explanation": "Joseph's brothers were jealous and resentful of his dreams, which foretold a future of authority over them (verses 11).",
+      "explanation": "They hated him all the more for his dreams (Genesis 37:8), and \"His brothers envied him, but his father kept this saying in mind\" (Genesis 37:11).",
       "refStart": "Genesis 37:11",
       "refEnd": "Genesis 37:11"
     },
@@ -100757,7 +100757,7 @@
         "The prophet Hananiah"
       ],
       "correctIndex": 1,
-      "explanation": "Jeremiah 36:4: 'Baruch wrote from the mouth of Jeremiah all the LORD's words on a scroll.'",
+      "explanation": "Jeremiah 36:4: 'Baruch wrote from the mouth of Jeremiah all the LORD's words, which he had spoken to him, on a scroll of a book.'",
       "refStart": "Jeremiah 36:1",
       "refEnd": "Jeremiah 36:4"
     },
@@ -101057,7 +101057,7 @@
         "Seek alliance with Egypt"
       ],
       "correctIndex": 1,
-      "explanation": "Jeremiah 37:20: 'don't cause me to return to the house of Jonathan the scribe, lest I die there.'",
+      "explanation": "Jeremiah 37:20: 'please let my supplication be presented before you, that you not cause me to return to the house of Jonathan the scribe, lest I die there.'",
       "refStart": "Jeremiah 37:17",
       "refEnd": "Jeremiah 37:20"
     },
@@ -106252,14 +106252,14 @@
       "text": "According to Zophar, what will happen to the wicked in the end?",
       "options": [
         "They will escape punishment",
-        "They will be forgotten",
+        "They will be honored",
         "They will perish forever",
         "They will be blessed"
       ],
       "correctIndex": 2,
-      "explanation": "Zophar states that the wicked will perish and not be remembered (verse 8), highlighting divine judgment.",
+      "explanation": "Job 20:7: 'yet he will perish forever like his own dung. Those who have seen him will say, \"Where is he?\"'",
       "refStart": "Job 20:7",
-      "refEnd": "Job 20:10"
+      "refEnd": "Job 20:7"
     },
     {
       "id": "job-20-4",
@@ -106317,9 +106317,9 @@
         "They will be vindicated"
       ],
       "correctIndex": 1,
-      "explanation": "Zophar indicates that the wicked will disappear and be forgotten, emphasizing God's justice (verse 10).",
-      "refStart": "Job 20:9",
-      "refEnd": "Job 20:10"
+      "explanation": "Job 20:8-9: 'He will fly away as a dream, and will not be found... The eye which saw him will see him no more.'",
+      "refStart": "Job 20:8",
+      "refEnd": "Job 20:9"
     },
     {
       "id": "job-20-7",
@@ -106889,15 +106889,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How does Job describe those who work in the dark?",
+      "text": "According to Job 24:14, what is the murderer like in the night?",
       "options": [
-        "They search for lost treasures",
-        "They hide from the sun",
-        "They commit violence",
-        "They build shelters"
+        "A thief",
+        "A lion",
+        "A shadow",
+        "A watchman"
       ],
-      "correctIndex": 2,
-      "explanation": "In verse 14, Job mentions the murderer rising in the dark, indicating those who operate in concealment to commit violence.",
+      "correctIndex": 0,
+      "explanation": "Job 24:14: 'The murderer rises with the light. He kills the poor and needy. In the night he is like a thief.'",
       "refStart": "Job 24:14",
       "refEnd": "Job 24:14"
     },
@@ -107997,7 +107997,7 @@
         "They tried to help"
       ],
       "correctIndex": 2,
-      "explanation": "Job 30:9-10: 'Now I have become their song... They don't hesitate to spit in my face.'",
+      "explanation": "Job 30:9-10: 'Now I have become their song... They abhor me, they stand aloof from me, and don't hesitate to spit in my face.'",
       "refStart": "Job 30:9",
       "refEnd": "Job 30:10"
     },
@@ -111433,11 +111433,11 @@
       "options": [
         "It will be destroyed",
         "It will become a wilderness",
-        "It will be holy and dwellings will be secure",
+        "It will be holy, and no strangers will pass through her",
         "It will be inhabited only by foreigners"
       ],
       "correctIndex": 2,
-      "explanation": "Joel 3:17 states that Jerusalem will be holy, and its dwelling will be secure, indicating peace and divine presence.",
+      "explanation": "Joel 3:17: 'Then Jerusalem will be holy, and no strangers will pass through her any more.'",
       "refStart": "Joel 3:17",
       "refEnd": "Joel 3:17"
     },
@@ -124657,7 +124657,7 @@
         "Mix fabrics as desired"
       ],
       "correctIndex": 1,
-      "explanation": "Leviticus 19:19 forbids wearing clothing made from two different types of material, such as wool and linen mixed together.",
+      "explanation": "Leviticus 19:19 says, 'Don't wear a garment made of two kinds of material.'",
       "refStart": "Leviticus 19:19",
       "refEnd": "Leviticus 19:19"
     },
@@ -128049,7 +128049,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How does Jesus describe the kingdom of God in Luke 13:20–21?",
+      "text": "How does Jesus describe the kingdom of God in Luke 13:18-21?",
       "options": [
         "Like a king’s palace",
         "Like a mustard seed and yeast",
@@ -128057,7 +128057,7 @@
         "Like a mighty army"
       ],
       "correctIndex": 1,
-      "explanation": "Jesus compares the kingdom of God to a mustard seed and yeast, illustrating its small beginning and expansive growth (Luke 13:19–21).",
+      "explanation": "Jesus compares God's Kingdom to a grain of mustard seed that becomes a large tree (13:18-19) and to yeast that leavens all the flour (Luke 13:20-21).",
       "refStart": "Luke 13:18",
       "refEnd": "Luke 13:21"
     },
@@ -128209,7 +128209,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "In Luke 14:26, whom does Jesus say a disciple must 'hate' by comparison?",
+      "text": "In Luke 14:26, whom does Jesus say a disciple must 'disregard'?",
       "options": [
         "Only his enemies",
         "His father, mother, wife, children, brothers, sisters, and even his own life",
@@ -131057,7 +131057,7 @@
         "Jesus multiplies bread"
       ],
       "correctIndex": 0,
-      "explanation": "In Luke 9:29, Jesus' appearance changes and his clothing becomes dazzling, shining like lightning during the Transfiguration.",
+      "explanation": "As he was praying, the appearance of his face was altered, and his clothing became white and dazzling (Luke 9:29).",
       "refStart": "Luke 9:28",
       "refEnd": "Luke 9:36"
     },
@@ -141977,9 +141977,9 @@
         "It was not recorded"
       ],
       "correctIndex": 1,
-      "explanation": "The text notes a decrease in the number of eligible men compared to the first census, reflecting changes during the wilderness period.",
-      "refStart": "Numbers 26:64",
-      "refEnd": "Numbers 26:65"
+      "explanation": "The second census totaled 601,730 (Numbers 26:51), fewer than the 603,550 counted in the first census (Numbers 1:46).",
+      "refStart": "Numbers 26:51",
+      "refEnd": "Numbers 26:51"
     },
     {
       "id": "numbers-26-6",
@@ -161071,7 +161071,7 @@
       "sources": [],
       "text": "Who is praised in Psalms 29?",
       "options": [
-        "The LORD (the LORD)",
+        "The LORD",
         "The King of Tyre",
         "The prophets",
         "The angels"
@@ -164337,7 +164337,7 @@
         "A shepherd caring for sheep"
       ],
       "correctIndex": 0,
-      "explanation": "Verse 1 states that God, the Mighty One, is summons from Zion, calling all the earth to listen, emphasizing His sovereignty and majesty.",
+      "explanation": "Psalm 50:1: 'The Mighty One, God, the LORD, speaks, and calls the earth from sunrise to sunset.'",
       "refStart": "Psalms 50:1",
       "refEnd": "Psalms 50:2"
     },
@@ -164852,12 +164852,12 @@
       "text": "What is the psalmist’s confident hope about God's response to wickedness in Psalm 53?",
       "options": [
         "God will ignore evil",
-        "God will destroy the wicked",
+        "God will reward the wicked",
         "God will restore His people",
         "God will judge all humanity"
       ],
       "correctIndex": 2,
-      "explanation": "Verse 6 expresses confidence in God's salvation and the deliverance of His people, implying He will restore and protect them.",
+      "explanation": "Psalm 53:6: 'When God brings back his people from captivity, then Jacob shall rejoice, and Israel shall be glad.'",
       "refStart": "Psalms 53:5",
       "refEnd": "Psalms 53:6"
     },
@@ -165734,10 +165734,10 @@
         "To gain wealth and honor",
         "To be delivered and saved",
         "To have many descendants",
-        "To see his enemies defeated"
+        "To be avenged by his friends"
       ],
       "correctIndex": 1,
-      "explanation": "The psalmist expresses hope that God will hear his prayer and save him, which he believes God will do (verse 8-9).",
+      "explanation": "Psalm 6:9: 'The LORD has heard my supplication. The LORD accepts my prayer.'",
       "refStart": "Psalms 6:8",
       "refEnd": "Psalms 6:10"
     },
@@ -169417,7 +169417,7 @@
         "They sought foreign alliances"
       ],
       "correctIndex": 0,
-      "explanation": "Psalms 81:11-12 states that Israel did not obey God's voice, leading Him to reject their requests.",
+      "explanation": "Psalm 81:11-12: 'But my people didn't listen to my voice... So I let them go after the stubbornness of their hearts.'",
       "refStart": "Psalms 81:11",
       "refEnd": "Psalms 81:12"
     },
@@ -170412,12 +170412,12 @@
       "text": "What is said about the psalmist's soul in Psalms 88?",
       "options": [
         "It is full of joy",
-        "It is sinking into darkness",
+        "It is full of troubles",
         "It is being strengthened",
         "It is resting peacefully"
       ],
       "correctIndex": 1,
-      "explanation": "The psalm describes their soul as sinking into darkness, portraying a deep sense of despair and abandonment, especially in verses 3 and 15.",
+      "explanation": "Psalm 88:3: 'For my soul is full of troubles. My life draws near to Sheol.'",
       "refStart": "Psalms 88:3",
       "refEnd": "Psalms 88:4"
     },
@@ -171872,12 +171872,12 @@
       "text": "What is the response of the earth to God's reign as described in Psalms 97?",
       "options": [
         "Rejoices and is glad",
-        "Faints in fear",
+        "Mourns and weeps",
         "Remains silent",
         "Turns away in shame"
       ],
       "correctIndex": 0,
-      "explanation": "Verses 1-2 mention that the earth rejoices and the many islands are glad because the Lord reigns. This reflects praise and joy in God's sovereignty.",
+      "explanation": "Psalm 97:1: 'The LORD reigns! Let the earth rejoice! Let the multitude of islands be glad!'",
       "refStart": "Psalms 97:1",
       "refEnd": "Psalms 97:6"
     },
@@ -172671,7 +172671,7 @@
       "sources": [],
       "text": "What symbols are used to describe the two witnesses in Revelation 11:4?",
       "options": [
-        "Two trees",
+        "Two fig trees",
         "Two olive trees",
         "Two mountains",
         "Two cedars"
@@ -173814,7 +173814,7 @@
         "A call for repentance",
         "A command to flee",
         "A declaration of joy",
-        "A warning of danger"
+        "A promise to rebuild her"
       ],
       "correctIndex": 1,
       "explanation": "Revelation 18:4 features a voice from heaven calling God's people to come out of Babylon so they won’t share in her sins and plagues.",
@@ -174349,15 +174349,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to Revelation 21, what will God dwell with His people?",
+      "text": "According to Revelation 21:3, with whom is God's dwelling?",
       "options": [
-        "In the clouds",
-        "In the city of Jerusalem",
-        "Among the people",
-        "In the new heaven"
+        "With the angels only",
+        "With the kings of the earth only",
+        "With people",
+        "With the elders alone"
       ],
       "correctIndex": 2,
-      "explanation": "Revelation 21:3 states that God's dwelling is now with humanity; He will live with them and be their God.",
+      "explanation": "Revelation 21:3: 'Behold, God's dwelling is with people; and he will dwell with them.'",
       "refStart": "Revelation 21:3",
       "refEnd": "Revelation 21:3"
     },
@@ -176217,7 +176217,7 @@
         "Ignore their actions"
       ],
       "correctIndex": 2,
-      "explanation": "Romans 12:20 teaches believers to bless those who curse them and overcome evil with good.",
+      "explanation": "Romans 12:14, 21: 'Bless those who persecute you; bless, and don't curse... overcome evil with good.'",
       "refStart": "Romans 12:14",
       "refEnd": "Romans 12:21"
     },
@@ -181149,15 +181149,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Zechariah 13 say about the future of the unfaithful after the refining process?",
+      "text": "According to Zechariah 13:8, what will happen to two parts of the people in the land?",
       "options": [
         "They will be forgiven and restored",
-        "They will be cut off from the land",
+        "They will be cut off and die",
         "They will be appointed as leaders",
         "They will build the temple by themselves"
       ],
       "correctIndex": 1,
-      "explanation": "Zechariah 13:8-9 indicates that those who are unfaithful are to be cut off and only a faithful remnant remains, emphasizing judgment and purification.",
+      "explanation": "Zechariah 13:8: 'two parts in it will be cut off and die; but the third will be left in it.'",
       "refStart": "Zechariah 13:8",
       "refEnd": "Zechariah 13:9"
     },
@@ -182392,12 +182392,12 @@
       "text": "In Zechariah 8:11-12, what will the land produce in the restored days?",
       "options": [
         "Famine and drought",
-        "Expectations of prosperity and peace",
+        "The vine's fruit and the ground's increase",
         "War and destruction",
         "Nothing different from before"
       ],
       "correctIndex": 1,
-      "explanation": "Zechariah 8:12 speaks of the land's 'seed' growing and yields increasing, symbolizing prosperity in the restored days.",
+      "explanation": "Zechariah 8:12: 'the vine will yield its fruit, and the ground will give its increase.'",
       "refStart": "Zechariah 8:11",
       "refEnd": "Zechariah 8:13"
     },
