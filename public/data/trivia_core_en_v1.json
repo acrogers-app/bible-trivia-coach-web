@@ -17109,15 +17109,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What natural phenomena accompanied God's presence when Elijah was on Mount Horeb?",
+      "text": "On Mount Horeb, what came after the wind, the earthquake and the fire?",
       "options": [
-        "A great wind",
-        "An earthquake",
-        "A fire",
-        "All of the above"
+        "A still small voice",
+        "A great flood",
+        "A pillar of cloud",
+        "A storm of hail"
       ],
-      "correctIndex": 3,
-      "explanation": "God's presence was not in the wind, earthquake, or fire, but in a gentle whisper, after these phenomena (1 Kings 19:11-12).",
+      "correctIndex": 0,
+      "explanation": "The LORD was not in the wind, the earthquake or the fire. 1 Kings 19:12: “After the fire, there was a still small voice.”",
       "refStart": "1 Kings 19:11",
       "refEnd": "1 Kings 19:12"
     },
