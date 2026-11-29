@@ -21637,7 +21637,7 @@
         "In the palace"
       ],
       "correctIndex": 0,
-      "explanation": "David hides in the field, as he tells Jonathan to hide there until he knows his father's intentions (verse 5).",
+      "explanation": "1 Samuel 20:5: David said to Jonathan, “let me go, that I may hide myself in the field to the third day at evening.”",
       "refStart": "1 Samuel 20:5",
       "refEnd": "1 Samuel 20:5"
     },
@@ -21657,9 +21657,9 @@
         "Bring food to him"
       ],
       "correctIndex": 1,
-      "explanation": "David asks Jonathan to find out if Saul intends to harm him and to inform him (verse 3).",
-      "refStart": "1 Samuel 20:1",
-      "refEnd": "1 Samuel 20:4"
+      "explanation": "1 Samuel 20:6-7: if Saul missed him and was angry, Jonathan would know that evil was determined against David.",
+      "refStart": "1 Samuel 20:5",
+      "refEnd": "1 Samuel 20:7"
     },
     {
       "id": "1_samuel-20-3",
@@ -28929,15 +28929,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Who murdered Joash and where?",
+      "text": "Who killed Joash, and where?",
       "options": [
-        "His servants in Jerusalem",
-        "His priests in the temple",
-        "Foreign invaders",
-        "His family in the palace"
+        "His own servants, on his bed",
+        "His priests, in the temple",
+        "Foreign invaders, in battle",
+        "His family, in the palace court"
       ],
       "correctIndex": 0,
-      "explanation": "Joash was murdered by his servants in Jerusalem (verse 25).",
+      "explanation": "His own servants conspired against him and killed him on his bed (2 Chronicles 24:25).",
       "refStart": "2 Chronicles 24:25",
       "refEnd": "2 Chronicles 24:26"
     },
@@ -29109,16 +29109,16 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How did Uzziah die according to the passage?",
+      "text": "What condition did Uzziah have until the day of his death?",
       "options": [
-        "He was assassinated",
-        "He died of old age",
-        "He was struck with leprosy",
-        "He died in battle"
+        "He was blind",
+        "He was diseased in his feet",
+        "He was a leper",
+        "He could not speak"
       ],
       "correctIndex": 2,
-      "explanation": "Uzziah died after being struck with leprosy when he entered the temple improperly, as mentioned in 2 Chronicles 26:16-21.",
-      "refStart": "2 Chronicles 26:16",
+      "explanation": "Uzziah the king was a leper to the day of his death, and lived in a separate house (2 Chronicles 26:21).",
+      "refStart": "2 Chronicles 26:19",
       "refEnd": "2 Chronicles 26:21"
     },
     {
@@ -42671,14 +42671,14 @@
       "sources": [],
       "text": "What is Paul urging Timothy to avoid in 2 Timothy 2:16?",
       "options": [
-        "Disputes over words",
+        "Empty chatter",
         "Worldly pursuits",
         "Laodicean distractions",
         "Neglecting Scripture"
       ],
       "correctIndex": 0,
-      "explanation": "Paul charges them not to argue about words and to shun empty chatter, which leads to more ungodliness (2 Timothy 2:14, 16).",
-      "refStart": "2 Timothy 2:14",
+      "explanation": "\"But shun empty chatter, for it will go further in ungodliness\" (2 Timothy 2:16).",
+      "refStart": "2 Timothy 2:16",
       "refEnd": "2 Timothy 2:16"
     },
     {
@@ -60185,7 +60185,7 @@
         "Adonai"
       ],
       "correctIndex": 1,
-      "explanation": "God replies that His name is 'Yahweh', which is understood as 'I AM', in Exodus 3:14.",
+      "explanation": "God answers, 'I AM WHO I AM' (Exodus 3:14), then names himself 'The LORD' (Yahweh), saying, 'This is my name forever' (Exodus 3:15).",
       "refStart": "Exodus 3:14",
       "refEnd": "Exodus 3:15"
     },
@@ -73477,7 +73477,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Which cities' inhabitants were captured during the raid in Genesis 14?",
+      "text": "Whose goods and food did the invading kings take, according to Genesis 14:11?",
       "options": [
         "Sodom and Gomorrah",
         "Gaza and Ashkelon",
@@ -73485,7 +73485,7 @@
         "Jerusalem and Hebron"
       ],
       "correctIndex": 0,
-      "explanation": "The captives taken in the raid included the people of Sodom and Gomorrah, as described in Genesis 14:11.",
+      "explanation": "\"They took all the goods of Sodom and Gomorrah, and all their food, and went their way\" (Genesis 14:11).",
       "refStart": "Genesis 14:11",
       "refEnd": "Genesis 14:11"
     },
@@ -75405,7 +75405,7 @@
         "On Mount Moriah"
       ],
       "correctIndex": 0,
-      "explanation": "Genesis 25:7-8 states Abraham died in his old age and was buried in the Cave of Machpelah in Canaan, with Isaac and others present.",
+      "explanation": "Abraham died in a good old age (Genesis 25:8), and Isaac and Ishmael buried him in the cave of Machpelah near Mamre (25:9-10).",
       "refStart": "Genesis 25:7",
       "refEnd": "Genesis 25:10"
     },
@@ -96485,7 +96485,7 @@
         "Give him a new name"
       ],
       "correctIndex": 1,
-      "explanation": "In Jeremiah 1:9, God tells Jeremiah He has put His words in his mouth, emphasizing divine divine empowerment.",
+      "explanation": "Jeremiah 1:9: 'Behold, I have put my words in your mouth,' emphasizing divine empowerment.",
       "refStart": "Jeremiah 1:9",
       "refEnd": "Jeremiah 1:10"
     },
@@ -99165,7 +99165,7 @@
         "A hundred years"
       ],
       "correctIndex": 1,
-      "explanation": "The prophecy states that the nations will serve the king of Babylon for seventy years, after which they will be punished (verses 11-12).",
+      "explanation": "Jeremiah 25:11-12: 'these nations will serve the king of Babylon seventy years'; when seventy years are accomplished, God will punish the king of Babylon.",
       "refStart": "Jeremiah 25:11",
       "refEnd": "Jeremiah 25:12"
     },
@@ -102681,7 +102681,7 @@
       "options": [
         "Cyprus",
         "Caphtor",
-        "Crete",
+        "Malta",
         "Patmos"
       ],
       "correctIndex": 1,
@@ -106085,7 +106085,7 @@
         "He believes it is a metaphor for suffering"
       ],
       "correctIndex": 1,
-      "explanation": "Job states with certainty that he will see his Redeemer with his own eyes, indicating his confidence in Christ’s future victory and salvation (verses 25-27).",
+      "explanation": "Job 19:25-27: 'I know that my Redeemer lives... then I will see God in my flesh'; Job says his own eyes will see Him.",
       "refStart": "Job 19:23",
       "refEnd": "Job 19:27"
     },
@@ -110920,12 +110920,12 @@
       "text": "How does Job describe God's power over the natural world in Job 9?",
       "options": [
         "He controls the winds",
-        "He commands the sun and moon",
+        "He fills the rivers with fish",
         "He alone spreads out the heavens and tramples the sea",
         "He sustains the mountains"
       ],
       "correctIndex": 2,
-      "explanation": "Job states that God stretches out the heavens, treads on the waves of the sea, and makes the constellations (Job 9:7-8), illustrating His supreme power over creation.",
+      "explanation": "Job 9:8: God 'alone stretches out the heavens, and treads on the waves of the sea'; verse 9 adds that He made the Bear, Orion, and the Pleiades.",
       "refStart": "Job 9:1",
       "refEnd": "Job 9:10"
     },
@@ -111385,7 +111385,7 @@
         "They will be ignored"
       ],
       "correctIndex": 1,
-      "explanation": "Joel 3:12-14 describes how God will judge the nations for oppressing His people, calling them to the Valley of Judgment.",
+      "explanation": "Joel 3:12-14: the nations come up to the valley of Jehoshaphat, where God will 'sit to judge all the surrounding nations'; multitudes are in 'the valley of decision.'",
       "refStart": "Joel 3:12",
       "refEnd": "Joel 3:14"
     },
@@ -112100,12 +112100,12 @@
       "text": "What does Jesus mean when He says, 'unless a grain of wheat falls into the earth and dies'?",
       "options": [
         "It will grow into a large plant",
-        "It remains alone",
+        "It will be eaten by the birds",
         "It must die to produce much fruit",
         "It is useless unless cultivated"
       ],
       "correctIndex": 2,
-      "explanation": "Jesus explains that His death is necessary for fruitful life, symbolizing His death and the growth of new life through resurrection (John 12:24).",
+      "explanation": "John 12:24: 'unless a grain of wheat falls into the earth and dies, it remains by itself alone. But if it dies, it bears much fruit.'",
       "refStart": "John 12:24",
       "refEnd": "John 12:26"
     },
@@ -124157,17 +124157,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Which action disqualifies a person from participation in worship according to Leviticus 15?",
+      "text": "According to Leviticus 15:7, what must someone who touches the body of a man with a discharge do?",
       "options": [
-        "Having a bodily discharge",
-        "Not washing after discharges",
-        "Touching someone who is unclean",
-        "Any of the above"
+        "Wash his clothes, bathe in water, and be unclean until evening",
+        "Offer a bull at the Tent of Meeting",
+        "Live outside the camp for seven days",
+        "Nothing, for touching him makes no one unclean"
       ],
-      "correctIndex": 3,
-      "explanation": "Leviticus 15 details that anyone with discharges or who touches the unclean person or object remains unclean and is temporarily disqualified from participating in worship until cleansed.",
-      "refStart": "Leviticus 15:1",
-      "refEnd": "Leviticus 15:33"
+      "correctIndex": 0,
+      "explanation": "'He who touches the body of him who has the discharge shall wash his clothes, and bathe himself in water, and be unclean until the evening' (Leviticus 15:7).",
+      "refStart": "Leviticus 15:7",
+      "refEnd": "Leviticus 15:7"
     },
     {
       "id": "leviticus-16-1",
@@ -150905,8 +150905,8 @@
         "He is mortal"
       ],
       "correctIndex": 1,
-      "explanation": "The psalm states that God's years are through all generations, emphasizing His eternal existence (see verse 27).",
-      "refStart": "Psalms 102:12",
+      "explanation": "\"Your years are throughout all generations\" (Psalm 102:24); \"But you are the same. Your years will have no end\" (Psalm 102:27).",
+      "refStart": "Psalms 102:24",
       "refEnd": "Psalms 102:27"
     },
     {
@@ -151645,8 +151645,8 @@
         "Build monuments"
       ],
       "correctIndex": 1,
-      "explanation": "The psalm concludes with an encouragement to give thanks to the Lord for His steadfast love and His marvelous works (verses 31-32).",
-      "refStart": "Psalms 107:1",
+      "explanation": "The psalm closes: \"Whoever is wise will pay attention to these things. They will consider the loving kindnesses of the LORD\" (Psalm 107:43).",
+      "refStart": "Psalms 107:43",
       "refEnd": "Psalms 107:43"
     },
     {
@@ -153845,7 +153845,7 @@
         "Blessings"
       ],
       "correctIndex": 2,
-      "explanation": "The psalmist wishes that they are struck with arrows from an arrow-maker’s quiver, symbolizing divine judgment (verse 4).",
+      "explanation": "The answer to the deceitful tongue is \"Sharp arrows of the mighty, with coals of juniper\" (Psalm 120:4).",
       "refStart": "Psalms 120:4",
       "refEnd": "Psalms 120:5"
     },
@@ -154945,7 +154945,7 @@
         "It is in vain without God"
       ],
       "correctIndex": 3,
-      "explanation": "Verse 1 indicates that unless the Lord is involved, efforts to rise early and work hard are ultimately in vain, emphasizing reliance on God's blessing.",
+      "explanation": "\"It is vain for you to rise up early, to stay up late, eating the bread of toil\" (Psalm 127:2); unless the LORD builds, the builders labor in vain (127:1).",
       "refStart": "Psalms 127:1",
       "refEnd": "Psalms 127:2"
     },
@@ -162299,7 +162299,7 @@
       "sources": [],
       "text": "What is the psalmist's response to God's justice in Psalm 36?",
       "options": [
-        "He seeks mercy and refuge",
+        "He complains that God is unfair",
         "He questions God's justice",
         "He praises God's mercy and righteousness",
         "He expresses doubt in God's power"
@@ -164339,13 +164339,13 @@
       "sources": [],
       "text": "According to Psalms 50, what does God not need from His people?",
       "options": [
-        "Just sacrifices",
+        "The sacrifice of thanksgiving",
         "Wild animals",
         "Your sacrifices and offerings",
         "Your praise"
       ],
       "correctIndex": 2,
-      "explanation": "Verses 8-13 indicate that God does not need the sacrifices or animals, as He owns the cattle on a thousand hills; He desires genuine devotion rather than ritual sacrifices.",
+      "explanation": "Psalm 50:9-10: 'I have no need for a bull from your stall... For every animal of the forest is mine, and the livestock on a thousand hills.' Verse 14 asks instead for the sacrifice of thanksgiving.",
       "refStart": "Psalms 50:7",
       "refEnd": "Psalms 50:13"
     },
@@ -169357,7 +169357,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is the main event called for in Psalms 81:1-2?",
+      "text": "What is the main event called for in Psalms 81:1-3?",
       "options": [
         "A feast with singing and music",
         "A time of fasting",
@@ -169367,7 +169367,7 @@
       "correctIndex": 0,
       "explanation": "Psalm 81:1-3: 'Sing aloud to God... bring here the tambourine, the pleasant lyre with the harp. Blow the trumpet... on our feast day.'",
       "refStart": "Psalms 81:1",
-      "refEnd": "Psalms 81:2"
+      "refEnd": "Psalms 81:3"
     },
     {
       "id": "psalms-81-2",
@@ -172180,7 +172180,7 @@
       "text": "According to Psalms 99:1, who is described as reigning from His holy throne?",
       "options": [
         "The Lord",
-        "The King",
+        "King David",
         "The Prophet",
         "The High Priest"
       ],
@@ -178377,7 +178377,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was Ruth’s attitude when she asked to glean in Boaz’s field?",
+      "text": "What was Ruth's attitude when she asked to glean (Ruth 2:2, 7)?",
       "options": [
         "Humble and respectful",
         "Demanding",
@@ -178385,9 +178385,9 @@
         "Confident"
       ],
       "correctIndex": 0,
-      "explanation": "Ruth approached with humility and respect, requesting permission to glean, as shown in Ruth 2:2.",
+      "explanation": "Ruth 2:2 she asks Naomi, 'Let me now go to the field, and glean'; Ruth 2:7 she asked, 'Please let me glean and gather after the reapers among the sheaves.'",
       "refStart": "Ruth 2:2",
-      "refEnd": "Ruth 2:2"
+      "refEnd": "Ruth 2:7"
     },
     {
       "id": "ruth-2-8",
@@ -182757,7 +182757,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to Zephaniah 1, what is one reason for God's coming judgment?",
+      "text": "According to Zephaniah 1:4-5, what is one reason for God's coming judgment?",
       "options": [
         "Idolatry and offerings to Baal",
         "Widespread injustice",
@@ -182765,7 +182765,7 @@
         "Failure to keep festivals"
       ],
       "correctIndex": 0,
-      "explanation": "Zephaniah 1 references God's judgment due to the people's worship of Baal and other idols, which is a central theme in verses 4-5.",
+      "explanation": "Zephaniah 1:4-5: God will cut off the remnant of Baal and those who worship the army of the sky on the housetops.",
       "refStart": "Zephaniah 1:4",
       "refEnd": "Zephaniah 1:6"
     },
@@ -183122,10 +183122,10 @@
         "He forgets His people",
         "He gathers His scattered ones",
         "He withdraws His love",
-        "He judges nations"
+        "He sends them into exile"
       ],
       "correctIndex": 1,
-      "explanation": "God promises to gather those who are scattered, restoring their fortunes and bringing them back (verse 19).",
+      "explanation": "Zephaniah 3:19: 'I will save those who are lame and gather those who were driven away.'",
       "refStart": "Zephaniah 3:19",
       "refEnd": "Zephaniah 3:19"
     },
@@ -183322,7 +183322,7 @@
         "Zedekiah, king of Judah",
         "The high priest"
       ],
-      "explanation": "According to the passage, Hananiah spoke to Jeremiah saying 'The LORD says...'",
+      "explanation": "Jeremiah 28:1: 'Hananiah the son of Azzur, the prophet, who was of Gibeon, spoke to me in the LORD's house.'",
       "difficulty": "easy",
       "category": "People in Prophecy",
       "refStart": "Jeremiah 28:1",
