@@ -3113,7 +3113,7 @@
       "options": [
         "Troas",
         "Miletus",
-        "Cenchrea",
+        "Cenchreae",
         "Phoenicia"
       ],
       "correctIndex": 1,
@@ -4174,7 +4174,7 @@
         "Caesarea",
         "Joppa",
         "Puteoli",
-        "Cenchrea"
+        "Cenchreae"
       ],
       "correctIndex": 2,
       "explanation": "Acts 28:13: on the second day they came to Puteoli.",
@@ -4329,7 +4329,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What did Peter say to the man? ",
+      "text": "What did Peter say to the man?",
       "options": [
         "Be healed by your faith",
         "In the name of Jesus Christ of Nazareth, get up and walk",
@@ -6557,7 +6557,7 @@
         "They stayed to pray"
       ],
       "correctIndex": 2,
-      "explanation": "The women were afraid and fled the tomb, telling no one initially, as described in verses 8.",
+      "explanation": "Mark 16:8: they fled from the tomb, trembling and astonished, and said nothing to anyone, for they were afraid.",
       "refStart": "Mark 16:1",
       "refEnd": "Mark 16:8"
     },
@@ -7169,7 +7169,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does the demons beg Jesus to avoid doing in Mark 5:10?",
+      "text": "In Mark 5:10, what did the man beg Jesus not to do with the spirits?",
       "options": [
         "Sending them into pigs",
         "Sending them out of the country",
@@ -8012,7 +8012,7 @@
       "text": "Who are the sons of Esau mentioned in 1 Chronicles 1?",
       "options": [
         "Eliphaz and Reuel",
-        "Jorah and Kedorlaomer",
+        "Jorah and Chedorlaomer",
         "No sons listed",
         "Chedorlaomer and Amalek"
       ],
@@ -11133,11 +11133,11 @@
       "options": [
         "He was reluctant",
         "He gave only from his surplus",
-        "He gave his own desire willingly",
+        "He gave his own treasure willingly",
         "He contributed little"
       ],
       "correctIndex": 2,
-      "explanation": "Verse 3 shows that David gave willingly from his own treasure, expressing his heartfelt generosity to the Lord’s temple.",
+      "explanation": "1 Chronicles 29:3: because he had set his affection on God's house, David gave his own treasure of gold and silver.",
       "refStart": "1 Chronicles 29:1",
       "refEnd": "1 Chronicles 29:3"
     },
@@ -13177,7 +13177,7 @@
         "Only elders should lead worship."
       ],
       "correctIndex": 1,
-      "explanation": "Paul advocates for order in worship, stating that God is not a God of disorder but of peace (verses 33).",
+      "explanation": "1 Corinthians 14:33: God is not a God of confusion, but of peace; 14:40 says to let all things be done decently and in order.",
       "refStart": "1 Corinthians 14:33",
       "refEnd": "1 Corinthians 14:33"
     },
@@ -14269,7 +14269,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How does Paul describe sexual sins in relation to the body in verses 18?",
+      "text": "How does Paul describe sexual sin in relation to the body in 1 Corinthians 6:18?",
       "options": [
         "They are sins against the state",
         "They are sins against others",
@@ -21933,7 +21933,7 @@
       "options": [
         "Gath",
         "Adullam Cave",
-        "Ziglag",
+        "Ziklag",
         "Bethlehem"
       ],
       "correctIndex": 1,
@@ -28992,7 +28992,7 @@
       "text": "Who was king of Judah when he pursued the Edomites in 2 Chronicles 25?",
       "options": [
         "Amaziah",
-        "Jehosaphat",
+        "Jehoshaphat",
         "Uzziah",
         "Hezekiah"
       ],
@@ -29609,17 +29609,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What specific instructions did Hezekiah give to the priests and Levites regarding the offerings?",
+      "text": "In 2 Chronicles 29:31, what did Hezekiah tell the assembly to bring into the LORD's house?",
       "options": [
-        "Offer sacrifices and sanctify themselves",
-        "Build new altars",
-        "Gather gold and silver",
-        "Organize festivals"
+        "Sacrifices and thank offerings",
+        "Gold and silver for the repairs",
+        "Stones for a new altar",
+        "Gifts for the king of Assyria"
       ],
       "correctIndex": 0,
-      "explanation": "Hezekiah instructed the priests and Levites to sanctify themselves and prepare the burnt offerings and peace offerings, as seen in verse 31.",
+      "explanation": "Hezekiah said, \"Come near and bring sacrifices and thank offerings into the LORD's house\" (2 Chronicles 29:31).",
       "refStart": "2 Chronicles 29:31",
-      "refEnd": "2 Chronicles 29:36"
+      "refEnd": "2 Chronicles 29:31"
     },
     {
       "id": "2_chronicles-29-5",
@@ -34837,7 +34837,7 @@
         "He was anointed by the priest"
       ],
       "correctIndex": 0,
-      "explanation": "Amaziah was identified as the son of Joash and became king after his father’s death, as described in verse 2. The text emphasizes his lineage as a reason for his kingship.",
+      "explanation": "\"Amaziah the son of Joash king of Judah began to reign\" (2 Kings 14:1).",
       "refStart": "2 Kings 14:1",
       "refEnd": "2 Kings 14:3"
     },
@@ -34974,7 +34974,7 @@
         "Shallum",
         "Menahem",
         "Pekah",
-        "Tigath-Pileser"
+        "Tiglath Pileser"
       ],
       "correctIndex": 0,
       "explanation": "Shallum succeeded Zechariah as king of Israel (2 Kings 15:10).",
@@ -36137,9 +36137,9 @@
         "They rebuilt the temple"
       ],
       "correctIndex": 2,
-      "explanation": "The passage states that Manasseh did evil in the sight of the Lord, leading Judah astray (verse 2).",
-      "refStart": "2 Kings 21:2",
-      "refEnd": "2 Kings 21:2"
+      "explanation": "Manasseh seduced them to do that which is evil more than the nations did whom the LORD destroyed (2 Kings 21:9).",
+      "refStart": "2 Kings 21:9",
+      "refEnd": "2 Kings 21:9"
     },
     {
       "id": "2_kings-21-6",
@@ -36794,7 +36794,7 @@
         "Riblah",
         "Samaria",
         "Jericho",
-        "Hepzibah"
+        "Hephzibah"
       ],
       "correctIndex": 0,
       "explanation": "They took the king and brought him to the king of Babylon at Riblah, and they passed judgment on him (2 Kings 25:6).",
@@ -36973,7 +36973,7 @@
       "options": [
         "God's guidance is essential in difficult times",
         "Military strength is most important",
-        "Fighting Is always victorious",
+        "Fighting is always victorious",
         "Kings should always work alone"
       ],
       "correctIndex": 0,
@@ -42237,8 +42237,8 @@
         "To teach them about Old Testament law"
       ],
       "correctIndex": 1,
-      "explanation": "Paul expresses his joy because the Thessalonians are steadfast in their faith and he works to establish them in the truth about Christ’s return (verses 16-17).",
-      "refStart": "2 Thessalonians 2:16",
+      "explanation": "Paul urges them to hold the traditions they were taught by him (2:15) and prays that God would comfort their hearts and establish them in every good work and word (2 Thessalonians 2:16-17).",
+      "refStart": "2 Thessalonians 2:15",
       "refEnd": "2 Thessalonians 2:17"
     },
     {
@@ -42777,7 +42777,7 @@
         "Patient and kind"
       ],
       "correctIndex": 2,
-      "explanation": "The passage describes people as unholy, treacherous,headstrong, and lovers of pleasure, indicating morally corrupt conduct (2 Timothy 3:3-4).",
+      "explanation": "People will be unholy (3:2), traitors, headstrong, and lovers of pleasure rather than lovers of God (2 Timothy 3:2-4).",
       "refStart": "2 Timothy 3:1",
       "refEnd": "2 Timothy 3:10"
     },
@@ -44317,7 +44317,7 @@
         "He pleads for Israel’s forgiveness"
       ],
       "correctIndex": 2,
-      "explanation": "Amos asserts that he was called by God to prophecy, and he cannot stop what God has commanded him to do (Amos 7:15).",
+      "explanation": "Amos said the LORD took him from following the flock and said, 'Go, prophesy to my people Israel' (Amos 7:15).",
       "refStart": "Amos 7:15",
       "refEnd": "Amos 7:15"
     },
@@ -44893,11 +44893,11 @@
       "options": [
         "They are necessary for faith",
         "They can be sources of salvation",
-        "They are of human origin and can weaken Christ’s headship",
+        "They are precepts and doctrines of men that perish with use",
         "They are eternal truths"
       ],
       "correctIndex": 2,
-      "explanation": "Paul states that human traditions and commandments can weaken Christ as the Head of the body, emphasizing Christ’s sufficiency (verse 20-22).",
+      "explanation": "Such ordinances \"perish with use\" and are \"according to the precepts and doctrines of men\" (Colossians 2:20-22).",
       "refStart": "Colossians 2:20",
       "refEnd": "Colossians 2:22"
     },
@@ -45169,15 +45169,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Paul instruct about greeting fellow believers in Colossians 4:7-8?",
+      "text": "Whom did Paul send to make his affairs known to the Colossians and comfort their hearts?",
       "options": [
-        "Send greetings via the church",
-        "Send greetings by special messengers",
-        "Write personal letters",
-        "Avoid contacting them directly"
+        "Tychicus",
+        "Demas",
+        "Aristarchus",
+        "Epaphras"
       ],
-      "correctIndex": 1,
-      "explanation": "Colossians 4:7-8 shows Paul sending greetings through Tychicus and Onesimus, indicating the importance of personal messengers in fellowship.",
+      "correctIndex": 0,
+      "explanation": "All Paul's affairs would be made known by Tychicus, whom he sent to know their circumstances and comfort their hearts (Colossians 4:7-8).",
       "refStart": "Colossians 4:7",
       "refEnd": "Colossians 4:8"
     },
@@ -46533,7 +46533,7 @@
       "options": [
         "Ringing a bell",
         "Praying three times a day",
-        "Fastings daily",
+        "Fasting daily",
         "Reading scriptures aloud"
       ],
       "correctIndex": 1,
@@ -49211,10 +49211,10 @@
       "sources": [],
       "text": "What should be done if you see your brother's ox or sheep straying?",
       "options": [
-        "Ignores it",
-        "Takes it for yourself",
-        "Brings it back to him",
-        "Keeps it until he notices"
+        "Ignore it",
+        "Take it for yourself",
+        "Bring it back to him",
+        "Keep it until he notices"
       ],
       "correctIndex": 2,
       "explanation": "Deuteronomy 22:1 instructs to bring back the stray animal to its owner, showing concern for others' property.",
@@ -55181,11 +55181,11 @@
       "options": [
         "Wisdom",
         "Strength",
-        "All the saints and for alertness",
+        "All the saints",
         "Victory"
       ],
       "correctIndex": 2,
-      "explanation": "Ephesians 6:18 encourages believers to pray for all saints and for alertness in perseverance and supplication.",
+      "explanation": "Paul urges 'praying at all times in the Spirit, and being watchful to this end in all perseverance and requests for all the saints' (Ephesians 6:18).",
       "refStart": "Ephesians 6:18",
       "refEnd": "Ephesians 6:18"
     },
@@ -59641,7 +59641,7 @@
       "options": [
         "Ten",
         "Five",
-        "eleven",
+        "Eleven",
         "Thirteen"
       ],
       "correctIndex": 0,
@@ -60102,7 +60102,7 @@
         "Tending his flock",
         "Praying at the temple",
         "Traveling through the wilderness",
-        "Building a altar"
+        "Building an altar"
       ],
       "correctIndex": 0,
       "explanation": "Moses was tending the flock of Jethro when he saw the burning bush, as described in Exodus 3:1.",
@@ -62605,7 +62605,7 @@
         "He ignored Moses"
       ],
       "correctIndex": 1,
-      "explanation": "In Exodus 8:8, Pharaoh asks Moses to pray to remove the frogs, showing a temporary response to the plague he requested.",
+      "explanation": "Pharaoh called Moses and Aaron and said, 'Entreat the LORD, that he take away the frogs from me and from my people' (Exodus 8:8).",
       "refStart": "Exodus 8:8",
       "refEnd": "Exodus 8:8"
     },
@@ -71185,7 +71185,7 @@
         "Lambs and turtledoves"
       ],
       "correctIndex": 2,
-      "explanation": "They offered 100 bulls, 200 rams, 400 lambs, and 12 male goats as a sin offering for all Israel (Ezra 6:17).",
+      "explanation": "They offered 100 bulls, 200 rams, and 400 lambs, \"and for a sin offering for all Israel, twelve male goats\" (Ezra 6:17).",
       "refStart": "Ezra 6:17",
       "refEnd": "Ezra 6:17"
     },
@@ -71421,7 +71421,7 @@
       "options": [
         "Ezra",
         "Hanani",
-        "Ahashuerus",
+        "Ahasuerus",
         "Sherebiah"
       ],
       "correctIndex": 0,
@@ -71646,7 +71646,7 @@
       ],
       "correctIndex": 0,
       "explanation": "Ezra tore his garment and robe, sat astonished until the evening offering, then fell on his knees and prayed (Ezra 9:3-5).",
-      "refStart": "Ezra 9:5",
+      "refStart": "Ezra 9:3",
       "refEnd": "Ezra 9:15"
     },
     {
@@ -74025,7 +74025,7 @@
         "Sarai to Hannah"
       ],
       "correctIndex": 0,
-      "explanation": "God changes her name from Sarai to Sarah, meaning 'princess,' as part of the covenant blessing in Genesis 17:15-16.",
+      "explanation": "God said, \"As for Sarai your wife, you shall not call her name Sarai, but her name shall be Sarah\" (Genesis 17:15).",
       "refStart": "Genesis 17:15",
       "refEnd": "Genesis 17:16"
     },
@@ -75621,7 +75621,7 @@
       "options": [
         "God requires Isaac to leave the land",
         "God's promises remain steadfast regardless of circumstances",
-        "God gives Isaac wealth only when she moved to Egypt",
+        "God gives Isaac wealth only when he moved to Egypt",
         "God’s blessings depend on Isaac’s actions"
       ],
       "correctIndex": 1,
@@ -81445,7 +81445,7 @@
         "By following the commandments"
       ],
       "correctIndex": 1,
-      "explanation": "\"We have been sanctified through the offering of the body of Jesus Christ once for all\" (Hebrews 10:10).",
+      "explanation": "\"By which will we have been sanctified through the offering of the body of Jesus Christ once for all\" (Hebrews 10:10).",
       "refStart": "Hebrews 10:10",
       "refEnd": "Hebrews 10:10"
     },
@@ -82197,7 +82197,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Who is described as a 'apostle and high priest' in Hebrews 3?",
+      "text": "Who is described as the 'Apostle and High Priest' in Hebrews 3?",
       "options": [
         "Moses",
         "Aaron",
@@ -82205,7 +82205,7 @@
         "David"
       ],
       "correctIndex": 2,
-      "explanation": "Hebrews 3:1 identifies Jesus as 'the apostle and high priest.' This emphasizes His unique role in leading and representing believers to God.",
+      "explanation": "\"Consider the Apostle and High Priest of our confession: Jesus\" (Hebrews 3:1).",
       "refStart": "Hebrews 3:1",
       "refEnd": "Hebrews 3:1"
     },
@@ -85365,7 +85365,7 @@
         "They have neglected festivals"
       ],
       "correctIndex": 1,
-      "explanation": "Hosea  describes Israel’s engagement in idol worship and turning away from the Lord as reasons for God's judgment (verse 10).",
+      "explanation": "Hosea 9:10 says they \"consecrated themselves to the shameful thing\" at Baal Peor, and judgment follows (Hosea 9:10-17).",
       "refStart": "Hosea 9:10",
       "refEnd": "Hosea 9:17"
     },
@@ -86026,7 +86026,7 @@
       ],
       "correctIndex": 0,
       "explanation": "Both songs begin, \"In that day you will say...\" (Isaiah 12:1, 4).",
-      "refStart": "Isaiah 12:4",
+      "refStart": "Isaiah 12:1",
       "refEnd": "Isaiah 12:6"
     },
     {
@@ -87985,9 +87985,9 @@
         "Jerusalem"
       ],
       "correctIndex": 0,
-      "explanation": "Isaiah 24:19-20 describes the earth being shaken and shattered, indicating a time of great upheaval and judgment.",
-      "refStart": "Isaiah 24:1",
-      "refEnd": "Isaiah 24:10"
+      "explanation": "\"The earth is utterly broken. The earth is torn apart. The earth is shaken violently\" (Isaiah 24:19).",
+      "refStart": "Isaiah 24:19",
+      "refEnd": "Isaiah 24:20"
     },
     {
       "id": "isaiah-24-2",
@@ -91640,12 +91640,12 @@
       "text": "What are the idols described as in Isaiah 46?",
       "options": [
         "Living beings",
-        "Quickly falling and powerless",
+        "Stooping and bowing down, unable to deliver",
         "Having great strength",
         "Able to deliver their worshippers"
       ],
       "correctIndex": 1,
-      "explanation": "Isaiah 46:2 describes idols as quickly falling and unable to deliver, highlighting their weakness.",
+      "explanation": "\"They stoop and they bow down together. They could not deliver the burden, but they have gone into captivity\" (Isaiah 46:2).",
       "refStart": "Isaiah 46:1",
       "refEnd": "Isaiah 46:2"
     },
@@ -92477,7 +92477,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What attitude does the servant of the Lord display in Isaiah 50:5-7? ",
+      "text": "What attitude does the servant of the Lord display in Isaiah 50:5-7?",
       "options": [
         "Rebellion and resistance",
         "Obedience and steadfastness",
@@ -92497,7 +92497,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What theme is central to Isaiah 50? ",
+      "text": "What theme is central to Isaiah 50?",
       "options": [
         "God’s justice",
         "The servant’s obedience and trust",
@@ -92517,7 +92517,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Isaiah 50:10 encourage believers to do? ",
+      "text": "What does Isaiah 50:10 encourage believers to do?",
       "options": [
         "Trust in the Lord and fear Him",
         "Seek worldly success",
@@ -92785,7 +92785,7 @@
         "He is silent"
       ],
       "correctIndex": 1,
-      "explanation": "Verses 14 describes the servant as being marred and beyond human semblance, contrasting with the glory of his role.",
+      "explanation": "Isaiah 52:14: 'his appearance was marred more than any man, and his form more than the sons of men.'",
       "refStart": "Isaiah 52:14",
       "refEnd": "Isaiah 52:15"
     },
@@ -93199,13 +93199,13 @@
       "sources": [],
       "text": "How does Isaiah describe God's mercy and forgiveness in Isaiah 55:7?",
       "options": [
-        "He will abundantly pardon those who turn to Him",
+        "He will freely pardon those who return to Him",
         "He will judge everyone strictly",
         "He will forgive only the righteous",
         "He will forget their sins after a year"
       ],
       "correctIndex": 0,
-      "explanation": "Isaiah 55:7 emphasizes that God is gracious and merciful, and He will abundantly pardon those who forsake their ways and turn to Him.",
+      "explanation": "Isaiah 55:7: 'Let him return to the LORD, and he will have mercy on him, to our God, for he will freely pardon.'",
       "refStart": "Isaiah 55:6",
       "refEnd": "Isaiah 55:7"
     },
@@ -93319,10 +93319,10 @@
       "sources": [],
       "text": "What does Isaiah 56 say about compassion for outcasts?",
       "options": [
-        " They should be avoided to maintain purity",
-        " They are to be welcomed and cared for",
-        " They must first convert to Judaism",
-        " They are excluded from God's promises"
+        "They should be avoided to maintain purity",
+        "They are to be welcomed and cared for",
+        "They must first convert to Judaism",
+        "They are excluded from God's promises"
       ],
       "correctIndex": 1,
       "explanation": "Isaiah 56:3–5 indicates that foreigners and eunuchs who keep God's covenant will be included and given a place within God's land, showing compassion for outcasts.",
@@ -93399,10 +93399,10 @@
       "sources": [],
       "text": "What is the significance of the eunuchs and foreigners in God's promises in Isaiah 56?",
       "options": [
-        " They are excluded from the promises of God",
-        " They are included with special privileges if they follow God's ways",
-        " They must first convert to the Jewish faith",
-        " They only receive blessings in the afterlife"
+        "They are excluded from the promises of God",
+        "They are included with special privileges if they follow God's ways",
+        "They must first convert to the Jewish faith",
+        "They only receive blessings in the afterlife"
       ],
       "correctIndex": 1,
       "explanation": "Isaiah 56:5-7: eunuchs who hold fast the covenant get 'an everlasting name,' and foreigners are brought to God's holy mountain and house of prayer.",
@@ -93419,10 +93419,10 @@
       "sources": [],
       "text": "What does Isaiah 56 indicate about God's attitude toward those who are faithful and obedient?",
       "options": [
-        " They will be honored and included in His covenant",
-        " They will be exempt from all burdens",
-        " They will only benefit in the temple of Jerusalem",
-        " They will have exemption from earthly consequences"
+        "They will be honored and included in His covenant",
+        "They will be exempt from all burdens",
+        "They will only benefit in the temple of Jerusalem",
+        "They will have exemption from earthly consequences"
       ],
       "correctIndex": 0,
       "explanation": "Isaiah 56 emphasizes that those who keep the Sabbath and do what is right will be honored and included in God's everlasting covenant and blessings.",
@@ -93817,15 +93817,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "In Isaiah 59, what is the Lord’s response to Israel’s iniquity?",
+      "text": "In Isaiah 59:1, what does the prophet say about the LORD's hand?",
       "options": [
-        "He redeems them instantly",
-        "His arm is not too short to save",
-        "He ignores their sins",
-        "He abandons His promise"
+        "It is not shortened, that it can't save",
+        "It is too weak to save",
+        "It is raised only against Israel's enemies",
+        "It has been withdrawn forever"
       ],
-      "correctIndex": 1,
-      "explanation": "Isaiah 59:1 reassures that God's arm is not too short to save, indicating His power, but sin is what hinders His saving action.",
+      "correctIndex": 0,
+      "explanation": "Isaiah 59:1: 'Behold, the LORD's hand is not shortened, that it can't save'; verse 2 says their iniquities have separated them from God.",
       "refStart": "Isaiah 59:1",
       "refEnd": "Isaiah 59:2"
     },
@@ -100645,7 +100645,7 @@
         "Edomites"
       ],
       "correctIndex": 0,
-      "explanation": "Jeremiah was instructed to bring the Rechabite family into the house of the Lord (Jeremiah 35:2), emphasizing their obedience to their ancestor Jehonadab.",
+      "explanation": "Jeremiah 35:2: 'Go to the house of the Rechabites... and bring them into the LORD's house.' They obeyed their father Jonadab (v6).",
       "refStart": "Jeremiah 35:1",
       "refEnd": "Jeremiah 35:3"
     },
@@ -100737,7 +100737,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Who was Jehonadab, the ancestor of the Rechabites?",
+      "text": "Who was Jonadab, the ancestor of the Rechabites?",
       "options": [
         "A prophet",
         "A king",
@@ -100745,7 +100745,7 @@
         "A priest"
       ],
       "correctIndex": 2,
-      "explanation": "Jehonadab was the ancestor who had given a command to his descendants to abstain from wine and certain lifestyle choices, which the Rechabites continued to follow (Jeremiah 35:6-7).",
+      "explanation": "Jeremiah 35:6: 'Jonadab the son of Rechab, our father, commanded us, saying, \"You shall drink no wine, neither you nor your children, forever.\"'",
       "refStart": "Jeremiah 35:6",
       "refEnd": "Jeremiah 35:8"
     },
@@ -105905,9 +105905,9 @@
         "All are blessed"
       ],
       "correctIndex": 2,
-      "explanation": "Bildad emphasizes that the wicked face destruction and punishment, contrasting with the righteous (verse 13).",
+      "explanation": "Job 18:13: 'The firstborn of death will devour his members.' Bildad concludes, 'Surely such are the dwellings of the unrighteous' (Job 18:21).",
       "refStart": "Job 18:13",
-      "refEnd": "Job 18:13"
+      "refEnd": "Job 18:21"
     },
     {
       "id": "job-18-7",
@@ -112380,12 +112380,12 @@
       "text": "How does Jesus describe the relationship between belief and His works?",
       "options": [
         "His works are independent of belief",
-        "Believing in Him will also do the works He does and greater",
+        "Whoever believes in Him will do His works, and greater ones",
         "Only the apostles can do His works",
         "Works are not important in faith"
       ],
       "correctIndex": 1,
-      "explanation": "Jesus tells His disciples that they will do the works He has been doing and even greater works, through faith (John 14:12).",
+      "explanation": "John 14:12: 'he who believes in me, the works that I do, he will do also; and he will do greater works than these.'",
       "refStart": "John 14:12",
       "refEnd": "John 14:14"
     },
@@ -114117,7 +114117,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What warning does Jesus give about those who hear his word and believe?",
+      "text": "What promise does Jesus give about those who hear his word and believe?",
       "options": [
         "They will face persecution",
         "They will have eternal life",
@@ -114165,7 +114165,7 @@
         "Ten loaves and no fishes"
       ],
       "correctIndex": 0,
-      "explanation": "Verses 9 states that there were five barley loaves and two fishes used to feed the crowd.",
+      "explanation": "John 6:9: 'There is a boy here who has five barley loaves and two fish.'",
       "refStart": "John 6:1",
       "refEnd": "John 6:14"
     },
@@ -115559,13 +115559,13 @@
       "sources": [],
       "text": "Who was the king of Jerusalem that attacked Gibeon after hearing about Joshua's victory?",
       "options": [
-        "Adonizedek",
+        "Adoni-Zedek",
         "Jabin",
         "Sihon",
         "Og"
       ],
       "correctIndex": 0,
-      "explanation": "The king of Jerusalem who attacked Gibeon was Adonizedek (Joshua 10:1).",
+      "explanation": "The king of Jerusalem who attacked Gibeon was Adoni-Zedek (Joshua 10:1).",
       "refStart": "Joshua 10:1",
       "refEnd": "Joshua 10:2"
     },
@@ -119602,7 +119602,7 @@
         "An angel of the Lord",
         "A prophet",
         "A priest",
-        "A Israelite leader"
+        "An Israelite leader"
       ],
       "correctIndex": 0,
       "explanation": "Judges 13 describes an angel of the Lord appearing to Manoah's wife, announcing the birth of Samson (verses 3-5).",
@@ -121185,7 +121185,7 @@
         "King Jabin"
       ],
       "correctIndex": 0,
-      "explanation": "Cushan-Rishathaim was the king of Aram who oppressed Israel and was the first oppressor mentioned in this chapter (Judges 3:8).",
+      "explanation": "The LORD sold Israel into the hand of Cushan Rishathaim king of Mesopotamia, the first oppressor in this chapter (Judges 3:8).",
       "refStart": "Judges 3:8",
       "refEnd": "Judges 3:11"
     },
@@ -122097,7 +122097,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Who was Abimelek in Judges 9?",
+      "text": "Who was Abimelech in Judges 9?",
       "options": [
         "A judge of Israel",
         "A son of Gideon",
@@ -122105,7 +122105,7 @@
         "A king of Edom"
       ],
       "correctIndex": 1,
-      "explanation": "Abimelek was one of Gideon's sons who sought to become king (Judges 9:1-2).",
+      "explanation": "Abimelech was one of Gideon's sons who sought to become king (Judges 9:1-2).",
       "refStart": "Judges 9:1",
       "refEnd": "Judges 9:10"
     },
@@ -122117,7 +122117,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How did Abimelek seek leadership over Shechem?",
+      "text": "How did Abimelech seek leadership over Shechem?",
       "options": [
         "By consulting priests",
         "By offering sacrifices",
@@ -122137,7 +122137,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was Abimelek's relationship with Gideon?",
+      "text": "What was Abimelech's relationship with Gideon?",
       "options": [
         "Gideon was his brother",
         "Gideon was his father",
@@ -122145,7 +122145,7 @@
         "Gideon was his grandson"
       ],
       "correctIndex": 1,
-      "explanation": "Abimelek was one of Gideon's sons (Judges 9:1).",
+      "explanation": "Abimelech was one of Gideon's sons (Judges 9:1).",
       "refStart": "Judges 9:1",
       "refEnd": "Judges 9:10"
     },
@@ -122157,7 +122157,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What did the leaders of Shechem do to support Abimelek?",
+      "text": "What did the leaders of Shechem do to support Abimelech?",
       "options": [
         "They sent him to Egypt",
         "They made him a priest",
@@ -122197,11 +122197,11 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How did Gaal challenge Abimelek’s rule?",
+      "text": "How did Gaal challenge Abimelech’s rule?",
       "options": [
-        "He sided with Abimelek",
-        "He paid tribute to Abimelek",
-        "He led a rebellion against Abimelek",
+        "He sided with Abimelech",
+        "He paid tribute to Abimelech",
+        "He led a rebellion against Abimelech",
         "He sought help from other tribes"
       ],
       "correctIndex": 2,
@@ -122217,7 +122217,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was the outcome for Abimelek at the end of Judges 9?",
+      "text": "What was the outcome for Abimelech at the end of Judges 9?",
       "options": [
         "He was crowned king",
         "He was struck by a millstone and then killed",
@@ -122237,7 +122237,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is a key lesson from the story of Abimelek in Judges 9?",
+      "text": "What is a key lesson from the story of Abimelech in Judges 9?",
       "options": [
         "God’s favor is based on military strength",
         "Leadership should be based on wisdom and righteousness",
@@ -122245,7 +122245,7 @@
         "Power can be maintained through deception"
       ],
       "correctIndex": 1,
-      "explanation": "The story highlights how Abimelek’s pursuit of power led to destruction, emphasizing the importance of righteous leadership aligned with God's ways (Judges 9).",
+      "explanation": "The story highlights how Abimelech’s pursuit of power led to destruction, emphasizing the importance of righteous leadership aligned with God's ways (Judges 9).",
       "refStart": "Judges 9:1",
       "refEnd": "Judges 9:54"
     },
@@ -126157,7 +126157,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is the minimum valuation for a male between 5 and 20 years old in Leviticus 27?",
+      "text": "What is the valuation of a male from five to twenty years old in Leviticus 27:5?",
       "options": [
         "10 shekels",
         "20 shekels",
@@ -126165,7 +126165,7 @@
         "15 shekels"
       ],
       "correctIndex": 1,
-      "explanation": "Leviticus 27:5 specifies that a male between 5 and 20 years old is valued at 20 shekels.",
+      "explanation": "'If the person is from five years old to twenty years old, then your valuation shall be for a male twenty shekels' (Leviticus 27:5).",
       "refStart": "Leviticus 27:4",
       "refEnd": "Leviticus 27:5"
     },
@@ -128337,7 +128337,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Who is Jesus addressing in Luke 15?",
+      "text": "In Luke 15, to whom did Jesus tell the parables in answer to their murmuring?",
       "options": [
         "Tax collectors and sinners",
         "Pharisees and scribes",
@@ -128345,9 +128345,9 @@
         "Roman officials"
       ],
       "correctIndex": 1,
-      "explanation": "Jesus is speaking to Pharisees and scribes who questioned him about welcoming sinners (Luke 15:1-2).",
+      "explanation": "The Pharisees and the scribes murmured, 'This man welcomes sinners, and eats with them.' He told them this parable (Luke 15:2-3).",
       "refStart": "Luke 15:1",
-      "refEnd": "Luke 15:2"
+      "refEnd": "Luke 15:3"
     },
     {
       "id": "luke-15-2",
@@ -129905,7 +129905,7 @@
         "He cursed Jesus"
       ],
       "correctIndex": 1,
-      "explanation": "Luke 23:42-43 records the penitent thief asking Jesus to remember him, and Jesus responses with a promise of salvation.",
+      "explanation": "Luke 23:42-43 records the penitent criminal asking Jesus to remember him, and Jesus responds with a promise of paradise.",
       "refStart": "Luke 23:39",
       "refEnd": "Luke 23:43"
     },
@@ -130839,13 +130839,13 @@
       "sources": [],
       "text": "Whose wife was Joanna, one of the women who supported Jesus?",
       "options": [
-        "Chuza, Herod's steward",
+        "Chuzas, Herod's steward",
         "Zacchaeus",
         "Jairus",
         "Peter"
       ],
       "correctIndex": 0,
-      "explanation": "Joanna was the wife of Chuza, Herod's steward (Luke 8:3).",
+      "explanation": "Joanna was the wife of Chuzas, Herod's steward (Luke 8:3).",
       "refStart": "Luke 8:2",
       "refEnd": "Luke 8:3"
     },
@@ -131560,12 +131560,12 @@
       "text": "In Malachi 3, how is the Lord described in relation to His coming?",
       "options": [
         "Like a mighty warrior",
-        "Like a refiners fire",
+        "Like a refiner's fire",
         "Like a shepherd",
         "Like a prince of peace"
       ],
       "correctIndex": 1,
-      "explanation": "Malachi 3:2 describes the Lord as a refiner and purifier, emphasizing His role in cleansing and refining His people in preparation for His coming.",
+      "explanation": "'For he is like a refiner's fire, and like launderers' soap' (Malachi 3:2).",
       "refStart": "Malachi 3:1",
       "refEnd": "Malachi 3:3"
     },
@@ -132997,7 +132997,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Where does Jesus go after His conversation in Matthew 19?",
+      "text": "At the start of Matthew 19, where did Jesus go when He had finished these words?",
       "options": [
         "To Jerusalem",
         "To the region of Judea beyond the Jordan",
@@ -133985,9 +133985,9 @@
         "The rebuilding of the temple"
       ],
       "correctIndex": 1,
-      "explanation": "Matthew 24:4-5 warns about false Christ and false prophets who will deceive many, indicating one of the signs of the end times.",
-      "refStart": "Matthew 24:4",
-      "refEnd": "Matthew 24:5"
+      "explanation": "'Many false prophets will arise and will lead many astray' (Matthew 24:11).",
+      "refStart": "Matthew 24:11",
+      "refEnd": "Matthew 24:11"
     },
     {
       "id": "matthew-24-3",
@@ -135120,7 +135120,7 @@
       "text": "In Matthew 6:1-4, which act does Jesus say to do in secret?",
       "options": [
         "Praying",
-        "Fastings",
+        "Fasting",
         "Giving to the needy",
         "Reading Scripture"
       ],
@@ -137400,7 +137400,7 @@
       "text": "What was the purpose of the covenant vows in Nehemiah 10?",
       "options": [
         "To renew faith and obedience",
-        "To received divine blessings",
+        "To receive divine blessings",
         "To form political alliances",
         "To establish new laws"
       ],
@@ -138217,7 +138217,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": " How did Sanballat react to the rebuilding efforts?",
+      "text": "How did Sanballat react to the rebuilding efforts?",
       "options": [
         "He mocked and despised them",
         "He offered support",
@@ -138237,7 +138237,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": " What strategy did Sanballat and Tobiah use to oppose the work?",
+      "text": "What strategy did Sanballat and Tobiah use to oppose the work?",
       "options": [
         "Mockery and ridicule",
         "Bribery of workers",
@@ -138257,7 +138257,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": " How did Nehemiah respond to the threats from enemies?",
+      "text": "How did Nehemiah respond to the threats from enemies?",
       "options": [
         "He prayed and set a guard",
         "He retreated",
@@ -138297,7 +138297,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": " What attitude did Nehemiah show when he told the people to fight for their families?",
+      "text": "What attitude did Nehemiah show when he told the people to fight for their families?",
       "options": [
         "Encouragement and resolve",
         "Fear and retreat",
@@ -138337,7 +138337,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": " What overall theme can be derived from Nehemiah 4 about perseverance?",
+      "text": "What overall theme can be derived from Nehemiah 4 about perseverance?",
       "options": [
         "Keeping faith in God during opposition",
         "Ignoring external threats",
@@ -139360,7 +139360,7 @@
       "text": "Who was responsible for blowing the trumpets in the community?",
       "options": [
         "The priests",
-        "The leaders of tribe",
+        "The leaders of the tribes",
         "The leaders of the clans",
         "The appointed trumpeters"
       ],
@@ -144085,7 +144085,7 @@
         "The census of Israel"
       ],
       "correctIndex": 0,
-      "explanation": "Numbers 6 focuses on the Nazarite vow, detailing its guidelines and restrictions for those who choose to dedicate themselves to the Lord in this way (Numbers 6:1-21).",
+      "explanation": "Numbers 6 focuses on the Nazirite vow, detailing its guidelines and restrictions for those who choose to dedicate themselves to the Lord in this way (Numbers 6:1-21).",
       "refStart": "Numbers 6:1",
       "refEnd": "Numbers 6:21"
     },
@@ -144097,7 +144097,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to Numbers 6, what are Nazarites not allowed to do?",
+      "text": "According to Numbers 6, what are Nazirites not allowed to do?",
       "options": [
         "Live in tents",
         "Consume wine or strong drink",
@@ -144117,7 +144117,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is the symbol of the Nazarite's total dedication to God as described in Numbers 6?",
+      "text": "What is the symbol of the Nazirite's total dedication to God as described in Numbers 6?",
       "options": [
         "A special robe",
         "A locked door",
@@ -144125,7 +144125,7 @@
         "A ring on the finger"
       ],
       "correctIndex": 2,
-      "explanation": "The Nazarite vow includes not cutting hair for the duration of the vow, symbolizing their commitment to God's holiness (Numbers 6:5).",
+      "explanation": "The Nazirite vow includes not cutting hair for the duration of the vow, symbolizing their commitment to God's holiness (Numbers 6:5).",
       "refStart": "Numbers 6:5",
       "refEnd": "Numbers 6:8"
     },
@@ -144137,7 +144137,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What offerings are Nazarites required to bring at the end of their vow, according to Numbers 6?",
+      "text": "What offerings are Nazirites required to bring at the end of their vow, according to Numbers 6?",
       "options": [
         "Only a pair of turtledoves",
         "A male lamb for a burnt offering, a ewe lamb for a sin offering, and a ram for peace offerings",
@@ -144157,7 +144157,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is the purpose of the Nazarite vow as indicated in Numbers 6?",
+      "text": "What is the purpose of the Nazirite vow as indicated in Numbers 6?",
       "options": [
         "To serve as a judge among Israel",
         "To dedicate oneself to God's service for a period",
@@ -144165,7 +144165,7 @@
         "To enter a special college"
       ],
       "correctIndex": 1,
-      "explanation": "The Nazarite vow is a form of dedication to God for a specified period, involving certain restrictions as detailed in Numbers 6.",
+      "explanation": "The Nazirite vow is a form of dedication to God for a specified period, involving certain restrictions as detailed in Numbers 6.",
       "refStart": "Numbers 6:2",
       "refEnd": "Numbers 6:21"
     },
@@ -144217,7 +144217,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is the significance of the Nazarite vow in Numbers 6?",
+      "text": "What is the significance of the Nazirite vow in Numbers 6?",
       "options": [
         "A lifelong commitment to serving in the temple",
         "A temporary special dedication to God",
@@ -144225,7 +144225,7 @@
         "A punishment for sins"
       ],
       "correctIndex": 1,
-      "explanation": "The Nazarite vow was a temporary dedication to God, with specific rules, for the period of the vow, highlighting personal commitment and holiness (Numbers 6).",
+      "explanation": "The Nazirite vow was a temporary dedication to God, with specific rules, for the period of the vow, highlighting personal commitment and holiness (Numbers 6).",
       "refStart": "Numbers 6:1",
       "refEnd": "Numbers 6:21"
     },
@@ -150345,9 +150345,9 @@
         "Sacrifices made at the temple"
       ],
       "correctIndex": 2,
-      "explanation": "Wisdom offers her flesh (or food), bread, and wine, symbolizing nourishment and pleasure in understanding, as seen in verse 5.",
-      "refStart": "Proverbs 9:5",
-      "refEnd": "Proverbs 9:6"
+      "explanation": "Wisdom \"has prepared her meat. She has mixed her wine\" (Proverbs 9:2), then invites, \"Come, eat some of my bread, Drink some of the wine which I have mixed!\" (Proverbs 9:5).",
+      "refStart": "Proverbs 9:2",
+      "refEnd": "Proverbs 9:5"
     },
     {
       "id": "proverbs-9-5",
@@ -150697,7 +150697,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What attitude do Psalm 100 urge the psalmist and worshippers to have toward God?",
+      "text": "What attitude does Psalm 100:2 urge worshippers to have toward God?",
       "options": [
         "Serve Him with gladness",
         "Serve Him out of duty",
@@ -152697,12 +152697,12 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Psalm 113 calls the land to praise the Lord from where?",
+      "text": "According to Psalm 113:3, from where to where is the LORD's name to be praised?",
       "options": [
-        "In the wilderness",
-        "From the heavens",
-        "From the rising to the setting sun",
-        "From the east and west"
+        "From the wilderness to the sea",
+        "From the heavens to the depths",
+        "From the rising of the sun to its going down",
+        "From Dan to Beersheba"
       ],
       "correctIndex": 2,
       "explanation": "\"From the rising of the sun to its going down, the LORD's name is to be praised\" (Psalm 113:3).",
@@ -152725,7 +152725,7 @@
         "Mediterranean Sea"
       ],
       "correctIndex": 0,
-      "explanation": "Psalms 114 refers to the crossing of the Red Sea when the Israelites escaped Egypt, marked by the verse mentioning the sea 'fearing' and 'retreating.'",
+      "explanation": "Psalm 114 recalls Israel leaving Egypt and the Red Sea crossing: \"The sea saw it, and fled. The Jordan was driven back\" (Psalm 114:3).",
       "refStart": "Psalms 114:1",
       "refEnd": "Psalms 114:3"
     },
@@ -156217,7 +156217,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "In Psalms 134, what is the relationship between worship over God and God's blessing?",
+      "text": "In Psalms 134, what is the relationship between worship of God and God's blessing?",
       "options": [
         "Worship invites blessing from God",
         "Blessing comes only through sacrifice",
@@ -157465,7 +157465,7 @@
         "Repentance for sins"
       ],
       "correctIndex": 1,
-      "explanation": "Throughout Psalms 141, the psalmist shows a attitude of prayerful reliance on God, asking for protection, guidance, and help against temptation and enemies.",
+      "explanation": "Throughout Psalms 141, the psalmist shows an attitude of prayerful reliance on God, asking for protection, guidance, and help against temptation and enemies.",
       "refStart": "Psalms 141:1",
       "refEnd": "Psalms 141:10"
     },
@@ -157645,7 +157645,7 @@
         "God is a righteous king"
       ],
       "correctIndex": 1,
-      "explanation": "Throughout Psalms 142, David expresses reliance on God as his refuge and helps in times of trouble, emphasizing God's presence and aid.",
+      "explanation": "David calls the LORD \"my refuge, my portion in the land of the living\" (Psalm 142:5) and cries to Him for help in his desperate need (Psalm 142:6).",
       "refStart": "Psalms 142:1",
       "refEnd": "Psalms 142:7"
     },
@@ -158905,9 +158905,9 @@
         "They will offer sacrifices"
       ],
       "correctIndex": 1,
-      "explanation": "Psalm 15 states that those who are crooked or do wrong will not be able to dwell with God, highlighting the importance of righteousness (verse 4).",
-      "refStart": "Psalms 15:4",
-      "refEnd": "Psalms 15:4"
+      "explanation": "Psalm 15 asks who shall dwell on God's holy hill and answers, \"He who walks blamelessly and does what is right\" (Psalm 15:1-2), implying wrongdoers will not.",
+      "refStart": "Psalms 15:1",
+      "refEnd": "Psalms 15:2"
     },
     {
       "id": "psalms-15-8",
@@ -159345,7 +159345,7 @@
         "As being freed from all suffering"
       ],
       "correctIndex": 2,
-      "explanation": "Verses 15 speaks of the psalmist’s hope to see God's face in righteousness and be satisfied when he awakes, highlighting faith in eternal communion with God.",
+      "explanation": "\"As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form\" (Psalm 17:15).",
       "refStart": "Psalms 17:15",
       "refEnd": "Psalms 17:15"
     },
@@ -163797,7 +163797,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Psalms 46 imply about God's control over nature? ",
+      "text": "What does Psalms 46 imply about God's control over nature?",
       "options": [
         "He is unaware of natural events",
         "He controls and commands natural phenomena",
@@ -163925,7 +163925,7 @@
         "In solitude"
       ],
       "correctIndex": 2,
-      "explanation": "Verse 14 describes Zion as being led by God for salvation, emphasizing divine guidance.",
+      "explanation": "Psalm 48:14: 'For this God is our God forever and ever. He will be our guide even to death.'",
       "refStart": "Psalms 48:14",
       "refEnd": "Psalms 48:14"
     },
@@ -164060,7 +164060,7 @@
       "text": "What does Psalms 49 warn about calamity and wealth?",
       "options": [
         "Wealth cannot deliver from death",
-        " Wealth prevents calamity",
+        "Wealth prevents calamity",
         "Calamity only affects the wicked",
         "Wealth guarantees safety"
       ],
@@ -174639,13 +174639,13 @@
       "sources": [],
       "text": "What is the main invitation at the end of Revelation 22?",
       "options": [
-        "Come, and let the one who hears say 'Come' ",
+        "The Spirit and the bride say, 'Come!'",
         "Come to the mountain of God",
         "Come, let us worship",
         "Come and see the Lamb"
       ],
       "correctIndex": 0,
-      "explanation": "Revelation 22:17 invites all to come and receive the water of life freely, symbolizing open access to salvation.",
+      "explanation": "Revelation 22:17: 'The Spirit and the bride say, \"Come!\" He who hears, let him say, \"Come!\"... He who desires, let him take the water of life freely.'",
       "refStart": "Revelation 22:17",
       "refEnd": "Revelation 22:17"
     },
