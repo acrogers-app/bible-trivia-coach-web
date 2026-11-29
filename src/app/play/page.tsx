@@ -3066,7 +3066,7 @@ function DailyReadingScreen(props: {
                   color: 'var(--btc-ink)',
                   // Native voice: no word events, so the verse being read is highlighted.
                   ...(native && activeVerseIdx === idx
-                    ? { backgroundColor: 'var(--btc-selected-bg)', borderRadius: 8, padding: '2px 6px', margin: '0 -6px 6px' }
+                    ? { backgroundColor: 'var(--btc-selected-bg)', borderRadius: 8, padding: '2px 6px', marginLeft: -6, marginRight: -6 }
                     : {}),
                 }}
               >
@@ -4841,7 +4841,7 @@ function PassageInline(props: {
                 style={{
                   marginBottom: 4, fontSize: 13, color: 'var(--btc-ink)',
                   ...(native && activeVerseIdx === idx
-                    ? { backgroundColor: 'var(--btc-selected-bg)', borderRadius: 8, padding: '2px 6px', margin: '0 -6px 4px' }
+                    ? { backgroundColor: 'var(--btc-selected-bg)', borderRadius: 8, padding: '2px 6px', marginLeft: -6, marginRight: -6 }
                     : {}),
                 }}
               >
