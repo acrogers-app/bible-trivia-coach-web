@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { CHECK_SIZE, TOPIC_TYPE_LABEL, type TopicType } from '../../lib/learn/content';
 import { summarize, suggestNext } from '../../lib/learn/progress';
 import { useLearnData, useLearnProgress, useNow, useUsableTopics } from '../../lib/learn/useLearn';
-import { LearnFrame, LoadingOrError } from '../../components/learn/LearnChrome';
+import { LearnFrame, LoadingOrError, useLearnSplit } from '../../components/learn/LearnChrome';
 
 const TYPE_ORDER: TopicType[] = ['theme', 'person', 'book'];
 
@@ -16,14 +16,21 @@ export default function LearnHomePage() {
 
   const allIds = topics.flatMap((t) => t.lessons.map((l) => l.id));
   const overall = summarize(progress, allIds, now);
-
-  return (
-    <LearnFrame back={{ href: '/play', label: 'Play' }} preview={!!data?.preview}>
+  // Two panes (iPhone Duo inner display, iPad): the intro on one side, the topics on the other.
+  const split = useLearnSplit();
+  const intro = (
+    <>
       <h1 style={{ marginTop: 0, marginBottom: 4 }}>Learn</h1>
       <p className="btc-text-muted" style={{ marginTop: 0 }}>
         Short guided lessons on Bible topics. Each lesson shows the Scripture first, then a
         simple explanation, then a {CHECK_SIZE}-question check.
       </p>
+    </>
+  );
+
+  return (
+    <LearnFrame preview={!!data?.preview} aside={split ? { label: 'Learn', content: intro } : null}>
+      {!split && intro}
 
       {!data ? (
         <LoadingOrError error={error} />

@@ -6,6 +6,7 @@
 
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import {
+  mergePreviewFixture,
   usableLessons,
   type CheckQuestion,
   type LearnContent,
@@ -43,18 +44,15 @@ async function load(): Promise<LearnData> {
     fetchJson<{ questions: CheckQuestion[] }>('/packs/trivia_core_en_v1.json'),
   ]);
   let topics = content.topics;
+  let bank = new Map(pack.questions.map((q) => [q.id, q]));
   if (LEARN_PREVIEW) {
-    // Preview builds only: draft fixture copied in from content/learn/preview.json
-    // (see content/learn/README.md). Never present in release builds.
-    const fixture = await fetchJson<LearnContent>('/data/learn_preview_fixture.json');
-    const byId = new Map(fixture.topics.map((t) => [t.id, t]));
-    topics = topics.map((t) => byId.get(t.id) ?? t);
+    // Preview builds only: draft fixture copied in from content/learn/preview.json or a
+    // draft in content/learn/drafts/ (see content/learn/README.md). Never present in
+    // release builds. Draft topics are added; draft check questions join the bank.
+    const fixture = await fetchJson<LearnContent & { questions?: CheckQuestion[] }>('/data/learn_preview_fixture.json');
+    ({ topics, bank } = mergePreviewFixture(topics, bank, fixture));
   }
-  return {
-    topics,
-    bank: new Map(pack.questions.map((q) => [q.id, q])),
-    preview: LEARN_PREVIEW,
-  };
+  return { topics, bank, preview: LEARN_PREVIEW };
 }
 
 export function loadLearnData(): Promise<LearnData> {

@@ -29,6 +29,8 @@ import { subscribeLS } from '../../lib/gameFx';
 import { getThemePref, setThemePref, type ThemePref } from '../../lib/theme';
 import { useIsPro } from '../../lib/pro';
 import { restorePro, usePurchasesAvailable, type RestoreResult } from '../../lib/iap';
+import { isNoveltyVoice, voiceQualityTier } from '../../lib/speech';
+import { listNativeVoices, nativeSpeak, nativeStop, nativeTtsAvailable, type NativeVoice } from '../../lib/nativeTts';
 
 type VoiceOpt = SpeechSynthesisVoice;
 
@@ -61,7 +63,8 @@ function voiceScore(v: VoiceOpt, targetLang: string) {
   const target = (targetLang || '').toLowerCase();
   const vlang = (v.lang || '').toLowerCase();
 
-  let s = 0;
+  // Downloaded Premium/Enhanced Apple voices first (same ranking as Learn's voice picker).
+  let s = voiceQualityTier(v) * 100;
   if (vlang === target) s += 20;
   if (primaryLang(v.lang) === primaryLang(targetLang)) s += 10;
 
@@ -76,7 +79,7 @@ function voiceScore(v: VoiceOpt, targetLang: string) {
   if (n.includes('victoria')) s += 35;
 
   if (v.default) s += 30;
-  if (isBlockedVoiceName(v.name)) s -= 999;
+  if (isBlockedVoiceName(v.name) || isNoveltyVoice(v)) s -= 999;
 
   return s;
 }
@@ -102,6 +105,17 @@ export default function SettingsPage() {
   const [voices, setVoices] = useState<VoiceOpt[]>([]);
   const [status, setStatus] = useState<string>('');
   const [isNative] = useState<boolean>(() => isNativeApp());
+  const [playerName, setPlayerName] = useState<string>(() => {
+    try { return (window.localStorage.getItem('btc_player_name') || '').trim(); } catch { return ''; }
+  });
+  function editName() {
+    const value = (window.prompt('What should Coach call you?', playerName) ?? playerName).trim();
+    try {
+      if (value) window.localStorage.setItem('btc_player_name', value);
+      else window.localStorage.removeItem('btc_player_name');
+    } catch {}
+    setPlayerName(value);
+  }
   const duo = useDuoSplit();
   const familyOn = useSyncExternalStore(onFamilyModeChanged, isFamilyMode, () => false);
   const [familyPin, setFamilyPin] = useState<string>('');
@@ -131,7 +145,25 @@ export default function SettingsPage() {
     applySettingsToDocument(saved);
   }, [saved]);
 
+  // In the iOS app the voices come from the native engine, which (unlike the web view) also has
+  // the Enhanced/Premium voices downloaded in iOS Settings. Re-read on return to the app, so a
+  // voice downloaded meanwhile shows up.
+  const [nativeVoices] = useState<boolean>(() => nativeTtsAvailable());
   useEffect(() => {
+    if (!nativeVoices) return;
+    const load = () => {
+      if (document.hidden) return;
+      listNativeVoices()
+        .then((list) => setVoices(list.map((v) => ({ ...v, default: false, localService: true }) as unknown as VoiceOpt)))
+        .catch(() => {});
+    };
+    load();
+    document.addEventListener('visibilitychange', load);
+    return () => { document.removeEventListener('visibilitychange', load); void nativeStop(); };
+  }, [nativeVoices]);
+
+  useEffect(() => {
+    if (nativeVoices) return;
     function load() {
       try {
         const v = window.speechSynthesis?.getVoices?.() ?? [];
@@ -147,7 +179,7 @@ export default function SettingsPage() {
         window.speechSynthesis?.removeEventListener?.('voiceschanged', load);
       } catch {}
     };
-  }, []);
+  }, [nativeVoices]);
 
   // Settings are only applied on Save — not during editing
 
@@ -229,12 +261,18 @@ export default function SettingsPage() {
   }
 
   function testVoice() {
+    const sampleText = 'In the beginning, God created the heavens and the earth.';
+    if (nativeVoices) {
+      const chosen = draft.readerVoiceURI ? voices.find((x) => x.voiceURI === draft.readerVoiceURI) : null;
+      const use = (chosen || best) as unknown as NativeVoice | null;
+      void nativeStop().then(() => nativeSpeak(sampleText, use, draft.readerRate)).catch(() => {});
+      return;
+    }
     try {
       if (!('speechSynthesis' in window)) return;
 
       window.speechSynthesis.cancel();
-      const sample = 'In the beginning, God created the heavens and the earth.';
-      const u = new SpeechSynthesisUtterance(sample);
+      const u = new SpeechSynthesisUtterance(sampleText);
 
       u.lang = draft.readerLang || 'en-US';
       u.rate = draft.readerRate;
@@ -259,6 +297,15 @@ export default function SettingsPage() {
       <>
         <h1 style={{ marginTop: 0 }}>Settings</h1>
         <p className="btc-text-muted">Preview changes, then Save.</p>
+        {/* Your name (moved here from the Play home page). Saved right away, like before. */}
+        <div style={{ ...card, display: 'flex', alignItems: 'center', gap: 12 }}>
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <div style={labelSmall}>Your name</div>
+            <div style={{ fontWeight: 700, marginTop: 2 }}>{playerName || 'Not set'}</div>
+            <div className="btc-text-muted" style={{ fontSize: 12, marginTop: 2 }}>What Coach calls you.</div>
+          </div>
+          <button type="button" onClick={editName} style={btn}>{playerName ? 'Change' : 'Add name'}</button>
+        </div>
       </>
     ),
     appearance: (
@@ -406,6 +453,14 @@ export default function SettingsPage() {
 
             <div style={{ marginTop: 10, padding: 12, borderRadius: 14, background: 'var(--btc-elevated)', border: '1px solid var(--btc-border)' }}>
               <div style={{ fontWeight: 900, marginBottom: 6 }}>Voice quality</div>
+              {nativeVoices ? (
+              <div style={{ fontSize: 12, lineHeight: 1.6, color: 'var(--btc-text-mid)' }}>
+                For a more natural voice, download a free <strong>Premium</strong> or <strong>Enhanced</strong> voice:
+                iPhone <strong>Settings › Accessibility › Read &amp; Speak › Voices › English</strong>.
+                It appears in the list below when you come back.<br /><br />
+                Best detected: <strong>{best ? `${best.name} (${best.lang})` : 'Unknown'}</strong>
+              </div>
+              ) : (
               <div style={{ fontSize: 12, lineHeight: 1.6, color: 'var(--btc-text-mid)' }}>
                 Voice quality depends on your browser/device.<br />
                 For the most natural voice on Apple devices, <strong>Safari</strong> is recommended.<br />
@@ -413,6 +468,7 @@ export default function SettingsPage() {
                 Best detected: <strong>{best ? `${best.name} (${best.lang})` : 'Unknown'}</strong><br />
                 Google voices available: <strong>{googleAvail ? 'Yes' : 'No'}</strong>
               </div>
+              )}
             </div>
 
             <div style={{ marginTop: 12, display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
@@ -427,7 +483,7 @@ export default function SettingsPage() {
               <option value="">{autoLabel}</option>
               {voiceOptions.map((v) => (
                 <option key={v.voiceURI} value={v.voiceURI}>
-                  {v.name} ({v.lang}){v.default ? ' • default' : ''}
+                  {v.name} ({v.lang}){voiceQualityTier(v) === 3 && !/premium/i.test(v.name) ? ' • Premium' : ''}{voiceQualityTier(v) === 2 && !/enhanced/i.test(v.name) ? ' • Enhanced' : ''}{v.default ? ' • default' : ''}
                 </option>
               ))}
             </select>
@@ -448,9 +504,9 @@ export default function SettingsPage() {
     ),
     purchases: (
       <>
-        {/* Restore is meaningless where no purchase path exists (Android
-            free-tier build) — gate inside the card so hook order is stable. */}
-        {isNative && <PurchasesCard />}
+        {/* Pro lives here, not on the Play home. The card hides itself where no purchase
+            path exists (Android free-tier build); Restore shows only in the iOS app. */}
+        <PurchasesCard native={isNative} />
       </>
     ),
     saveBar: (
@@ -576,7 +632,7 @@ function ThemeCard() {
 
 // ── Purchases (iOS only): explicit user-initiated Restore Purchases with
 // visible success/failure feedback — required by App Review Guideline 3.1.1.
-function PurchasesCard() {
+function PurchasesCard({ native }: { native: boolean }) {
   const pro = useIsPro();
   const purchasable = usePurchasesAvailable();
   const [state, setState] = useState<'idle' | 'working' | RestoreResult>('idle');
@@ -595,16 +651,25 @@ function PurchasesCard() {
 
   return (
     <div style={card}>
-      <h2 style={h2}>Purchases</h2>
+      <h2 style={h2}>Bible Study Coach Pro</h2>
       <div className="btc-text-muted" style={{ marginTop: 6, fontSize: 13 }}>
         {pro
           ? 'Bible Study Coach Pro is unlocked on this device. Thank you!'
-          : 'Already bought Bible Study Coach Pro? Restore it here on any device signed in to the same Apple ID.'}
+          : native
+            ? 'Unlimited challenges, all difficulty levels, family game history, and more. Already bought it? Restore it on any device signed in to the same Apple ID.'
+            : 'Unlimited challenges, all difficulty levels, family game history, and more.'}
       </div>
       <div style={{ display: 'flex', gap: 10, alignItems: 'center', marginTop: 10, flexWrap: 'wrap' }}>
+        {!pro && purchasable && (
+          <Link href="/pricing" style={{ ...btn, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', fontWeight: 800 }}>
+            Unlock Pro →
+          </Link>
+        )}
+        {native && (
         <button type="button" onClick={onRestore} disabled={state === 'working'} style={btn}>
           {state === 'working' ? 'Restoring…' : 'Restore Purchases'}
         </button>
+        )}
         {state === 'restored' && (
           <span style={{ fontSize: 13, fontWeight: 600, color: 'var(--btc-accent-deep)' }}>
             ✓ Purchases restored.

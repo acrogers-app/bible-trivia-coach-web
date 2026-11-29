@@ -17,6 +17,7 @@ import fs from "node:fs";
 import path from "node:path";
 import Database from "better-sqlite3";
 import { passageAudioProblems } from "./learnVoices.mjs";
+import { familySessionProblems } from "../src/lib/learn/content.ts";
 
 const CHECK_SIZE = 5;
 const SHIPPED = "public/data/topics_en_v1.json";
@@ -71,6 +72,26 @@ function validateFile(file, { shipped }) {
   }
   if (data.version !== 1 || !Array.isArray(data.topics)) return err(file, "expected { version: 1, topics: [] }");
 
+  // Draft files may carry their own check questions (preview builds only). Never in the shipped file.
+  const draftQuestionIds = new Set();
+  if (data.questions !== undefined) {
+    if (shipped) err(file, `"questions" is not allowed in the shipped file; add approved questions to ${PACK}`);
+    if (!Array.isArray(data.questions)) err(file, `"questions" must be an array`);
+    for (const q of Array.isArray(data.questions) ? data.questions : []) {
+      const qw = `draft question ${q?.id ?? "?"}`;
+      if (!q?.id || draftQuestionIds.has(q.id) || bank.has(q.id)) err(file, `${qw}: missing, duplicate or already-used id`);
+      draftQuestionIds.add(q?.id);
+      if (!q?.text || !Array.isArray(q.options) || q.options.length < 2) err(file, `${qw}: needs text and at least two options`);
+      if (!Number.isInteger(q?.correctIndex) || q.correctIndex < 0 || q.correctIndex >= (q.options?.length ?? 0)) err(file, `${qw}: correctIndex out of range`);
+      if (!q?.explanation) err(file, `${qw}: missing explanation`);
+      for (const r of [q?.refStart, q?.refEnd]) {
+        const p = parseRef(r);
+        if (!p || !verseExists.get(p.bookId, p.chapter, p.verse)) err(file, `${qw}: reference not found in the World English Bible (${r})`);
+      }
+      scanWording(file, qw, `${q?.text ?? ""} ${(q?.options ?? []).join(" ")} ${q?.explanation ?? ""}`);
+    }
+  }
+
   const topicIds = new Set();
   const lessonIds = new Set();
   for (const t of data.topics) {
@@ -118,9 +139,22 @@ function validateFile(file, { shipped }) {
         }
       }
 
+      if (l.family !== undefined) {
+        for (const problem of familySessionProblems(l.family)) err(file, `${lw}: ${problem}`);
+        const f = l.family ?? {};
+        for (const [k, v] of [["parentIntro", f.parentIntro], ["safetyNote", f.safetyNote], ["prayer", f.prayer],
+          ["activity", [f.activity?.title, f.activity?.intro, ...(f.activity?.steps ?? []), f.activity?.followUp].join(" ")],
+          ...(f.discussion ?? []).map((q, i) => [`discussion ${i + 1}`, q])]) {
+          scanWording(file, `${lw} family ${k}`, v);
+        }
+      }
+
       const ids = Array.isArray(l.questionIds) ? l.questionIds : [];
-      const missing = ids.filter((id) => !bank.has(id));
+      // Draft question ids may resolve to the file's own draft questions; approved ones must be in the pack.
+      const missing = ids.filter((id) => !bank.has(id) && (approved || !draftQuestionIds.has(id)));
       if (missing.length) err(file, `${lw}: unknown question ids ${missing.join(", ")}`);
+      const inDraftOnly = ids.filter((id) => !bank.has(id) && draftQuestionIds.has(id));
+      if (inDraftOnly.length && !approved) warn(file, `${lw}: ${inDraftOnly.length} draft check question(s) must move into ${PACK} on approval`);
       const usable = ids.length - missing.length;
       if (usable < CHECK_SIZE) {
         const msg = `${lw}: CONTENT GAP — ${usable} of ${CHECK_SIZE} check questions; needs ${CHECK_SIZE - usable} more approved question(s)`;

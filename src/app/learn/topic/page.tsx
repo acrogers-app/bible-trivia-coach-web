@@ -6,7 +6,7 @@ import { useSearchParams } from 'next/navigation';
 import { QUICK_START_SIZE, TOPIC_TYPE_LABEL, selectCheckQuestions } from '../../../lib/learn/content';
 import { applyQuickStart, lessonStatus, summarize, suggestNext } from '../../../lib/learn/progress';
 import { useLearnData, useLearnProgress, useNow, useUsableTopics } from '../../../lib/learn/useLearn';
-import { LearnFrame, LoadingOrError, StatusChip } from '../../../components/learn/LearnChrome';
+import { LearnFrame, LoadingOrError, StatusChip, useLearnSplit } from '../../../components/learn/LearnChrome';
 import LearnCheck from '../../../components/learn/LearnCheck';
 
 function TopicScreen() {
@@ -17,6 +17,8 @@ function TopicScreen() {
   const now = useNow();
   const [mode, setMode] = useState<'map' | 'quick'>('map');
   const [quickResult, setQuickResult] = useState<'skipped' | 'start' | null>(null);
+  // Two panes (iPhone Duo inner display, iPad): the topic intro on one side, the lessons on the other.
+  const split = useLearnSplit();
 
   const entry = topics.find((t) => t.topic.id === id);
 
@@ -58,8 +60,8 @@ function TopicScreen() {
     );
   }
 
-  return (
-    <LearnFrame back={{ href: '/learn', label: 'Learn' }} preview={data.preview}>
+  const intro = (
+    <>
       <div className="btc-text-muted" style={{ fontSize: 13 }}>{TOPIC_TYPE_LABEL[topic.type]}</div>
       <h1 style={{ marginTop: 2, marginBottom: 4 }}>{topic.title}</h1>
       {topic.summary && <p style={{ marginTop: 0 }}>{topic.summary}</p>}
@@ -99,6 +101,12 @@ function TopicScreen() {
         </div>
       )}
 
+    </>
+  );
+
+  return (
+    <LearnFrame back={{ href: '/learn', label: 'Learn' }} preview={data.preview} aside={split ? { label: topic.title, content: intro } : null}>
+      {!split && intro}
       <h2 style={{ fontSize: 16, marginTop: 20, marginBottom: 8 }}>Lessons</h2>
       <ol style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 10 }}>
         {lessons.map((l, i) => {

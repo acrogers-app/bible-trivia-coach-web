@@ -1,11 +1,11 @@
 'use client';
 
-// Learn entry point on the Play screen. Renders nothing until at least one
-// topic has a usable (approved, or preview-build) lesson, so a release build
-// with no reviewed content looks exactly like today's Play screen.
+// Learn entry point on the Play screen: a quick-action tile the same size as the others.
+// Renders nothing until at least one topic has a usable (approved, or preview-build) lesson,
+// so a release build with no reviewed content looks exactly like today's Play screen.
 
 import Link from 'next/link';
-import { summarize, suggestNext } from '../../lib/learn/progress';
+import { summarize } from '../../lib/learn/progress';
 import { useLearnData, useLearnProgress, useNow, useUsableTopics } from '../../lib/learn/useLearn';
 
 export default function LearnCard() {
@@ -16,42 +16,25 @@ export default function LearnCard() {
 
   if (topics.length === 0) return null;
 
-  // First topic with work in progress or a review ready gets the "Continue" line.
-  let line: { href: string; text: string } | null = null;
   let reviews = 0;
-  for (const { topic, lessons } of topics) {
-    const ids = lessons.map((l) => l.id);
-    const s = summarize(progress, ids, now);
-    reviews += s.reviewReady;
-    const next = suggestNext(progress, ids, now);
-    if (!line && next && (s.understood > 0 || s.inProgress > 0)) {
-      const title = lessons.find((l) => l.id === next.lessonId)?.title ?? '';
-      line = {
-        href: `/learn/lesson?id=${encodeURIComponent(next.lessonId)}`,
-        text: `${next.reason === 'review' ? 'Review' : 'Continue'}: ${topic.title} · ${title}`,
-      };
-    }
+  for (const { lessons } of topics) {
+    reviews += summarize(progress, lessons.map((l) => l.id), now).reviewReady;
   }
 
   return (
-    <div
+    <Link
+      href="/learn"
       style={{
-        marginTop: 14, padding: 14, borderRadius: 16,
+        display: 'block', textAlign: 'left', padding: 14, borderRadius: 16, minHeight: 90,
         border: '1px solid var(--btc-border)', background: 'var(--btc-surface)',
+        color: 'var(--btc-ink)', textDecoration: 'none',
       }}
     >
-      <Link href="/learn" style={{ display: 'block', color: 'var(--btc-ink)', textDecoration: 'none', minHeight: 44 }}>
-        <div style={{ fontWeight: 800, fontSize: 16 }}>📚 Learn</div>
-        <div className="btc-text-muted" style={{ fontSize: 13, marginTop: 2 }}>
-          Guided lessons on Bible topics, people and books
-          {reviews > 0 ? ` · ${reviews} review${reviews === 1 ? '' : 's'} ready` : ''}
-        </div>
-      </Link>
-      {line && (
-        <Link href={line.href} style={{ display: 'block', marginTop: 8, fontWeight: 700, fontSize: 14, color: 'var(--btc-accent-deep)', minHeight: 32 }}>
-          {line.text} →
-        </Link>
-      )}
-    </div>
+      <div aria-hidden="true" style={{ fontSize: 24, marginBottom: 4 }}>🎓</div>
+      <div style={{ fontWeight: 800 }}>Learn</div>
+      <div className="btc-text-muted" style={{ marginTop: 4, fontSize: 12 }}>
+        {reviews > 0 ? `${reviews} review${reviews === 1 ? '' : 's'} ready` : 'Guided Bible lessons'}
+      </div>
+    </Link>
   );
 }

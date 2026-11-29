@@ -4,7 +4,8 @@ import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { apiUrl } from '../../lib/apiBase';
 import { loadSettings } from '../../lib/appSettings';
-import { hasHighQualityVoice, pickReadingVoice, stopSpeech } from '../../lib/speech';
+import { hasHighQualityVoice, pickReadingVoice, stopSpeech, voiceQualityTier } from '../../lib/speech';
+import { nativeSpeak, nativeStop, nativeTtsAvailable, pickNativeVoice } from '../../lib/nativeTts';
 import { formatPassage, type LessonPassage } from '../../lib/learn/content';
 import { fs } from '../../lib/learn/textScale';
 import { useDuoSplit } from '../../lib/duoLayout';
@@ -57,7 +58,10 @@ export default function ScripturePassage({ passage }: { passage: LessonPassage }
   const runIdRef = useRef(0);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const quoteRef = useRef<HTMLQuoteElement | null>(null);
-  const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
+  // iOS app: the native engine, which can use downloaded Premium/Enhanced voices.
+  const native = nativeTtsAvailable();
+  const canSpeak = typeof window !== 'undefined' && ('speechSynthesis' in window || native);
+  const nativeAt = useRef<number | null>(null);
   const narrator = narrators.find((n) => n.key === narratorKey) ?? narrators[0] ?? null;
   const clips = narrator?.urls ?? null;
   const canPlay = canSpeak || clips !== null;
@@ -127,13 +131,26 @@ export default function ScripturePassage({ passage }: { passage: LessonPassage }
   function stop() {
     runIdRef.current++;
     stopAudio();
-    try { stopSpeech(); } catch {}
+    nativeAt.current = null;
+    if (native) void nativeStop(); else { try { stopSpeech(); } catch {} }
     setSpeaking(false);
     setPaused(false);
     setActiveIdx(null);
   }
 
   function pauseOrResume() {
+    if (native && !clips && lines) {
+      // The native engine has no pause: stop now, then resume from the start of this verse.
+      runIdRef.current++;
+      if (paused) {
+        setPaused(false);
+        void speakNative(lines, nativeAt.current ?? 0, runIdRef.current);
+      } else {
+        void nativeStop();
+        setPaused(true);
+      }
+      return;
+    }
     if (paused) {
       if (clips) audioRef.current?.play().catch(() => stop());
       else { try { window.speechSynthesis.resume(); } catch {} }
@@ -154,9 +171,9 @@ export default function ScripturePassage({ passage }: { passage: LessonPassage }
       document.removeEventListener('visibilitychange', onHide);
       run.current++;
       stopAudio();
-      try { stopSpeech(); } catch {}
+      if (native) void nativeStop(); else { try { stopSpeech(); } catch {} }
     };
-  }, []);
+  }, [native]);
 
   // Follow the verse being read so it never sits under the tab bar (scroll-margin in
   // globals.css keeps it clear). Only scrolls when the verse is out of view.
@@ -172,6 +189,13 @@ export default function ScripturePassage({ passage }: { passage: LessonPassage }
   // Voices load asynchronously in WebKit; re-check when the list changes.
   useEffect(() => {
     if (!canSpeak) return;
+    if (native) {
+      let cancelled = false;
+      pickNativeVoice(loadSettings())
+        .then((v) => { if (!cancelled) setGoodVoiceInstalled(!!v && voiceQualityTier(v) >= 2); })
+        .catch(() => {});
+      return () => { cancelled = true; };
+    }
     const check = () => {
       try {
         const voices = window.speechSynthesis.getVoices?.() ?? [];
@@ -182,7 +206,24 @@ export default function ScripturePassage({ passage }: { passage: LessonPassage }
     check();
     try { window.speechSynthesis.addEventListener?.('voiceschanged', check); } catch {}
     return () => { try { window.speechSynthesis.removeEventListener?.('voiceschanged', check); } catch {} };
-  }, [canSpeak]);
+  }, [canSpeak, native]);
+
+  async function speakNative(all: VerseLine[], from: number, runId: number) {
+    const s = loadSettings();
+    const voice = await pickNativeVoice(s).catch(() => null);
+    if (DEBUG_VOICE) console.log(`[learn-voice] passage native voice=${voice ? `${voice.name}|${voice.voiceURI}` : 'none'}`);
+    for (let i = from; i < all.length; i++) {
+      if (runIdRef.current !== runId) return;
+      setActiveIdx(i);
+      nativeAt.current = i;
+      try {
+        await nativeSpeak(all[i].text, voice, s.readerRate || 1);
+      } catch {
+        break;
+      }
+    }
+    if (runIdRef.current === runId) { nativeAt.current = null; setSpeaking(false); setActiveIdx(null); }
+  }
 
   function speakVerse(all: VerseLine[], i: number, runId: number) {
     if (runIdRef.current !== runId) return;
@@ -230,6 +271,12 @@ export default function ScripturePassage({ passage }: { passage: LessonPassage }
       const runId = runIdRef.current;
       setSpeaking(true);
       playClip(clips, 0, runId);
+      return;
+    }
+    if (native) {
+      const runId = runIdRef.current;
+      setSpeaking(true);
+      void speakNative(lines, 0, runId);
       return;
     }
     if (DEBUG_VOICE) {
