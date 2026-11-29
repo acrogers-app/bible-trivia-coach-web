@@ -6517,7 +6517,7 @@
         "Moses"
       ],
       "correctIndex": 0,
-      "explanation": "Mark 16 begins with the statement that Jesus has risen, which is the central message of the chapter (verses 1-6).",
+      "explanation": "Mark 16:6: the young man said, “He has risen! He is not here.”",
       "refStart": "Mark 16:1",
       "refEnd": "Mark 16:6"
     },
@@ -7917,7 +7917,7 @@
         "He will change the laws of Moses"
       ],
       "correctIndex": 0,
-      "explanation": "In Mark 9:31-32, Jesus predicts His death and resurrection, explaining that He will suffer, die, and rise after three days.",
+      "explanation": "Mark 9:31: “they will kill him; and when he is killed, on the third day he will rise again.”",
       "refStart": "Mark 9:30",
       "refEnd": "Mark 9:32"
     },
@@ -8671,7 +8671,7 @@
       "sources": [],
       "text": "How did David and Israel celebrate as the ark was carried on the cart?",
       "options": [
-        "They celebrated with music and dancing",
+        "They played before God with songs and instruments",
         "They fell silent in reverence",
         "They fasted and mourned",
         "They set up a memorial"
@@ -25997,7 +25997,7 @@
         "They should be asked to serve in church"
       ],
       "correctIndex": 0,
-      "explanation": "In verse 11 and 12, Paul encourages younger widows to remarry and rebuild their lives, rather than relying on church support.",
+      "explanation": "\"I desire therefore that the younger widows marry, bear children, rule the household\" (1 Timothy 5:14).",
       "refStart": "1 Timothy 5:11",
       "refEnd": "1 Timothy 5:15"
     },
@@ -27992,12 +27992,12 @@
       "text": "Which group is explicitly mentioned as assisting in the judicial process in chapter 19?",
       "options": [
         "Prophets",
-        "Judges",
+        "Merchants",
         "Levites and priests",
         "Military leaders"
       ],
       "correctIndex": 2,
-      "explanation": "Verse 8 mentions Levites and priests assisting in judgment, emphasizing their role in spiritual and civil duties.",
+      "explanation": "Jehoshaphat appointed certain Levites, priests, and heads of fathers' households to give judgment for the LORD (2 Chronicles 19:8).",
       "refStart": "2 Chronicles 19:8",
       "refEnd": "2 Chronicles 19:10"
     },
@@ -29729,7 +29729,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "With what wood did Solomon panel the greater house?",
+      "text": "With what wood did Solomon make the ceiling of the larger room?",
       "options": [
         "Cypress, overlaid with fine gold",
         "Oak",
@@ -29737,7 +29737,7 @@
         "Olive wood only"
       ],
       "correctIndex": 0,
-      "explanation": "He paneled the greater house with cypress wood and overlaid it with fine gold (2 Chronicles 3:5).",
+      "explanation": "He made the larger room with a ceiling of cypress wood, which he overlaid with fine gold (2 Chronicles 3:5).",
       "refStart": "2 Chronicles 3:5",
       "refEnd": "2 Chronicles 3:5"
     },
@@ -30977,9 +30977,9 @@
         "Lapis lazuli"
       ],
       "correctIndex": 1,
-      "explanation": "Many furnishings are overlaid with gold, emphasizing the chapter’s focus on gold decoration (see verse 11).",
-      "refStart": "2 Chronicles 4:11",
-      "refEnd": "2 Chronicles 4:11"
+      "explanation": "The golden altar, lamp stands, flowers, lamps, tongs, snuffers, basins, spoons and fire pans were of pure gold (2 Chronicles 4:19-22).",
+      "refStart": "2 Chronicles 4:19",
+      "refEnd": "2 Chronicles 4:22"
     },
     {
       "id": "2_chronicles-4-4",
@@ -31029,16 +31029,16 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What phrase describes the overall appearance of the temple furnishings in this chapter?",
+      "text": "How are many of the temple vessels described in 2 Chronicles 4:19-22?",
       "options": [
         "Beautifully carved",
-        "Overlaid with gold",
+        "Made of pure gold",
         "Decorated with precious stones",
         "Constructed of pure silver"
       ],
       "correctIndex": 1,
-      "explanation": "The chapter emphasizes that many furnishings are overlaid with gold, highlighting their splendor (verses 11-22).",
-      "refStart": "2 Chronicles 4:11",
+      "explanation": "The lamp stands, lamps, tongs, snuffers, basins, spoons and fire pans were \"of pure gold\" (2 Chronicles 4:20-22).",
+      "refStart": "2 Chronicles 4:19",
       "refEnd": "2 Chronicles 4:22"
     },
     {
@@ -31217,7 +31217,7 @@
         "The priests' garments"
       ],
       "correctIndex": 0,
-      "explanation": "Solomon dedicated the temple to the Lord, as emphasized in 2 Chronicles 6:11 where he mentions the house of the Lord and the altar.",
+      "explanation": "Solomon said he had built the LORD a house and home, and there he set the ark containing the LORD's covenant (2 Chronicles 6:2, 11).",
       "refStart": "2 Chronicles 6:1",
       "refEnd": "2 Chronicles 6:11"
     },
@@ -33529,17 +33529,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What did Paul say about the comfort received from God in verse 13?",
+      "text": "According to 2 Corinthians 7:6, by whose coming did God comfort Paul?",
       "options": [
-        "It reassures us in our troubles",
-        "It leads to wealth",
-        "It makes us proud",
-        "It diminishes our faith"
+        "Titus",
+        "Timothy",
+        "Silas",
+        "Apollos"
       ],
       "correctIndex": 0,
-      "explanation": "Verse 13 states that God’s comfort reassures and encourages believers amidst their affliction.",
-      "refStart": "2 Corinthians 7:13",
-      "refEnd": "2 Corinthians 7:13"
+      "explanation": "\"He who comforts the lowly, God, comforted us by the coming of Titus\" (2 Corinthians 7:6).",
+      "refStart": "2 Corinthians 7:6",
+      "refEnd": "2 Corinthians 7:6"
     },
     {
       "id": "2_corinthians-7-7",
@@ -34077,7 +34077,7 @@
         "Jehu"
       ],
       "correctIndex": 0,
-      "explanation": "The chapter begins by mentioning Ahaziah, king of Israel, as the reigning monarch (2 Kings 1:1).",
+      "explanation": "After Ahab's death (1:1), Ahaziah fell through the lattice of his upper room in Samaria (2 Kings 1:2).",
       "refStart": "2 Kings 1:1",
       "refEnd": "2 Kings 1:2"
     },
@@ -40237,7 +40237,7 @@
         "His indecisiveness"
       ],
       "correctIndex": 2,
-      "explanation": "Joab's ruthless pursuit and killing of Amasa and Sheba reflect his brutal and decisive nature, as shown throughout the chapter.",
+      "explanation": "Joab killed Amasa by treachery (20:9-10) and besieged Abel until its people threw Sheba's head to him (2 Samuel 20:15-22).",
       "refStart": "2 Samuel 20:6",
       "refEnd": "2 Samuel 20:22"
     },
@@ -42089,15 +42089,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How does Paul describe God's justice toward those who trouble believers in 2 Thessalonians 1:6?",
+      "text": "According to 2 Thessalonians 1:6, what is a righteous thing with God toward those who afflict believers?",
       "options": [
-        "God will show His justice",
-        "God will forgive them",
-        "God will teach them",
-        "God will judge them later"
+        "To repay them with affliction",
+        "To forgive them",
+        "To teach them",
+        "To ignore them"
       ],
       "correctIndex": 0,
-      "explanation": "Verse 6 states that God will repay troublemakers with trouble, indicating divine justice against those who persecute believers (verse 6).",
+      "explanation": "\"It is a righteous thing with God to repay affliction to those who afflict you\" (2 Thessalonians 1:6).",
       "refStart": "2 Thessalonians 1:6",
       "refEnd": "2 Thessalonians 1:6"
     },
@@ -42217,7 +42217,7 @@
         "That it will be a long delay"
       ],
       "correctIndex": 1,
-      "explanation": "Paul instructs the believers not to be shaken or alarmed, claiming that the day has already come and they should not be fooled (verses 2-3).",
+      "explanation": "Paul tells them not to be shaken or troubled by any spirit, word or letter \"saying that the day of Christ has already come\" (2 Thessalonians 2:2).",
       "refStart": "2 Thessalonians 2:2",
       "refEnd": "2 Thessalonians 2:3"
     },
@@ -42817,9 +42817,9 @@
         "Live in humility"
       ],
       "correctIndex": 0,
-      "explanation": "The chapter mentions that people will speak lies, have corrupt minds, and be lovers of pleasure, illustrating their moral decline (2 Timothy 3:13-14).",
-      "refStart": "2 Timothy 3:13",
-      "refEnd": "2 Timothy 3:14"
+      "explanation": "They are \"men corrupted in mind\" (3:8), and evil men and impostors grow worse, \"deceiving and being deceived\" (2 Timothy 3:13).",
+      "refStart": "2 Timothy 3:8",
+      "refEnd": "2 Timothy 3:13"
     },
     {
       "id": "2_timothy-3-5",
@@ -46733,11 +46733,11 @@
       "options": [
         "They flee from the beasts",
         "They are given eternal life",
-        "They receive authority and everlasting dominion",
+        "They possess the kingdom",
         "They are destroyed"
       ],
       "correctIndex": 2,
-      "explanation": "Daniel 7:22 states that judgment was given in favor of the saints, and they received the everlasting kingdom and dominion.",
+      "explanation": "Judgment was given to the saints of the Most High, 'and the time came that the saints possessed the kingdom' (Daniel 7:22).",
       "refStart": "Daniel 7:21",
       "refEnd": "Daniel 7:22"
     },
@@ -61445,8 +61445,8 @@
         "Four"
       ],
       "correctIndex": 1,
-      "explanation": "Exodus 37:8 details that two cherubim were made of hammered gold, positioned at each end of the mercy seat as part of the cover for the ark.",
-      "refStart": "Exodus 37:8",
+      "explanation": "Bezalel made two cherubim of gold, of beaten work, one cherub at each end of the mercy seat (Exodus 37:7-8).",
+      "refStart": "Exodus 37:7",
       "refEnd": "Exodus 37:9"
     },
     {
@@ -61465,7 +61465,7 @@
         "They were taller than the ark itself"
       ],
       "correctIndex": 1,
-      "explanation": "Exodus 37:8 states that the cherubim had their wings spread upward, covering the mercy seat, and faced each other, indicating their placement and function.",
+      "explanation": "The cherubim spread out their wings above, covering the mercy seat, 'with their faces toward one another' (Exodus 37:9).",
       "refStart": "Exodus 37:8",
       "refEnd": "Exodus 37:9"
     },
@@ -68105,7 +68105,7 @@
         "Bread with herbs"
       ],
       "correctIndex": 0,
-      "explanation": "Ezekiel was to eat bread baked over cow dung as a symbol of scarcity and judgment (Ezekiel 4:12).",
+      "explanation": "Ezekiel was first told to bake the bread with human dung (Ezekiel 4:12); the LORD then gave him cow's dung instead to prepare his bread on (Ezekiel 4:15).",
       "refStart": "Ezekiel 4:12",
       "refEnd": "Ezekiel 4:15"
     },
@@ -73925,9 +73925,9 @@
         "The immigration of the Israelites"
       ],
       "correctIndex": 1,
-      "explanation": "Genesis 16 focuses on Hagar’s story, her encounter with God, and His care for her during her hardship (Genesis 16).",
+      "explanation": "Genesis 16 centers on Hagar: the LORD's angel finds her in the wilderness, and she calls him \"a God who sees\" (Genesis 16:7-13).",
       "refStart": "Genesis 16:1",
-      "refEnd": "Genesis 16:1"
+      "refEnd": "Genesis 16:16"
     },
     {
       "id": "genesis-17-1",
@@ -76785,7 +76785,7 @@
         "He hides from him"
       ],
       "correctIndex": 0,
-      "explanation": "Jacob fears Esau’s anger, as he divides his children and servants for safety (verse 3).",
+      "explanation": "Seeing Esau coming with four hundred men, Jacob divided the children and put Rachel and Joseph at the rear (Genesis 33:1-2).",
       "refStart": "Genesis 33:1",
       "refEnd": "Genesis 33:3"
     },
@@ -77545,7 +77545,7 @@
         "His servant"
       ],
       "correctIndex": 2,
-      "explanation": "Tamar was the daughter-in-law of Judah, married to his son Er (Genesis 38:8-9).",
+      "explanation": "Judah took Tamar as a wife for Er, his firstborn (Genesis 38:6), and she is called \"Tamar, his daughter-in-law\" (38:11).",
       "refStart": "Genesis 38:1",
       "refEnd": "Genesis 38:11"
     },
@@ -82700,12 +82700,12 @@
       "text": "According to Hebrews 6, what is impossible for God to do?",
       "options": [
         "Lie",
-        "Forget",
-        "Lose His power",
-        "Break His promises"
+        "Swear an oath",
+        "Bless Abraham",
+        "Make a promise"
       ],
       "correctIndex": 0,
-      "explanation": "Hebrews 6:18 states that it is impossible for God to lie, emphasizing His promise and oath as trustworthy and unchangeable.",
+      "explanation": "It is \"impossible for God to lie\" (Hebrews 6:18); God did promise, bless Abraham, and swear an oath (6:13-17).",
       "refStart": "Hebrews 6:18",
       "refEnd": "Hebrews 6:18"
     },
@@ -90285,9 +90285,9 @@
         "He asks for more signs"
       ],
       "correctIndex": 0,
-      "explanation": "Hezekiah rejoiced and gave praise to the Lord for healing him, as seen in his song of gratitude in verses 20-21.",
-      "refStart": "Isaiah 38:20",
-      "refEnd": "Isaiah 38:22"
+      "explanation": "Hezekiah writes, \"The living, the living, he shall praise you, as I do today,\" and \"we will sing my songs with stringed instruments\" in the LORD's house (Isaiah 38:19-20).",
+      "refStart": "Isaiah 38:19",
+      "refEnd": "Isaiah 38:20"
     },
     {
       "id": "isaiah-38-6",
@@ -103337,17 +103337,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Jeremiah 50 say about the kings and warriors of Babylon?",
+      "text": "According to Jeremiah 50:30, what will happen to Babylon's young men and men of war?",
       "options": [
         "They will be victorious in battle",
-        "They will fall and be slain",
+        "They will fall and be brought to silence",
         "They will be exiled peacefully",
         "They will prosper in exile"
       ],
       "correctIndex": 1,
-      "explanation": "The chapter states that Babylon’s kings and warriors will be slain, emphasizing the total defeat of their military power (Jeremiah 50:9, 29).",
-      "refStart": "Jeremiah 50:9",
-      "refEnd": "Jeremiah 50:10"
+      "explanation": "Jeremiah 50:30: 'Therefore her young men will fall in her streets. All her men of war will be brought to silence in that day.'",
+      "refStart": "Jeremiah 50:29",
+      "refEnd": "Jeremiah 50:30"
     },
     {
       "id": "jeremiah-50-6",
@@ -103357,15 +103357,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How does Jeremiah describe the destruction of Babylon’s idols?",
+      "text": "How does Jeremiah 50:2 describe Babylon's images and idols?",
       "options": [
         "They will be honored in exile",
-        "They will be broken and thrown down",
+        "They are disappointed and dismayed",
         "They will be hidden away",
         "They will be worshipped anew"
       ],
       "correctIndex": 1,
-      "explanation": "Jeremiah 50:2, 38 describe how Babylon’s idols will be broken and cast down, symbolizing the fall of false gods and pagan worship.",
+      "explanation": "Jeremiah 50:2: 'Babylon has been taken, Bel is disappointed, Merodach is dismayed! Her images are disappointed. Her idols are dismayed.'",
       "refStart": "Jeremiah 50:2",
       "refEnd": "Jeremiah 50:3"
     },
@@ -110457,17 +110457,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to Job 6:10, what does Job feel about losing hope?",
+      "text": "In Job 6:8-9, what does Job long for God to do?",
       "options": [
-        "He wishes death would come",
-        "He finds strength in God",
-        "He refuses to give up",
-        "He is uncertain about his future"
+        "Crush him and cut him off",
+        "Restore his wealth",
+        "Punish his friends",
+        "Give him a long life"
       ],
       "correctIndex": 0,
-      "explanation": "Job 6:8-9: 'that it would please God to crush me; that he would let loose his hand, and cut me off!'",
+      "explanation": "Job 6:9: 'even that it would please God to crush me; that he would let loose his hand, and cut me off!'",
       "refStart": "Job 6:8",
-      "refEnd": "Job 6:10"
+      "refEnd": "Job 6:9"
     },
     {
       "id": "job-6-5",
@@ -112757,15 +112757,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How should believers respond to the challenges Jesus describes in John 16?",
+      "text": "What does Jesus tell His disciples in John 16:33 about trouble in the world?",
       "options": [
-        "Trust in the Holy Spirit and remain steadfast",
-        "Avoid speaking about Jesus",
+        "Cheer up, because He has overcome the world",
+        "Avoid speaking about Him",
         "Withdraw from the world entirely",
         "Seek revenge on persecutors"
       ],
       "correctIndex": 0,
-      "explanation": "Jesus encourages believers to trust in the Holy Spirit's guidance and remain faithful amid challenges, knowing that their sorrow will eventually turn into joy (John 16:33).",
+      "explanation": "John 16:33: 'In the world you have trouble; but cheer up! I have overcome the world.'",
       "refStart": "John 16:33",
       "refEnd": "John 16:33"
     },
@@ -114400,7 +114400,7 @@
       "text": "What did Jesus say about His teaching in John 7?",
       "options": [
         "It came from God",
-        "It is from Him",
+        "It is His own",
         "It is secret",
         "It is from man"
       ],
@@ -115625,9 +115625,9 @@
         "Sent for more soldiers"
       ],
       "correctIndex": 1,
-      "explanation": "Joshua hanged the kings on trees until evening and then used large stones to bury them (Joshua 10:24-26).",
+      "explanation": "Joshua hanged the five kings on five trees until evening (Joshua 10:26); then they were thrown into the cave and great stones laid on its mouth (Joshua 10:27).",
       "refStart": "Joshua 10:24",
-      "refEnd": "Joshua 10:26"
+      "refEnd": "Joshua 10:27"
     },
     {
       "id": "joshua-10-6",
@@ -117567,7 +117567,7 @@
       "correctIndex": 1,
       "explanation": "Joshua urges them to hold fast to the LORD (23:8) and to take care to love the LORD their God (Joshua 23:11).",
       "refStart": "Joshua 23:1",
-      "refEnd": "Joshua 23:6"
+      "refEnd": "Joshua 23:11"
     },
     {
       "id": "joshua-23-2",
@@ -118545,9 +118545,9 @@
         "To fast and pray greatly"
       ],
       "correctIndex": 1,
-      "explanation": "Joshua instructs the people to set an ambush behind the city (verse 2), which is crucial for their tactical plan.",
-      "refStart": "Joshua 8:1",
-      "refEnd": "Joshua 8:2"
+      "explanation": "The LORD said, 'Set an ambush for the city behind it' (Joshua 8:2), and Joshua commanded his men, 'you shall lie in ambush against the city, behind the city' (Joshua 8:4).",
+      "refStart": "Joshua 8:2",
+      "refEnd": "Joshua 8:4"
     },
     {
       "id": "joshua-8-2",
@@ -118565,9 +118565,9 @@
         "Lay siege for several weeks"
       ],
       "correctIndex": 1,
-      "explanation": "Joshua commands the main force to pretend to retreat while the ambush forces surprise Ai from behind (verse 2-3).",
-      "refStart": "Joshua 8:2",
-      "refEnd": "Joshua 8:3"
+      "explanation": "Joshua set the ambush behind the city (8:4) and said the main force would flee before Ai's men to draw them away from the city (Joshua 8:5-6).",
+      "refStart": "Joshua 8:4",
+      "refEnd": "Joshua 8:6"
     },
     {
       "id": "joshua-8-3",
@@ -118605,9 +118605,9 @@
         "They call out to the inhabitants peacefully"
       ],
       "correctIndex": 2,
-      "explanation": "Joshua orders the ambush behind Ai, preparing for a surprise attack (verse 2).",
-      "refStart": "Joshua 8:1",
-      "refEnd": "Joshua 8:2"
+      "explanation": "After the LORD said to set an ambush (8:2), Joshua told his men, 'you shall lie in ambush against the city, behind the city' (Joshua 8:4).",
+      "refStart": "Joshua 8:2",
+      "refEnd": "Joshua 8:4"
     },
     {
       "id": "joshua-8-5",
@@ -123997,17 +123997,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What act signifies that the person is now considered clean after cleansing?",
+      "text": "According to Leviticus 14:7, what does the priest do after sprinkling the one being cleansed seven times?",
       "options": [
-        "Offering a sacrifice at the altar",
-        "Washing in pure water",
-        "Being declared clean by the priest",
-        "Completing a fast"
+        "Pronounces him clean",
+        "Sends him outside the camp",
+        "Shaves his head",
+        "Offers a bull on the altar"
       ],
-      "correctIndex": 2,
-      "explanation": "Leviticus 14:19-20 mentions that the priest declares the person clean, which marks the official end of the purification process.",
-      "refStart": "Leviticus 14:19",
-      "refEnd": "Leviticus 14:20"
+      "correctIndex": 0,
+      "explanation": "The priest sprinkles him seven times, 'and shall pronounce him clean, and shall let the living bird go into the open field' (Leviticus 14:7).",
+      "refStart": "Leviticus 14:7",
+      "refEnd": "Leviticus 14:7"
     },
     {
       "id": "leviticus-15-1",
@@ -127977,7 +127977,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How does Jesus instruct His followers regarding worrying about provision in Luke 12:30?",
+      "text": "How does Jesus instruct His followers regarding worrying about provision in Luke 12:31?",
       "options": [
         "Seek God's Kingdom",
         "Work harder for wealth",
@@ -129605,9 +129605,9 @@
         "On a mountain outside Jerusalem"
       ],
       "correctIndex": 1,
-      "explanation": "Jesus and His disciples were in a house in Jerusalem preparing for the Passover meal, as described in Luke 22:7-8.",
-      "refStart": "Luke 22:7",
-      "refEnd": "Luke 22:8"
+      "explanation": "Jesus sent Peter and John to follow a man into the house he entered, where the master would show them a large, furnished upper room for the Passover (Luke 22:10-12).",
+      "refStart": "Luke 22:10",
+      "refEnd": "Luke 22:12"
     },
     {
       "id": "luke-22-2",
@@ -138977,7 +138977,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was the people doing on the first day of fasting and confession in Nehemiah 9?",
+      "text": "What did the people do when they assembled with fasting and sackcloth in Nehemiah 9?",
       "options": [
         "Reading the Book of the Law",
         "Offering sacrifices",
@@ -138985,7 +138985,7 @@
         "Dancing before the Lord"
       ],
       "correctIndex": 0,
-      "explanation": "Nehemiah 9:1 describes the people gathering to read the Book of the Law with fasting and confession. This was a time of penitence and renewal, focusing on God's Word.",
+      "explanation": "Assembled with fasting on the twenty-fourth day, \"they stood up in their place, and read in the book of the law of the LORD their God a fourth part of the day\" (Nehemiah 9:1, 3).",
       "refStart": "Nehemiah 9:1",
       "refEnd": "Nehemiah 9:3"
     },
@@ -140405,9 +140405,9 @@
         "They were destroyed"
       ],
       "correctIndex": 2,
-      "explanation": "The staffs of the other leaders remained unchanged, confirming that only Aaron's staff was chosen by God (Numbers 17:10).",
-      "refStart": "Numbers 17:10",
-      "refEnd": "Numbers 17:10"
+      "explanation": "Only Aaron's rod sprouted, budded and bore almonds; Moses brought out all the rods and each man took his own (Numbers 17:8-9).",
+      "refStart": "Numbers 17:8",
+      "refEnd": "Numbers 17:9"
     },
     {
       "id": "numbers-17-4",
@@ -140645,7 +140645,7 @@
         "Because they are descendants of Aaron alone"
       ],
       "correctIndex": 0,
-      "explanation": "Verse 23 states that the Levites are chosen and dedicated to serve in the tabernacle because they are a gift to the Lord from among the Israelites, to perform specific sacred duties.",
+      "explanation": "\"I myself have taken your brothers the Levites from among the children of Israel. They are a gift to you, dedicated to the LORD\" (Numbers 18:6).",
       "refStart": "Numbers 18:1",
       "refEnd": "Numbers 18:7"
     },
@@ -142777,15 +142777,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Numbers 30:7 instruct if a husband hears about his wife’s vow and remains silent?",
+      "text": "According to Numbers 30:7, what happens if a husband hears his wife's vow and says nothing that day?",
       "options": [
-        "He approves the vow",
-        "He nullifies the vow",
-        "He keeps silent",
-        "He must confront her"
+        "Her vows and pledges stand",
+        "Her vows are made void",
+        "She must vow again",
+        "The priest decides"
       ],
       "correctIndex": 0,
-      "explanation": "Numbers 30:7 states that if a husband hears about his wife’s vow and does not object, he approves it, making it binding.",
+      "explanation": "If her husband hears it and says nothing to her in the day that he hears it, \"then her vows shall stand\" (Numbers 30:7).",
       "refStart": "Numbers 30:7",
       "refEnd": "Numbers 30:8"
     },
@@ -144005,7 +144005,7 @@
         "Pours it into the river"
       ],
       "correctIndex": 2,
-      "explanation": "Numbers 5:23 states that the woman is to drink the water of bitterness as part of her trial to reveal guilt or innocence.",
+      "explanation": "The priest wipes the written curses into the water of bitterness, and \"he shall make the woman drink the water of bitterness\" (Numbers 5:23-24).",
       "refStart": "Numbers 5:23",
       "refEnd": "Numbers 5:24"
     },
@@ -144619,13 +144619,13 @@
       "sources": [],
       "text": "What was the response if the cloud or fire remained stationary for a long time?",
       "options": [
-        "They continued to wait patiently",
-        "They stayed in their tents until it moved",
+        "They set out without waiting",
+        "They stayed encamped until it was taken up",
         "They ate sacrificial meals",
         "They declared a fast"
       ],
       "correctIndex": 1,
-      "explanation": "Numbers 9:19 notes that the Israelites stayed put in their tents until the cloud or fire moved, trusting in God's guidance.",
+      "explanation": "\"When the cloud stayed on the tabernacle many days, then the children of Israel kept the LORD's command, and didn't travel\" (Numbers 9:19).",
       "refStart": "Numbers 9:19",
       "refEnd": "Numbers 9:23"
     },
@@ -145665,7 +145665,7 @@
         "To describe genealogies"
       ],
       "correctIndex": 0,
-      "explanation": "Proverbs 1:2 states the purpose as to give insight and understanding, especially to the simple and young. The focus is on wisdom and knowledge.",
+      "explanation": "Proverbs exist \"to know wisdom and instruction\" (Proverbs 1:2) and \"to give prudence to the simple, knowledge and discretion to the young man\" (1:4).",
       "refStart": "Proverbs 1:2",
       "refEnd": "Proverbs 1:6"
     },
@@ -147597,15 +147597,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to Proverbs 20:11, how are children considered?",
+      "text": "According to Proverbs 20:11, how is even a child known?",
       "options": [
-        "Shaped by their deeds",
-        "Just like their parents",
-        "Independent of actions",
-        "Unpredictable"
+        "By his doings",
+        "By his parents",
+        "By his words alone",
+        "By his appearance"
       ],
       "correctIndex": 0,
-      "explanation": "Proverbs 20:11 states that even children are known by what they do, indicating their actions reveal their character.",
+      "explanation": "\"Even a child makes himself known by his doings, whether his work is pure, and whether it is right\" (Proverbs 20:11).",
       "refStart": "Proverbs 20:11",
       "refEnd": "Proverbs 20:11"
     },
@@ -148737,15 +148737,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is a consequence mentioned in Proverbs 28:2 for a land led by many rulers?",
+      "text": "According to Proverbs 28:2, what does a land have when it is in rebellion?",
       "options": [
-        "It prospers and flourishes.",
-        "It is hindered by instability.",
-        "It is blessed with peace.",
-        "It becomes uninhabited."
+        "Many rulers",
+        "Lasting peace",
+        "Abundant harvests",
+        "No ruler at all"
       ],
-      "correctIndex": 1,
-      "explanation": "Proverbs 28:2 indicates that a land's stability is affected by the sin of its rulers, leading to unrest and instability. This highlights the importance of righteous leadership.",
+      "correctIndex": 0,
+      "explanation": "\"In rebellion, a land has many rulers, but order is maintained by a man of understanding and knowledge\" (Proverbs 28:2).",
       "refStart": "Proverbs 28:2",
       "refEnd": "Proverbs 28:2"
     },
@@ -149857,15 +149857,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Proverbs 6 say God hates, as listed in verses 16-19?",
+      "text": "Which of these is listed in Proverbs 6:16-19 among the things the LORD hates?",
       "options": [
-        "A lying tongue",
-        "Arrogant eyes",
-        "A false witness",
-        "All of the above"
+        "Hands that shed innocent blood",
+        "A gentle answer",
+        "A generous eye",
+        "A humble spirit"
       ],
-      "correctIndex": 3,
-      "explanation": "Verses 16-19 list seven things the LORD hates, including 'arrogant eyes, a lying tongue' and 'a false witness who utters lies,' so all of the options are correct.",
+      "correctIndex": 0,
+      "explanation": "Among the things the LORD hates are \"arrogant eyes, a lying tongue, hands that shed innocent blood\" (Proverbs 6:16-17).",
       "refStart": "Proverbs 6:16",
       "refEnd": "Proverbs 6:19"
     },
@@ -150005,9 +150005,9 @@
         "A flowing river"
       ],
       "correctIndex": 1,
-      "explanation": "The chapter describes her as a trap or a seducing woman who seeks to entrap the naïve (verses 10-12), emphasizing danger and deceit.",
-      "refStart": "Proverbs 7:10",
-      "refEnd": "Proverbs 7:12"
+      "explanation": "The young man follows her \"as a fool stepping into a noose... as a bird hurries to the snare\" (Proverbs 7:22-23).",
+      "refStart": "Proverbs 7:22",
+      "refEnd": "Proverbs 7:23"
     },
     {
       "id": "proverbs-7-4",
@@ -151737,7 +151737,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "In Psalm 108:10, into what does David ask who will bring him?",
+      "text": "In Psalm 108:10, David asks, \"Who will bring me into\" what?",
       "options": [
         "The fortified city",
         "Babylon",
@@ -152157,15 +152157,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What role is attributed to the figure who will be a priest forever in Psalm 110?",
+      "text": "According to Psalm 110:4, what has the LORD sworn the one addressed will be forever?",
       "options": [
-        "King",
-        "Prophet",
-        "Priest",
-        "Warrior"
+        "A priest",
+        "A prophet",
+        "A judge",
+        "A shepherd"
       ],
-      "correctIndex": 2,
-      "explanation": "Psalm 110:4 mentions a priest forever in the order of Melchizedek, emphasizing a priestly role that transcends human generations.",
+      "correctIndex": 0,
+      "explanation": "\"The LORD has sworn, and will not change his mind: 'You are a priest forever in the order of Melchizedek'\" (Psalm 110:4).",
       "refStart": "Psalms 110:4",
       "refEnd": "Psalms 110:4"
     },
@@ -156757,15 +156757,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does the psalmist declare about God's name in Psalms 138?",
+      "text": "What does Psalm 138:2 say God has done with His Name and His Word?",
       "options": [
-        "It is great",
-        "It is hidden",
-        "It is unknown",
-        "It is smallest"
+        "Exalted them above all",
+        "Hidden them",
+        "Kept them secret",
+        "Forgotten them"
       ],
       "correctIndex": 0,
-      "explanation": "In verse 2, the psalmist states that God's name is great and for His word and reputation.",
+      "explanation": "\"You have exalted your Name and your Word above all\" (Psalm 138:2).",
       "refStart": "Psalms 138:1",
       "refEnd": "Psalms 138:8"
     },
@@ -157317,17 +157317,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Which qualities does the psalmist attribute to God in Psalms 140?",
+      "text": "In Psalm 140:7, what does the psalmist say the Lord has covered in the day of battle?",
       "options": [
-        "Lover of justice",
-        "Protector of the righteous",
-        "God who saves from evil",
-        "All of the above"
+        "His head",
+        "His shield",
+        "The city gates",
+        "His enemies' eyes"
       ],
-      "correctIndex": 3,
-      "explanation": "Throughout Psalms 140, God is described as just, protective, and saving from evil.",
-      "refStart": "Psalms 140:12",
-      "refEnd": "Psalms 140:13"
+      "correctIndex": 0,
+      "explanation": "\"LORD, the Lord, the strength of my salvation, you have covered my head in the day of battle\" (Psalm 140:7).",
+      "refStart": "Psalms 140:7",
+      "refEnd": "Psalms 140:7"
     },
     {
       "id": "psalms-140-8",
@@ -159097,7 +159097,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "In Psalms 16, where does the psalmist express confidence in God?",
+      "text": "In Psalm 16:8, what confidence does the psalmist express?",
       "options": [
         "That God will never allow him to be shaken",
         "That he will never face difficulties",
@@ -159105,9 +159105,9 @@
         "That he will become king"
       ],
       "correctIndex": 0,
-      "explanation": "The psalmist states that he will not be shaken because he has God as his refuge (verse 1), showing trust in God's protection.",
-      "refStart": "Psalms 16:1",
-      "refEnd": "Psalms 16:10"
+      "explanation": "\"I have set the LORD always before me. Because he is at my right hand, I shall not be moved\" (Psalm 16:8).",
+      "refStart": "Psalms 16:8",
+      "refEnd": "Psalms 16:8"
     },
     {
       "id": "psalms-16-2",
@@ -160085,7 +160085,7 @@
         "God ignores their opposition"
       ],
       "correctIndex": 1,
-      "explanation": "In verse 10, it states that God causes the enemies’ plans to be brought to nothing and overthrows them, demonstrating divine power over opposition.",
+      "explanation": "\"You will destroy their descendants from the earth\" (Psalm 21:10); they plotted evil \"which cannot succeed\" (21:11).",
       "refStart": "Psalms 21:10",
       "refEnd": "Psalms 21:13"
     },
@@ -168565,7 +168565,7 @@
         "He protects His people"
       ],
       "correctIndex": 1,
-      "explanation": "Verse 10 emphasizes that God is to be feared because He will judge or rebuke the nations, displaying His authority over them.",
+      "explanation": "Psalm 76:8-9: 'You pronounced judgment from heaven. The earth feared, and was silent, when God arose to judgment.'",
       "refStart": "Psalms 76:7",
       "refEnd": "Psalms 76:10"
     },
@@ -169120,12 +169120,12 @@
       "text": "What do the psalmist’s words in Psalms 8 suggest about mankind’s significance?",
       "options": [
         "Humans are low in God's eyes",
-        "Humans are a little lower than divine beings",
+        "Humans are a little lower than the angels",
         "Humans are equal to angels",
         "Humans are the highest of all creatures"
       ],
       "correctIndex": 1,
-      "explanation": "Verse 5 states that humans are made a little lower than God (or divine beings), indicating a special but humble position in God's creation.",
+      "explanation": "Psalm 8:5: 'For you have made him a little lower than the angels, and crowned him with glory and honor.'",
       "refStart": "Psalms 8:4",
       "refEnd": "Psalms 8:6"
     },
@@ -171125,7 +171125,7 @@
         "Yearly"
       ],
       "correctIndex": 0,
-      "explanation": "Psalm 92:1 states it is good to give thanks and to sing praises daily to the Lord, highlighting regular worship and gratitude.",
+      "explanation": "Psalm 92:1-2: 'It is a good thing to give thanks to the LORD... to proclaim your loving kindness in the morning, and your faithfulness every night.'",
       "refStart": "Psalms 92:1",
       "refEnd": "Psalms 92:3"
     },
@@ -171325,9 +171325,9 @@
         "They are only for Israel"
       ],
       "correctIndex": 0,
-      "explanation": "According to verse 2, God’s throne and commandments are established from of old and stand firm, indicating their eternal stability.",
+      "explanation": "Psalm 93:2, 5: 'Your throne is established from long ago... Your statutes stand firm.'",
       "refStart": "Psalms 93:2",
-      "refEnd": "Psalms 93:2"
+      "refEnd": "Psalms 93:5"
     },
     {
       "id": "psalms-93-5",
@@ -172165,7 +172165,7 @@
         "Fast and pray"
       ],
       "correctIndex": 0,
-      "explanation": "The psalm concludes with the call for all creation to make a joyful noise before the Lord, who comes to judge (verse 8).",
+      "explanation": "Psalm 98:8-9: 'Let the rivers clap their hands. Let the mountains sing for joy together. Let them sing before the LORD, for he comes to judge the earth.'",
       "refStart": "Psalms 98:7",
       "refEnd": "Psalms 98:9"
     },
@@ -172225,7 +172225,7 @@
         "Wisdom and mercy"
       ],
       "correctIndex": 1,
-      "explanation": "Psalms 99:4 describes God's throne as established in righteousness and justice, emphasizing His fair and just rule.",
+      "explanation": "Psalm 99:4: 'You establish equity. You execute justice and righteousness in Jacob.'",
       "refStart": "Psalms 99:4",
       "refEnd": "Psalms 99:4"
     },
@@ -174685,7 +174685,7 @@
         "Refrain from public worship"
       ],
       "correctIndex": 0,
-      "explanation": "In Revelation 3:8, Jesus encourages the church in Philadelphia to hold fast to what they have and assures they will be kept from the hour of trial.",
+      "explanation": "Revelation 3:8, 10-11: 'you... kept my word'; 'I also will keep you from the hour of testing'; 'Hold firmly that which you have.'",
       "refStart": "Revelation 3:7",
       "refEnd": "Revelation 3:13"
     },
@@ -179065,7 +179065,7 @@
         "At the well"
       ],
       "correctIndex": 0,
-      "explanation": "In Song of Solomon 3:1, the woman describes seeking her beloved at night in her bed until she finds him, reflecting longing and desire.",
+      "explanation": "Song of Solomon 3:1: 'By night on my bed, I sought him whom my soul loves. I sought him, but I didn't find him.'",
       "refStart": "Song of Solomon 3:1",
       "refEnd": "Song of Solomon 3:1"
     },
@@ -180705,7 +180705,7 @@
         "A gardener planting"
       ],
       "correctIndex": 0,
-      "explanation": "Zechariah 10:3 compares the Lord to a shepherd who searches for and cares for his flock, symbolizing God's guidance and protection.",
+      "explanation": "Zechariah 10:3: 'the LORD of Armies has visited his flock, the house of Judah, and will make them as his majestic horse in the battle.'",
       "refStart": "Zechariah 10:3",
       "refEnd": "Zechariah 10:3"
     },
