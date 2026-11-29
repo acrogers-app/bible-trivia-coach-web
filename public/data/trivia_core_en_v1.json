@@ -6157,9 +6157,9 @@
         "They will be ignored by the world"
       ],
       "correctIndex": 0,
-      "explanation": "Jesus warns that false messiahs and false prophets will deceive many people during the end times (Mark 13:22).",
-      "refStart": "Mark 13:22",
-      "refEnd": "Mark 13:23"
+      "explanation": "Mark 13:6: “Many will come in my name, saying, ‘I am he!’ and will lead many astray.”",
+      "refStart": "Mark 13:5",
+      "refEnd": "Mark 13:6"
     },
     {
       "id": "mark-13-8",
@@ -16712,12 +16712,12 @@
       "text": "Which deity did Ahab particularly promote?",
       "options": [
         "Baal",
-        "Asherah",
+        "Chemosh",
         "Dagon",
         "Molech"
       ],
       "correctIndex": 0,
-      "explanation": "Ahab promoted Baal worship, as he built a temple for Baal in Samaria (1 Kings 16:32).",
+      "explanation": "1 Kings 16:31-32: Ahab served Baal and raised an altar for Baal in the house of Baal he built in Samaria.",
       "refStart": "1 Kings 16:32",
       "refEnd": "1 Kings 16:33"
     },
@@ -21137,9 +21137,9 @@
         "Be brave"
       ],
       "correctIndex": 1,
-      "explanation": "David's faith in God's protection highlights the importance of trusting in God's power, as emphasized throughout the chapter.",
-      "refStart": "1 Samuel 17:1",
-      "refEnd": "1 Samuel 17:1"
+      "explanation": "1 Samuel 17:45-47: David came in the name of the LORD, declaring that “the battle is the LORD’s.”",
+      "refStart": "1 Samuel 17:45",
+      "refEnd": "1 Samuel 17:47"
     },
     {
       "id": "1_samuel-18-1",
@@ -22557,9 +22557,9 @@
         "Demand justice immediately"
       ],
       "correctIndex": 1,
-      "explanation": "The chapter emphasizes the importance of seeking peace, humility, and wise intervention in conflicts (1 Samuel 25).",
-      "refStart": "1 Samuel 25:1",
-      "refEnd": "1 Samuel 25:1"
+      "explanation": "1 Samuel 25:32-33: David blessed Abigail’s discretion, which kept him from avenging himself with his own hand.",
+      "refStart": "1 Samuel 25:32",
+      "refEnd": "1 Samuel 25:33"
     },
     {
       "id": "1_samuel-26-1",
@@ -26011,13 +26011,13 @@
       "sources": [],
       "text": "How does Paul say elders who serve well should be regarded?",
       "options": [
-        "With respect and honor",
+        "As needing no support",
         "As deserving of double honor",
         "As equals to apostles",
         "With cautious suspicion"
       ],
       "correctIndex": 1,
-      "explanation": "Verse 17 states that elders who do their work well should be considered deserving of double honor, especially those leading diligently.",
+      "explanation": "\"Let the elders who rule well be counted worthy of double honor\" (1 Timothy 5:17).",
       "refStart": "1 Timothy 5:17",
       "refEnd": "1 Timothy 5:18"
     },
@@ -29809,17 +29809,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was the main material used for the temple's ceiling panels?",
+      "text": "With what did Solomon overlay the cypress ceiling of the larger room?",
       "options": [
-        "Gold",
-        "Cedar",
+        "Fine gold",
+        "Bronze",
         "Stone",
         "Silver"
       ],
       "correctIndex": 0,
-      "explanation": "The ceiling panels were overlaid with gold, as indicated in verse 5.",
+      "explanation": "He made the larger room with a ceiling of cypress wood, which he overlaid with fine gold (2 Chronicles 3:5).",
       "refStart": "2 Chronicles 3:5",
-      "refEnd": "2 Chronicles 3:7"
+      "refEnd": "2 Chronicles 3:5"
     },
     {
       "id": "2_chronicles-3-7",
@@ -31551,15 +31551,15 @@
       "sources": [],
       "text": "What did Solomon do with the land he acquired from Hiram, king of Tyre?",
       "options": [
-        "He built cities and fortresses",
+        "He built them and settled Israelites there",
         "He dedicated them as sacred sites",
         "He sold them to neighboring kings",
-        "He gave them as gifts to tribes"
+        "He gave them back to Huram"
       ],
       "correctIndex": 0,
-      "explanation": "Verses 2-4 describe how Solomon developed and fortified the cities he obtained from Hiram, including additional infrastructure.",
-      "refStart": "2 Chronicles 8:3",
-      "refEnd": "2 Chronicles 8:6"
+      "explanation": "Solomon built the cities which Huram had given to him, and caused the children of Israel to dwell there (2 Chronicles 8:2).",
+      "refStart": "2 Chronicles 8:2",
+      "refEnd": "2 Chronicles 8:2"
     },
     {
       "id": "2_chronicles-8-3",
@@ -33611,13 +33611,13 @@
       "sources": [],
       "text": "How does Paul describe the generosity of the Macedonian churches in 2 Corinthians 8?",
       "options": [
-        "In abundance and richness",
+        "Sparingly and with caution",
         "Beyond their means and willing",
         "Out of obligation and duty",
         "With reluctance and sorrow"
       ],
       "correctIndex": 1,
-      "explanation": "Paul describes their giving as voluntary and generous, even in their extreme poverty, indicating their willingness to give beyond their capacity (verses 2-3).",
+      "explanation": "\"According to their power, I testify, yes and beyond their power, they gave of their own accord\" (2 Corinthians 8:3).",
       "refStart": "2 Corinthians 8:1",
       "refEnd": "2 Corinthians 8:10"
     },
@@ -33929,7 +33929,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does the elder say about the truth in 2 John 1:1?",
+      "text": "What does the elder say about the truth in 2 John 1:2?",
       "options": [
         "It is something we hope for",
         "It has been revealed to us",
@@ -33937,9 +33937,9 @@
         "It is only in the Old Testament"
       ],
       "correctIndex": 2,
-      "explanation": "In 2 John 1:2, the elder states that the truth dwells within us and will be with us forever, emphasizing the permanence of divine truth.",
-      "refStart": "2 John 1:1",
-      "refEnd": "2 John 1:3"
+      "explanation": "The truth \"remains in us, and it will be with us forever\" (2 John 1:2).",
+      "refStart": "2 John 1:2",
+      "refEnd": "2 John 1:2"
     },
     {
       "id": "2_john-1-3",
@@ -37437,9 +37437,9 @@
         "They stayed inside their homes"
       ],
       "correctIndex": 1,
-      "explanation": "The people hurried to the Syrians' camp to take the food and supplies, as the lepers' report proved true (2 Kings 7:8-9).",
-      "refStart": "2 Kings 7:8",
-      "refEnd": "2 Kings 7:10"
+      "explanation": "\"The people went out and plundered the camp of the Syrians\" (2 Kings 7:16).",
+      "refStart": "2 Kings 7:16",
+      "refEnd": "2 Kings 7:16"
     },
     {
       "id": "2_kings-7-6",
@@ -49291,13 +49291,13 @@
       "sources": [],
       "text": "When building a new house, what safety measure is required according to Deuteronomy 22?",
       "options": [
-        "Install a fence",
+        "Dig a well beside it",
         "Add a gate",
-        "Put a parapet around the roof",
+        "Make a railing around the roof",
         "Keep it well-lit"
       ],
       "correctIndex": 2,
-      "explanation": "Deuteronomy 22:8 instructs to build a parapet around the roof of a house to prevent someone from falling, emphasizing safety.",
+      "explanation": "'You shall make a railing around your roof, so that you don't bring blood on your house if anyone falls from there' (Deuteronomy 22:8).",
       "refStart": "Deuteronomy 22:8",
       "refEnd": "Deuteronomy 22:8"
     },
@@ -51069,15 +51069,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Moses urge Israel to do in Deuteronomy 32:43?",
+      "text": "Whom does Deuteronomy 32:43 call to rejoice with God's people?",
       "options": [
-        "Rejoice and praise God's deeds",
-        "Ignore the laws and follow their hearts",
-        "Declare independence from God",
-        "Seek peace with neighboring nations"
+        "The nations",
+        "Only the priests",
+        "The kings of Egypt",
+        "The mountains of Israel"
       ],
       "correctIndex": 0,
-      "explanation": "Deuteronomy 32:43 calls for nations to rejoice and praise God's righteousness and deeds for His people, celebrating His justice.",
+      "explanation": "'Rejoice, you nations, with his people, for he will avenge the blood of his servants' (Deuteronomy 32:43).",
       "refStart": "Deuteronomy 32:43",
       "refEnd": "Deuteronomy 32:43"
     },
@@ -54469,15 +54469,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "In Ephesians 2:12, believers are described as having been separate from which?",
+      "text": "In Ephesians 2:12, the Gentile believers had once been strangers from what?",
       "options": [
-        "Rome",
-        "Jews",
+        "The city of Rome",
+        "The Greek philosophers",
         "The covenants of the promise",
-        "Fellowship with believers"
+        "The Roman army"
       ],
       "correctIndex": 2,
-      "explanation": "You were alienated from the commonwealth of Israel and strangers from the covenants of the promise (Ephesians 2:12).",
+      "explanation": "You were 'alienated from the commonwealth of Israel, and strangers from the covenants of the promise' (Ephesians 2:12).",
       "refStart": "Ephesians 2:12",
       "refEnd": "Ephesians 2:12"
     },
@@ -56069,15 +56069,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is Haman’s attitude toward Mordecai during the banquet?",
+      "text": "How does Haman feel toward Mordecai after leaving Esther's first banquet?",
       "options": [
-        "He is furious because Mordecai refuses to bow",
+        "He is filled with wrath because Mordecai doesn't stand up or move for him",
         "He is indifferent",
         "He is secretly supportive",
         "He is hopeful for reconciliation"
       ],
       "correctIndex": 0,
-      "explanation": "Haman is furious because Mordecai refuses to bow, which fuels his hatred and plans for revenge (Esther 5:9-14).",
+      "explanation": "When Haman saw Mordecai in the king's gate, 'that he didn't stand up nor move for him, he was filled with wrath against Mordecai' (Esther 5:9).",
       "refStart": "Esther 5:9",
       "refEnd": "Esther 5:14"
     },
@@ -57631,13 +57631,13 @@
       "sources": [],
       "text": "What was the Israelites’ reaction after crossing the Red Sea?",
       "options": [
-        "They worshiped God",
+        "They feared the LORD and believed in him and in Moses",
         "They complained",
         "They sought food",
         "They stayed silent"
       ],
       "correctIndex": 0,
-      "explanation": "The Israelites responded with worship, praising God for their deliverance, as seen in verse 31.",
+      "explanation": "'The people feared the LORD; and they believed in the LORD and in his servant Moses' (Exodus 14:31).",
       "refStart": "Exodus 14:31",
       "refEnd": "Exodus 14:31"
     },
@@ -65529,7 +65529,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Which nation is addressed in Ezekiel 25 as being judged for their treatment of Israel?",
+      "text": "Which nation is the first to be judged in Ezekiel 25?",
       "options": [
         "Ammon",
         "Moab",
@@ -65537,7 +65537,7 @@
         "Philistia"
       ],
       "correctIndex": 0,
-      "explanation": "Ezekiel 25 begins with a prophecy against Ammon, criticizing their actions toward Israel (Ezekiel 25:1-7).",
+      "explanation": "Ezekiel 25 opens with a prophecy against the children of Ammon (Ezekiel 25:2-7); Moab, Edom and Philistia follow in 25:8-17.",
       "refStart": "Ezekiel 25:1",
       "refEnd": "Ezekiel 25:7"
     },
@@ -66637,9 +66637,9 @@
         "It was protected by other trees."
       ],
       "correctIndex": 1,
-      "explanation": "The cedar's pride leads to its downfall; it is cut down and falls, symbolizing judgment on proud nations (Ezekiel 31:10).",
+      "explanation": "Because its heart was lifted up in its height (31:10), 'foreigners, the tyrants of the nations, have cut him off and have left him' (Ezekiel 31:12).",
       "refStart": "Ezekiel 31:10",
-      "refEnd": "Ezekiel 31:10"
+      "refEnd": "Ezekiel 31:12"
     },
     {
       "id": "ezekiel-31-4",
@@ -66717,9 +66717,9 @@
         "It is planted again."
       ],
       "correctIndex": 2,
-      "explanation": "Ezekiel describes how the great cedar is cut down and falls, symbolizing divine judgment on prideful nations (Ezekiel 31:9-10).",
+      "explanation": "'Foreigners, the tyrants of the nations, have cut him off and have left him. His branches have fallen on the mountains' (Ezekiel 31:12).",
       "refStart": "Ezekiel 31:9",
-      "refEnd": "Ezekiel 31:10"
+      "refEnd": "Ezekiel 31:12"
     },
     {
       "id": "ezekiel-32-1",
@@ -71411,13 +71411,13 @@
       "sources": [],
       "text": "How many talents of silver did Ezra weigh into the priests' hands (Ezra 8:26)?",
       "options": [
-        "100",
+        "500",
         "650",
         "1,000",
         "3,000"
       ],
       "correctIndex": 1,
-      "explanation": "\"I weighed into their hand six hundred fifty talents of silver\" (Ezra 8:26).",
+      "explanation": "\"I weighed into their hand six hundred fifty talents of silver, one hundred talents of silver vessels\" (Ezra 8:26).",
       "refStart": "Ezra 8:24",
       "refEnd": "Ezra 8:27"
     },
@@ -94171,13 +94171,13 @@
       "sources": [],
       "text": "What is the primary role of the Spirit mentioned in Isaiah 61:1?",
       "options": [
-        "To bring good news to the oppressed",
+        "To preach good news to the humble",
         "To judge the nations",
         "To establish kingship",
         "To guide the prophets"
       ],
       "correctIndex": 0,
-      "explanation": "Isaiah 61:1 states that the Spirit is upon the anointed one to bring good news to the oppressed, highlighting the mission of comfort and salvation.",
+      "explanation": "Isaiah 61:1: 'the LORD has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted.'",
       "refStart": "Isaiah 61:1",
       "refEnd": "Isaiah 61:10"
     },
@@ -109197,7 +109197,7 @@
         "In its abundance"
       ],
       "correctIndex": 1,
-      "explanation": "Job emphasizes the majestic and awe-inspiring aspects of God's creation, especially storms and natural phenomena (verses 10-13).",
+      "explanation": "Elihu describes the majestic power of God's works in the storm: 'By the breath of God, ice is given' (Job 37:10), and He directs the clouds to do whatever He commands (37:11-12).",
       "refStart": "Job 37:10",
       "refEnd": "Job 37:13"
     },
@@ -110071,13 +110071,13 @@
       "sources": [],
       "text": "What does Job receive at the end of the chapter that signifies restoration?",
       "options": [
-        "A new family",
+        "A royal crown",
         "Double his previous possessions",
         "New friends",
-        "A long life"
+        "A new homeland"
       ],
       "correctIndex": 1,
-      "explanation": "God restores Job’s fortunes, giving him twice as much as before (Job 42:10).",
+      "explanation": "Job 42:10: 'The LORD gave Job twice as much as he had before.'",
       "refStart": "Job 42:7",
       "refEnd": "Job 42:10"
     },
@@ -116297,7 +116297,7 @@
         "Beersheba"
       ],
       "correctIndex": 2,
-      "explanation": "The border went up by the valley of the son of Hinnom to the side of the Jebusite (the same is Jerusalem) (Joshua 15:8).",
+      "explanation": "The border went up by the valley of the son of Hinnom to the side of the Jebusite (also called Jerusalem) (Joshua 15:8).",
       "refStart": "Joshua 15:8",
       "refEnd": "Joshua 15:9"
     },
@@ -122157,7 +122157,7 @@
         "He sought help from other tribes"
       ],
       "correctIndex": 2,
-      "explanation": "Gaal asked, 'Who is Abimelech, that we should serve him?' and led the men of Shechem out to fight him (Judges 9:28-39).",
+      "explanation": "Gaal asked, 'Who is Abimelech, and who is Shechem, that we should serve him?' and led the men of Shechem out to fight him (Judges 9:28-39).",
       "refStart": "Judges 9:29",
       "refEnd": "Judges 9:41"
     },
@@ -129957,9 +129957,9 @@
         "The eleven apostles"
       ],
       "correctIndex": 1,
-      "explanation": "Luke 24:13-15 describes Jesus appearing to Cleopas and another disciple on the road to Emmaus.",
+      "explanation": "Two disciples were walking to Emmaus when Jesus drew near (Luke 24:13-15); one of them was named Cleopas (Luke 24:18).",
       "refStart": "Luke 24:13",
-      "refEnd": "Luke 24:15"
+      "refEnd": "Luke 24:18"
     },
     {
       "id": "luke-24-6",
@@ -131637,9 +131637,9 @@
         "Samuel"
       ],
       "correctIndex": 0,
-      "explanation": "Solomon is listed as a son of David, emphasizing the royal lineage leading to Jesus (Matthew 1:6).",
+      "explanation": "'Solomon became the father of Rehoboam' (Matthew 1:7), who reigned as king after him.",
       "refStart": "Matthew 1:6",
-      "refEnd": "Matthew 1:6"
+      "refEnd": "Matthew 1:7"
     },
     {
       "id": "matthew-1-7",
@@ -134777,9 +134777,9 @@
         "angels"
       ],
       "correctIndex": 0,
-      "explanation": "Matthew 4:3 explicitly states that Satan came to tempt Jesus during His time in the wilderness.",
+      "explanation": "Jesus was led into the wilderness 'to be tempted by the devil' (Matthew 4:1), and He answered, 'Get behind me, Satan!' (Matthew 4:10).",
       "refStart": "Matthew 4:1",
-      "refEnd": "Matthew 4:4"
+      "refEnd": "Matthew 4:10"
     },
     {
       "id": "matthew-4-3",
@@ -136229,7 +136229,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What ancient city is referred to as a fortified city in Micah 4:8?",
+      "text": "In Micah 4:8, the 'tower of the flock' is called the hill of the daughter of which city?",
       "options": [
         "Bethlehem",
         "Zion",
@@ -136237,7 +136237,7 @@
         "Samaria"
       ],
       "correctIndex": 1,
-      "explanation": "Micah 4:8 mentions Zion as a stronghold and the seat of God's reign, even as it is restored.",
+      "explanation": "'You, tower of the flock, the hill of the daughter of Zion, to you it will come' (Micah 4:8).",
       "refStart": "Micah 4:8",
       "refEnd": "Micah 4:8"
     },
@@ -142649,7 +142649,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "In Numbers 30, how are a mother's vows treated if she makes a vow and her husband approves?",
+      "text": "In Numbers 30, if a wife makes a vow and her husband hears it and says nothing, how are her vows treated?",
       "options": [
         "The vows are invalid",
         "The vows are binding",
@@ -142657,9 +142657,9 @@
         "The vows are nullified"
       ],
       "correctIndex": 1,
-      "explanation": "Numbers 30:6-8 explains that if a woman makes a vow and her husband approves, her vows are considered binding as long as her husband consents, reflecting the importance of authority in vows.",
-      "refStart": "Numbers 30:3",
-      "refEnd": "Numbers 30:16"
+      "explanation": "If her husband hears it and says nothing to her in the day that he hears it, \"then her vows shall stand\" (Numbers 30:7).",
+      "refStart": "Numbers 30:6",
+      "refEnd": "Numbers 30:8"
     },
     {
       "id": "numbers-30-3",
@@ -142669,17 +142669,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What action does a daughter take if she makes a vow and her father disapproves in Numbers 30?",
+      "text": "In Numbers 30:5, what happens to a daughter's vow if her father forbids it on the day he hears it?",
       "options": [
-        "She must cancel the vow",
-        "The vow remains binding",
-        "She must negotiate",
-        "She can re-vow later"
+        "It does not stand, and the LORD forgives her",
+        "It remains binding",
+        "She must pay a fine to the priest",
+        "She must vow it again later"
       ],
       "correctIndex": 0,
-      "explanation": "Numbers 30:5 and 13 explain that if a father disapproves of his daughter’s vow, it nullifies her vow, showing the father's authority to cancel vows.",
+      "explanation": "\"None of her vows... shall stand. The LORD will forgive her, because her father has forbidden her\" (Numbers 30:5).",
       "refStart": "Numbers 30:3",
-      "refEnd": "Numbers 30:16"
+      "refEnd": "Numbers 30:5"
     },
     {
       "id": "numbers-30-4",
@@ -163033,7 +163033,7 @@
       "options": [
         "With a plea for rain",
         "With a curse on enemies",
-        "Blessed be the LORD, the God of Israel, from everlasting to everlasting! Amen and amen.",
+        "Blessed be the LORD, the God of Israel, from everlasting and to everlasting! Amen and amen.",
         "With a call to battle"
       ],
       "correctIndex": 2,
@@ -163897,7 +163897,7 @@
         "Building walls"
       ],
       "correctIndex": 0,
-      "explanation": "Verse 11 indicates that the women of Zion rejoice and are glad for the Lord's presence and salvation.",
+      "explanation": "Psalm 48:11: 'Let Mount Zion be glad! Let the daughters of Judah rejoice because of your judgments.'",
       "refStart": "Psalms 48:11",
       "refEnd": "Psalms 48:11"
     },
@@ -174097,7 +174097,7 @@
         "Neglect of prayer"
       ],
       "correctIndex": 2,
-      "explanation": "Revelation 2:14-15 mentions that some among the church in Pergamum hold to the teaching of Balaam and Nicolaus, symbolizing compromise with false teachings.",
+      "explanation": "Revelation 2:14-15: some in Pergamum hold to the teaching of Balaam, and some hold to the teaching of the Nicolaitans.",
       "refStart": "Revelation 2:14",
       "refEnd": "Revelation 2:15"
     },
@@ -182877,7 +182877,7 @@
         "Their kindness to strangers"
       ],
       "correctIndex": 0,
-      "explanation": "Zephaniah 2:10: 'This they will have for their pride, because they have reproached and magnified themselves against the people of the LORD.'",
+      "explanation": "Zephaniah 2:10: 'This they will have for their pride, because they have reproached and magnified themselves against the people of the LORD of Armies.'",
       "refStart": "Zephaniah 2:8",
       "refEnd": "Zephaniah 2:10"
     },
