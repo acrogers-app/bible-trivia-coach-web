@@ -9717,7 +9717,7 @@
         "Benjamin"
       ],
       "correctIndex": 0,
-      "explanation": "Zerah is listed as a son of Judah in 1 Chronicles 2:3.",
+      "explanation": "1 Chronicles 2:4: Tamar his daughter-in-law bore him Perez and Zerah.",
       "refStart": "1 Chronicles 2:3",
       "refEnd": "1 Chronicles 2:4"
     },
@@ -11589,17 +11589,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is the geographical importance mentioned for the Gadites in this chapter?",
+      "text": "In 1 Chronicles 5:11, where did the sons of Gad live?",
       "options": [
-        "Camped east of Jordan",
-        "Settled in Jerusalem",
-        "Lived near the sea",
-        "Resided in the Negev"
+        "In the land of Bashan",
+        "In Jerusalem",
+        "Near the Great Sea",
+        "In the Negev"
       ],
       "correctIndex": 0,
-      "explanation": "They are described as living east of the Jordan River, as noted in verses 18 and 23.",
-      "refStart": "1 Chronicles 5:18",
-      "refEnd": "1 Chronicles 5:23"
+      "explanation": "1 Chronicles 5:11: the sons of Gad lived beside them in the land of Bashan to Salecah.",
+      "refStart": "1 Chronicles 5:11",
+      "refEnd": "1 Chronicles 5:11"
     },
     {
       "id": "1_chronicles-5-4",
@@ -25189,7 +25189,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "In 1 Thessalonians 5:4, Paul assures believers that they are what, regarding the day of the Lord?",
+      "text": "In 1 Thessalonians 5:4-5, Paul assures believers that they are what, regarding the day of the Lord?",
       "options": [
         "Children of darkness",
         "Children of the day",
@@ -25197,7 +25197,7 @@
         "Prepared through works"
       ],
       "correctIndex": 1,
-      "explanation": "Verse 4 states that believers are the children of light and are not part of the darkness, indicating they will not be caught unexpectedly like those in darkness.",
+      "explanation": "\"You are all children of light and children of the day\" (1 Thessalonians 5:5), so the day won't overtake them like a thief (5:4).",
       "refStart": "1 Thessalonians 5:4",
       "refEnd": "1 Thessalonians 5:5"
     },
@@ -26793,13 +26793,13 @@
       "options": [
         "He became more devout",
         "He fortified the land spiritually",
-        "He did evil in God's sight",
+        "He did evil",
         "He sought prophets for guidance"
       ],
       "correctIndex": 2,
-      "explanation": "Rehoboam's turning away from God is described as doing evil in God's sight in 2 Chronicles 12:1-2.",
+      "explanation": "Rehoboam abandoned the LORD's law (12:1), and \"he did that which was evil, because he didn't set his heart to seek the LORD\" (2 Chronicles 12:14).",
       "refStart": "2 Chronicles 12:1",
-      "refEnd": "2 Chronicles 12:2"
+      "refEnd": "2 Chronicles 12:14"
     },
     {
       "id": "2_chronicles-12-4",
@@ -31697,9 +31697,9 @@
         "Foreign alliances"
       ],
       "correctIndex": 1,
-      "explanation": "The chapter explains that Solomon's wisdom and God's blessing contributed to his wealth and fame (verses 22-23).",
-      "refStart": "2 Chronicles 9:1",
-      "refEnd": "2 Chronicles 9:12"
+      "explanation": "Solomon exceeded all kings in riches and wisdom, and the kings sought to hear his wisdom, \"which God had put in his heart\" (2 Chronicles 9:22-23).",
+      "refStart": "2 Chronicles 9:22",
+      "refEnd": "2 Chronicles 9:23"
     },
     {
       "id": "2_chronicles-9-2",
@@ -34731,14 +34731,14 @@
       "sources": [],
       "text": "What was the main reason for Jehoash's partial victory over Aram?",
       "options": [
-        "Lack of faith",
-        "Failure to strike the ground enough times",
-        "Disobedience to God",
-        "Enemy's strength"
+        "Elisha refused to pray for him",
+        "He struck the ground only three times and stopped",
+        "Syria had a larger army",
+        "He made peace with Hazael"
       ],
       "correctIndex": 1,
-      "explanation": "Jehoash's failure to strike the ground more than three times showed a lack of faith or commitment, resulting in only partial victory, as indicated in the story (2 Kings 13:19).",
-      "refStart": "2 Kings 13:19",
+      "explanation": "Elisha said, \"You should have struck five or six times... but now you will strike Syria just three times\" (2 Kings 13:18-19).",
+      "refStart": "2 Kings 13:18",
       "refEnd": "2 Kings 13:19"
     },
     {
@@ -41769,7 +41769,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Which kings initially brought tribute to David as shown in 2 Samuel 8?",
+      "text": "After David put garrisons in Syria of Damascus, which people became his servants and brought tribute?",
       "options": [
         "Arameans",
         "Ammonites",
@@ -41777,7 +41777,7 @@
         "Philistines"
       ],
       "correctIndex": 0,
-      "explanation": "The Arameans, or Syrians, originally sent tribute after David's victories (2 Samuel 8:5-6).",
+      "explanation": "David put garrisons in Syria of Damascus, and the Syrians became servants to David and brought tribute (2 Samuel 8:6).",
       "refStart": "2 Samuel 8:5",
       "refEnd": "2 Samuel 8:6"
     },
@@ -46569,7 +46569,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How did the king respond to Daniel's imprisonment?",
+      "text": "How did the king respond when he heard the accusation against Daniel (Daniel 6:14)?",
       "options": [
         "He was pleased",
         "He was distressed",
@@ -46577,7 +46577,7 @@
         "He immediately released him"
       ],
       "correctIndex": 1,
-      "explanation": "King Darius was very distressed when he learned Daniel was accused and thrown into the lions’ den, demonstrating regret (Daniel 6:14).",
+      "explanation": "When the king heard these words, he was very displeased, and set his heart on Daniel to deliver him; he labored until sundown to rescue him (Daniel 6:14).",
       "refStart": "Daniel 6:14",
       "refEnd": "Daniel 6:15"
     },
@@ -52929,15 +52929,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What did the speaker pursue in Ecclesiastes 2:1?",
+      "text": "In Ecclesiastes 2:1, what did the speaker test himself with?",
       "options": [
-        "Building a house",
-        "Wisdom and pleasure",
-        "Planting vineyards",
+        "Hard labor",
+        "Mirth and pleasure",
+        "Fasting",
         "Traveling abroad"
       ],
       "correctIndex": 1,
-      "explanation": "In Ecclesiastes 2:1, the author describes pursuing wisdom and pleasure as his goals, seeking personal fulfillment.",
+      "explanation": "'Come now, I will test you with mirth; therefore enjoy pleasure;' and behold, this also was vanity (Ecclesiastes 2:1).",
       "refStart": "Ecclesiastes 2:1",
       "refEnd": "Ecclesiastes 2:3"
     },
@@ -59540,7 +59540,7 @@
       "text": "What was to be set on the table before the LORD always (Exodus 25:30)?",
       "options": [
         "Incense",
-        "Show bread",
+        "Bread of the presence",
         "The tablets",
         "Oil"
       ],
@@ -64685,7 +64685,7 @@
         "Rejection"
       ],
       "correctIndex": 0,
-      "explanation": "God instructs Ezekiel not to fear people's threats or resemble their words, emphasizing reliance on divine strength (verse 6).",
+      "explanation": "'Don't be afraid of their words, nor be dismayed at their looks, though they are a rebellious house' (Ezekiel 2:6).",
       "refStart": "Ezekiel 2:6",
       "refEnd": "Ezekiel 2:7"
     },
@@ -66545,7 +66545,7 @@
         "King of Judah"
       ],
       "correctIndex": 0,
-      "explanation": "Verse 20 references Pharaoh, symbolizing Egypt's ruler, and announces that he will be judged and humbled during this prophecy.",
+      "explanation": "'I have broken the arm of Pharaoh king of Egypt'; 'Behold, I am against Pharaoh king of Egypt, and will break his arms' (Ezekiel 30:21-22).",
       "refStart": "Ezekiel 30:20",
       "refEnd": "Ezekiel 30:26"
     },
@@ -68237,7 +68237,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to Ezekiel 40:13, how wide was the gate measured from lodge to lodge?",
+      "text": "According to Ezekiel 40:13, how wide was the gate measured from the roof of one side room to the roof of the other?",
       "options": [
         "Ten cubits",
         "Thirteen cubits",
@@ -68245,7 +68245,7 @@
         "Fifty cubits"
       ],
       "correctIndex": 2,
-      "explanation": "He measured the gate from the roof of the one lodge to the roof of the other, a breadth of twenty-five cubits (Ezekiel 40:13).",
+      "explanation": "He measured the gate from the roof of the one side room to the roof of the other, a width of twenty-five cubits (Ezekiel 40:13).",
       "refStart": "Ezekiel 40:13",
       "refEnd": "Ezekiel 40:13"
     },
@@ -78797,15 +78797,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Judah suggest should happen if Benjamin is taken as a servant?",
+      "text": "In Genesis 44:33, what does Judah ask Joseph to let him do?",
       "options": [
-        "Benjamin should be freed",
-        "All brothers should become slaves",
-        "Joseph should take the family to Egypt",
-        "He will stay instead of Benjamin"
+        "Stay as a slave instead of the boy",
+        "Return home to tell his father",
+        "Pay silver for Benjamin's release",
+        "Go to prison for one year"
       ],
-      "correctIndex": 3,
-      "explanation": "Judah offers to stay as a servant instead of Benjamin, showing his willingness to protect his brother, as explained in verses 33-34.",
+      "correctIndex": 0,
+      "explanation": "\"Please let your servant stay instead of the boy, my lord's slave; and let the boy go up with his brothers\" (Genesis 44:33).",
       "refStart": "Genesis 44:33",
       "refEnd": "Genesis 44:34"
     },
@@ -80457,7 +80457,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Genesis 9:17 declare about God's covenant with Noah?",
+      "text": "What does Genesis 9:16 call God's covenant with every living creature?",
       "options": [
         "It will last forever",
         "It is a promise for as long as the earth remains",
@@ -80465,7 +80465,7 @@
         "It only applies to Noah's family"
       ],
       "correctIndex": 0,
-      "explanation": "God will remember \"the everlasting covenant between God and every living creature\" (Genesis 9:16-17).",
+      "explanation": "God will remember \"the everlasting covenant between God and every living creature of all flesh that is on the earth\" (Genesis 9:16).",
       "refStart": "Genesis 9:16",
       "refEnd": "Genesis 9:17"
     },
@@ -84877,15 +84877,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How does God describe Israel's actions in verses 7-8?",
+      "text": "According to Hosea 6:7, what have they done, like Adam?",
       "options": [
-        "They have forsaken Him",
-        "They have become treacherous",
-        "They have sought other gods",
-        "They have pleased Him"
+        "Broken the covenant",
+        "Built a tower",
+        "Offered strange fire",
+        "Named the animals"
       ],
-      "correctIndex": 1,
-      "explanation": "\"They, like Adam, have broken the covenant. They were unfaithful to me there\" (Hosea 6:7); Gilead is a city of wrongdoers (6:8).",
+      "correctIndex": 0,
+      "explanation": "\"But they, like Adam, have broken the covenant. They were unfaithful to me there\" (Hosea 6:7).",
       "refStart": "Hosea 6:7",
       "refEnd": "Hosea 6:8"
     },
@@ -89222,10 +89222,10 @@
         "Egypt for help",
         "God's protection",
         "Fortified cities",
-        "Military strength"
+        "The prophets of Baal"
       ],
       "correctIndex": 0,
-      "explanation": "Isaiah 31:1 warns against trusting in Egypt for help instead of trusting in the Lord.",
+      "explanation": "\"Woe to those who go down to Egypt for help... but they don't look to the Holy One of Israel\" (Isaiah 31:1).",
       "refStart": "Isaiah 31:1",
       "refEnd": "Isaiah 31:3"
     },
@@ -93445,9 +93445,9 @@
         "They receive divine blessing"
       ],
       "correctIndex": 1,
-      "explanation": "Verse 13 indicates that those who choose idols provoke God's anger, as the chapter describes how Israel's false comfort in idols displeases God.",
-      "refStart": "Isaiah 57:1",
-      "refEnd": "Isaiah 57:21"
+      "explanation": "Isaiah 57:6: after their offerings to idols God asks, 'Shall I be appeased for these things?' Verse 13: the wind will take the idols away.",
+      "refStart": "Isaiah 57:6",
+      "refEnd": "Isaiah 57:13"
     },
     {
       "id": "isaiah-57-2",
@@ -101777,15 +101777,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What did Ishmael do with the remnants of Gedaliah’s group?",
+      "text": "According to Jeremiah 41:10, what did Ishmael do with the people who were left in Mizpah?",
       "options": [
         "He led them to safety",
-        "He killed them all",
-        "He took some as captives",
+        "He left them in Mizpah",
+        "He carried them away captive toward the Ammonites",
         "He offered them peace"
       ],
       "correctIndex": 2,
-      "explanation": "Ishmael caught some of Gedaliah’s followers and took them as captives, as described in Jeremiah 41:10.",
+      "explanation": "Jeremiah 41:10: Ishmael carried away captive all of the people who were left in Mizpah, and departed to go over to the children of Ammon.",
       "refStart": "Jeremiah 41:10",
       "refEnd": "Jeremiah 41:10"
     },
@@ -109185,8 +109185,8 @@
         "It only occurs during the day"
       ],
       "correctIndex": 2,
-      "explanation": "The chapter notes that God's voice can be heard across the sky, from one end to the other (verse 4).",
-      "refStart": "Job 37:4",
+      "explanation": "Job 37:3: 'He sends it out under the whole sky, and his lightning to the ends of the earth.'",
+      "refStart": "Job 37:3",
       "refEnd": "Job 37:4"
     },
     {
@@ -109640,12 +109640,12 @@
       "text": "In Job 4, what does Eliphaz claim about those who are innocent?",
       "options": [
         "They suffer greatly",
-        "They are not attacked by disaster",
-        "They never face hardship",
-        "They always prosper"
+        "They do not perish",
+        "They are forgotten by God",
+        "They are cursed"
       ],
       "correctIndex": 1,
-      "explanation": "Eliphaz implies that innocent people are not those who are destroyed or face calamities prematurely (Job 4:7-8).",
+      "explanation": "Job 4:7: 'Remember, now, who ever perished, being innocent? Or where were the upright cut off?'",
       "refStart": "Job 4:7",
       "refEnd": "Job 4:8"
     },
@@ -111845,8 +111845,8 @@
         "Prayed in solitude"
       ],
       "correctIndex": 1,
-      "explanation": "Jesus intentionally delayed going to Bethany, stating that the illness would not end in death (John 11:6-7, 11).",
-      "refStart": "John 11:5",
+      "explanation": "John 11:4, 6: Jesus said, 'This sickness is not to death,' and he stayed two days in the place where he was.",
+      "refStart": "John 11:4",
       "refEnd": "John 11:6"
     },
     {
@@ -114385,7 +114385,7 @@
         "They ignored Him"
       ],
       "correctIndex": 2,
-      "explanation": "The crowd was divided, with some questioning if He was the Christ and others skeptical, indicating differing opinions (John 7:12).",
+      "explanation": "John 7:12: some said, 'He is a good man.' Others said, 'Not so, but he leads the multitude astray.'",
       "refStart": "John 7:10",
       "refEnd": "John 7:31"
     },
@@ -119725,9 +119725,9 @@
         "Speak to others about the encounter"
       ],
       "correctIndex": 0,
-      "explanation": "The angel instructs her to abstain from wine or strong drink and not to eat anything unclean, consistent with Nazarite vows (verse 4).",
+      "explanation": "She was to drink no wine or strong drink (Judges 13:4) and not eat 'anything that comes of the vine' (Judges 13:14).",
       "refStart": "Judges 13:1",
-      "refEnd": "Judges 13:10"
+      "refEnd": "Judges 13:14"
     },
     {
       "id": "judges-13-8",
@@ -122206,7 +122206,7 @@
       ],
       "correctIndex": 2,
       "explanation": "Gaal asked, 'Who is Abimelech, and who is Shechem, that we should serve him?' and led the men of Shechem out to fight him (Judges 9:28-39).",
-      "refStart": "Judges 9:29",
+      "refStart": "Judges 9:28",
       "refEnd": "Judges 9:41"
     },
     {
@@ -126202,10 +126202,10 @@
         "It becomes the Lord’s forever",
         "It is returned to their family",
         "It is sold to foreigners",
-        "It is declared sacred and cannot be sold"
+        "It is given to the king"
       ],
       "correctIndex": 0,
-      "explanation": "Leviticus 27:21 states that if a person does not redeem the land, it becomes the Lord’s permanently as a sacred thing, and it remains in His possession.",
+      "explanation": "If he will not redeem the field, it 'shall not be redeemed any more'; when it goes out in the Jubilee it is 'holy to the LORD, as a devoted field' (Leviticus 27:20-21).",
       "refStart": "Leviticus 27:21",
       "refEnd": "Leviticus 27:22"
     },
@@ -127657,15 +127657,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What did Jesus emphasize about entrance into the kingdom in Luke 10?",
+      "text": "According to Luke 10:21, to whom did the Father reveal these things?",
       "options": [
-        "It is for the righteous",
-        "It is revealed to little children",
-        "It requires wealth",
-        "It is exclusive"
+        "The wise and understanding",
+        "Little children",
+        "The priests and scribes",
+        "The rulers of the people"
       ],
       "correctIndex": 1,
-      "explanation": "Luke 10:21 highlights that the context of their joy is that the kingdom has been revealed to 'little children,' indicating humility and openness are key.",
+      "explanation": "Jesus thanked the Father for hiding these things from the wise and understanding, and revealing them 'to little children' (Luke 10:21).",
       "refStart": "Luke 10:21",
       "refEnd": "Luke 10:21"
     },
@@ -127899,13 +127899,13 @@
       "sources": [],
       "text": "What encouragement does Jesus give about worry in Luke 12:22-26?",
       "options": [
-        "Worry cannot add to life",
+        "Worry cannot add a cubit to your height",
         "Worry is necessary for survival",
         "Worry can improve your future",
         "Worry is a sign of faith"
       ],
       "correctIndex": 0,
-      "explanation": "Jesus emphasizes that worry cannot extend life or add a single hour to it, urging trust in God's provision (Luke 12:25-26).",
+      "explanation": "'Which of you by being anxious can add a cubit to his height?' (Luke 12:25).",
       "refStart": "Luke 12:22",
       "refEnd": "Luke 12:31"
     },
@@ -131365,7 +131365,7 @@
         "Is there no one righteous among us?"
       ],
       "correctIndex": 1,
-      "explanation": "Malachi 2:10 asks if God has not made them one, emphasizing God's unity and their collective responsibility in faithfulness.",
+      "explanation": "Malachi 2:10 asks, 'Don't we all have one father? Hasn't one God created us?'",
       "refStart": "Malachi 2:10",
       "refEnd": "Malachi 2:10"
     },
@@ -131585,7 +131585,7 @@
         "To judge the nations"
       ],
       "correctIndex": 1,
-      "explanation": "Malachi 4:5-6 states Elijah will come before the great and dreadful day to turn hearts of parents to children and vice versa, emphasizing spiritual renewal.",
+      "explanation": "God will send Elijah 'before the great and terrible day of the LORD'; he will turn the hearts of the fathers to the children and of the children to their fathers (Malachi 4:5-6).",
       "refStart": "Malachi 4:5",
       "refEnd": "Malachi 4:6"
     },
@@ -132499,13 +132499,13 @@
       "sources": [],
       "text": "What did Jesus do after feeding the 5000 with five loaves and two fish?",
       "options": [
-        "He dismissed the crowd",
+        "He returned to Nazareth",
         "He sent the disciples ahead in the boat",
         "He continued teaching all night",
         "He performed additional miracles"
       ],
       "correctIndex": 1,
-      "explanation": "Matthew 14:22 mentions Jesus telling the disciples to get into the boat and go ahead of Him to the other side while He dismissed the crowd.",
+      "explanation": "Immediately Jesus made the disciples get into the boat and go ahead of him to the other side, while he sent the multitudes away (Matthew 14:22).",
       "refStart": "Matthew 14:22",
       "refEnd": "Matthew 14:22"
     },
@@ -134565,7 +134565,7 @@
         "In a nearby field"
       ],
       "correctIndex": 0,
-      "explanation": "Joseph of Arimathea provided his own tomb for Jesus’ burial, fulfilling prophecy (Matthew 27:57-60).",
+      "explanation": "Joseph of Arimathea wrapped the body in a clean linen cloth and laid it in his own new tomb, cut out in the rock (Matthew 27:57-60).",
       "refStart": "Matthew 27:57",
       "refEnd": "Matthew 27:60"
     },
@@ -134625,7 +134625,7 @@
         "They questioned the angel"
       ],
       "correctIndex": 1,
-      "explanation": "The guards were so afraid that they became like dead men, as described in Matthew 28:4 and 28:4-5.",
+      "explanation": "For fear of the angel, the guards shook and became like dead men (Matthew 28:4).",
       "refStart": "Matthew 28:4",
       "refEnd": "Matthew 28:4"
     },
@@ -137605,7 +137605,7 @@
         "Old garments"
       ],
       "correctIndex": 2,
-      "explanation": "Nehemiah 12:43 describes the people offering thanksgiving and singing as they joyfully dedicated the wall, emphasizing their gratitude and celebration.",
+      "explanation": "The Levites were brought to keep the dedication with gladness, \"both with giving thanks and with singing\" (Nehemiah 12:27).",
       "refStart": "Nehemiah 12:27",
       "refEnd": "Nehemiah 12:43"
     },
@@ -137645,8 +137645,8 @@
         "They fasted and mourned"
       ],
       "correctIndex": 1,
-      "explanation": "Nehemiah 12:43 states that the people rejoiced, praised, and thanked God during the dedication, displaying their joy and worship.",
-      "refStart": "Nehemiah 12:43",
+      "explanation": "Two great companies gave thanks (Nehemiah 12:31, 40), and that day \"they offered great sacrifices... and rejoiced\" (Nehemiah 12:43).",
+      "refStart": "Nehemiah 12:31",
       "refEnd": "Nehemiah 12:43"
     },
     {
@@ -150365,9 +150365,9 @@
         "They will be blessed for their innocence"
       ],
       "correctIndex": 1,
-      "explanation": "Verse 12 states that the simple who reject Wisdom are heading toward destruction and lack understanding.",
+      "explanation": "\"If you mock, you alone will bear it\" (Proverbs 9:12); Folly's guests \"are in the depths of Sheol\" (Proverbs 9:18).",
       "refStart": "Proverbs 9:7",
-      "refEnd": "Proverbs 9:12"
+      "refEnd": "Proverbs 9:18"
     },
     {
       "id": "proverbs-9-6",
@@ -160705,9 +160705,9 @@
         "The strangers"
       ],
       "correctIndex": 0,
-      "explanation": "David refuses to sit with men of falsehood or wickedness, reaffirming his commitment to righteousness (verse 4).",
-      "refStart": "Psalms 26:4",
-      "refEnd": "Psalms 26:4"
+      "explanation": "Psalm 26:5: 'I hate the assembly of evildoers, and will not sit with the wicked.'",
+      "refStart": "Psalms 26:5",
+      "refEnd": "Psalms 26:5"
     },
     {
       "id": "psalms-26-5",
@@ -160999,13 +160999,13 @@
       "sources": [],
       "text": "How does David describe his soul’s response to God's answer in Psalms 28?",
       "options": [
-        "He rejoices and shouts for joy",
+        "His heart greatly rejoices and he thanks God with song",
         "He remains silent in awe",
         "He writes a song of lament",
         "He seeks forgiveness"
       ],
       "correctIndex": 0,
-      "explanation": "Verse 7 states that David’s heart trusts in the Lord and that his heart is glad, leading him to shout for joy because God has answered him.",
+      "explanation": "Psalm 28:7: 'Therefore my heart greatly rejoices. With my song I will thank him.'",
       "refStart": "Psalms 28:7",
       "refEnd": "Psalms 28:7"
     },
@@ -161180,14 +161180,14 @@
       "text": "What is the reaction of the Lord’s people to His voice according to Psalms 29?",
       "options": [
         "They hide in fear",
-        "They rejoice and give glory",
+        "In His temple everything says, \"Glory!\"",
         "They remain silent",
         "They seek forgiveness"
       ],
       "correctIndex": 1,
-      "explanation": "The psalm speaks of the Lord's voice giving strength to His people and blessing them with peace (verse 11).",
-      "refStart": "Psalms 29:10",
-      "refEnd": "Psalms 29:11"
+      "explanation": "Psalm 29:9: 'In his temple everything says, \"Glory!\"'",
+      "refStart": "Psalms 29:9",
+      "refEnd": "Psalms 29:9"
     },
     {
       "id": "psalms-29-5",
@@ -163380,8 +163380,8 @@
       "text": "How does the psalmist describe their current situation in Psalms 44:9?",
       "options": [
         "Victorious and triumphant",
-        "Mocked and rejected by enemies",
-        "Afflicted and in despair",
+        "Rejected by God and brought to dishonor",
+        "Afflicted but still winning battles",
         "Comforted by God's presence"
       ],
       "correctIndex": 1,
@@ -163477,16 +163477,16 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Which phrase best describes the psalmist’s hope in Psalms 44?",
+      "text": "In Psalm 44:26, what does the psalmist ask God to do?",
       "options": [
-        "God will restore the nation",
-        "God will not forget their suffering",
-        "God will remember their sacrifices",
-        "God will eventually change their situation"
+        "Rise up to help them and redeem them",
+        "Give them a new king",
+        "Send them back to Egypt",
+        "Let them forget His covenant"
       ],
-      "correctIndex": 1,
-      "explanation": "The psalmist's repeated calls for God's attention and deliverance reflect hope that God has not forgotten them, even in suffering.",
-      "refStart": "Psalms 44:23",
+      "correctIndex": 0,
+      "explanation": "Psalm 44:26: 'Rise up to help us. Redeem us for your loving kindness' sake.'",
+      "refStart": "Psalms 44:26",
       "refEnd": "Psalms 44:26"
     },
     {
@@ -167697,17 +167697,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is David’s attitude toward those who seek his harm in Psalms 70:3?",
+      "text": "What is David's attitude toward those who seek his soul in Psalm 70:2?",
       "options": [
         "He prays for their salvation",
         "He invites them to dinner",
-        "He asks that they be ashamed and confounded",
+        "He asks that they be disappointed and confounded",
         "He ignores them"
       ],
       "correctIndex": 2,
-      "explanation": "Psalm 70:3 demonstrates David praying that his enemies be ashamed and confounded, highlighting his desire for God's justice.",
-      "refStart": "Psalms 70:3",
-      "refEnd": "Psalms 70:3"
+      "explanation": "Psalm 70:2: 'Let them be disappointed and confounded who seek my soul.'",
+      "refStart": "Psalms 70:2",
+      "refEnd": "Psalms 70:2"
     },
     {
       "id": "psalms-70-7",
@@ -177465,9 +177465,9 @@
         "All of the above"
       ],
       "correctIndex": 3,
-      "explanation": "Romans 5 indicates that believers have peace with God, access to grace, and hope of eternal life, covering the full scope of salvation benefits.",
-      "refStart": "Romans 5:1",
-      "refEnd": "Romans 5:5"
+      "explanation": "Romans 5:10-11: 'we were reconciled to God'; 5:21: 'as sin reigned in death, even so grace might reign through righteousness to eternal life.'",
+      "refStart": "Romans 5:10",
+      "refEnd": "Romans 5:21"
     },
     {
       "id": "romans-6-1",
@@ -178665,9 +178665,9 @@
         "Seek Naomi’s advice"
       ],
       "correctIndex": 1,
-      "explanation": "Boaz agrees to redeem both the land and Ruth, ensuring Naomi's and Ruth's security (Ruth 4:7-8).",
-      "refStart": "Ruth 4:7",
-      "refEnd": "Ruth 4:8"
+      "explanation": "Ruth 4:9-10: 'I have bought all that was Elimelech's... Moreover, Ruth the Moabitess... I have purchased to be my wife.'",
+      "refStart": "Ruth 4:9",
+      "refEnd": "Ruth 4:10"
     },
     {
       "id": "ruth-4-6",
@@ -180505,9 +180505,9 @@
         "Ezra"
       ],
       "correctIndex": 0,
-      "explanation": "Zechariah is the prophet who receives the visions and open vision in Zechariah 1:1-6, making him the primary figure of this chapter.",
-      "refStart": "Zechariah 1:1",
-      "refEnd": "Zechariah 1:6"
+      "explanation": "Zechariah 1:7-8: the LORD's word came to the prophet Zechariah: 'I had a vision in the night.'",
+      "refStart": "Zechariah 1:7",
+      "refEnd": "Zechariah 1:8"
     },
     {
       "id": "zechariah-1-2",
