@@ -5037,8 +5037,8 @@
         "He begged for forgiveness"
       ],
       "correctIndex": 2,
-      "explanation": "Stephen responded by recounting Israel’s history and their repeated disobedience, showing how they resisted the Holy Spirit (verses 51-52).",
-      "refStart": "Acts 7:51",
+      "explanation": "Stephen answered by recounting Israel's history from Abraham to Solomon (Acts 7:2-50), ending: “As your fathers did, so you do” (7:51).",
+      "refStart": "Acts 7:2",
       "refEnd": "Acts 7:53"
     },
     {
@@ -5949,7 +5949,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Why did the scribes commend Jesus after His answer about the greatest commandment?",
+      "text": "Why did the scribe commend Jesus after His answer about the greatest commandment?",
       "options": [
         "Because He answered correctly",
         "Because He challenged their authority",
@@ -5957,7 +5957,7 @@
         "Because He healed a sick person"
       ],
       "correctIndex": 0,
-      "explanation": "The scribes believed Jesus' summary of loving God and neighbor was a correct and authoritative answer, reflecting an understanding of true devotion (Mark 12:32-34).",
+      "explanation": "Mark 12:32: the scribe said, “Truly, teacher, you have said well”; Jesus saw that he answered wisely (12:34).",
       "refStart": "Mark 12:32",
       "refEnd": "Mark 12:34"
     },
@@ -9057,7 +9057,7 @@
         "Jeduthun"
       ],
       "correctIndex": 0,
-      "explanation": "Asaph is named as the chief of the singers and was appointed to give thanks and praise to the Lord (verse 4).",
+      "explanation": "1 Chronicles 16:4-5: David appointed Levites to thank and praise the LORD, “Asaph the chief.”",
       "refStart": "1 Chronicles 16:4",
       "refEnd": "1 Chronicles 16:7"
     },
@@ -19569,7 +19569,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What role do Peter's fellow elders have according to 1 Peter 5:1?",
+      "text": "What role do Peter's fellow elders have according to 1 Peter 5:1-3?",
       "options": [
         "To serve as examples and shepherd the flock",
         "To judge believers and enforce rules",
@@ -19577,7 +19577,7 @@
         "To oversee the government of the church"
       ],
       "correctIndex": 0,
-      "explanation": "In 1 Peter 5:1, Peter encourages elders to be examples to the flock and tend to them willingly, highlighting their leadership role as shepherds.",
+      "explanation": "1 Peter 5:2-3: shepherd the flock of God, making yourselves examples to the flock.",
       "refStart": "1 Peter 5:1",
       "refEnd": "1 Peter 5:4"
     },
@@ -22577,7 +22577,7 @@
         "He read Saul’s messages"
       ],
       "correctIndex": 1,
-      "explanation": "David sent spies to investigate Saul’s camp, which confirmed Saul's presence at Ziph (verse 3).",
+      "explanation": "1 Samuel 26:4: David sent out spies, and understood that Saul had certainly come.",
       "refStart": "1 Samuel 26:1",
       "refEnd": "1 Samuel 26:4"
     },
@@ -23331,13 +23331,13 @@
       "sources": [],
       "text": "What was Samuel’s reputation after this event?",
       "options": [
-        "He became a prophet of Lord",
+        "He became known as a prophet of the LORD",
         "He left to live alone",
         "He was rejected by Eli",
         "He doubted God's call"
       ],
       "correctIndex": 0,
-      "explanation": "Samuel grew to be recognized as a prophet of the Lord, as implied at the end of the chapter (verse 19).",
+      "explanation": "All Israel from Dan to Beersheba knew that Samuel was established to be a prophet of the LORD (1 Samuel 3:20).",
       "refStart": "1 Samuel 3:19",
       "refEnd": "1 Samuel 3:21"
     },
@@ -24617,7 +24617,7 @@
         "Your opposition to outsiders"
       ],
       "correctIndex": 0,
-      "explanation": "Paul describes that their faith is known throughout the regions, which turns many to praise God (1 Thessalonians 1:8-10).",
+      "explanation": "Paul writes that \"in every place your faith toward God has gone out\" (1 Thessalonians 1:8).",
       "refStart": "1 Thessalonians 1:8",
       "refEnd": "1 Thessalonians 1:10"
     },
@@ -27257,7 +27257,7 @@
         "He made a treaty with neighboring kings"
       ],
       "correctIndex": 0,
-      "explanation": "In 2 Chronicles 15:8, Asa gathers all Judah and Benjamin to seek the Lord with their heart and soul, responding positively to the prophet’s message.",
+      "explanation": "Asa gathered all Judah and Benjamin (2 Chronicles 15:9), and they entered into the covenant to seek the LORD with all their heart and soul (2 Chronicles 15:12).",
       "refStart": "2 Chronicles 15:8",
       "refEnd": "2 Chronicles 15:15"
     },
@@ -34237,9 +34237,9 @@
         "Jeroboam"
       ],
       "correctIndex": 0,
-      "explanation": "Jehu was commanded by the Lord to eliminate Ahab’s family to eradicate Baal worship, as detailed between 2 Kings 10:1-7.",
+      "explanation": "Jehu wrote to the rulers of Samaria to bring him the heads of Ahab's sons, and they killed all seventy (2 Kings 10:6-7), fulfilling the LORD's word through Elijah (2 Kings 10:10).",
       "refStart": "2 Kings 10:1",
-      "refEnd": "2 Kings 10:7"
+      "refEnd": "2 Kings 10:10"
     },
     {
       "id": "2_kings-10-2",
@@ -34271,15 +34271,15 @@
       "sources": [],
       "text": "What was Jehu’s main motive in destroying Baal worshippers?",
       "options": [
-        "To establish the LORD worship",
+        "To establish worship of the LORD alone",
         "To gain political power",
         "To please Jezebel",
         "To fulfill his personal agenda"
       ],
       "correctIndex": 0,
-      "explanation": "Jehu’s actions aimed to worship the LORD alone, eliminating Baal worship as commanded by God, which is emphasized in verses 19-20.",
-      "refStart": "2 Kings 10:19",
-      "refEnd": "2 Kings 10:20"
+      "explanation": "Jehu said, \"Come with me, and see my zeal for the LORD\" (2 Kings 10:16), and he destroyed Baal out of Israel (2 Kings 10:28).",
+      "refStart": "2 Kings 10:16",
+      "refEnd": "2 Kings 10:28"
     },
     {
       "id": "2_kings-10-4",
@@ -35849,15 +35849,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How did the company of prophets recognize Elisha as prophet in Elisha’s confirmation of Elijah's mantle?",
+      "text": "What did the sons of the prophets at Jericho say when they saw Elisha return across the Jordan?",
       "options": [
-        "They saw him walk across the Jordan",
-        "They saw the spirit of Elijah rest on him",
-        "They heard his prophecy",
-        "They saw him perform a miracle"
+        "\"Elijah has come back to us\"",
+        "\"The spirit of Elijah rests on Elisha\"",
+        "\"Elisha must be our king\"",
+        "\"Let us go search for Elijah's mantle\""
       ],
       "correctIndex": 1,
-      "explanation": "The prophets recognized that the spirit of Elijah had come to Elisha, as evidenced by their statement in 2 Kings 2:15 that he had the same spirit as Elijah.",
+      "explanation": "When the sons of the prophets at Jericho saw him, they said, \"The spirit of Elijah rests on Elisha\" (2 Kings 2:15).",
       "refStart": "2 Kings 2:15",
       "refEnd": "2 Kings 2:15"
     },
@@ -36777,8 +36777,8 @@
         "They were converted into temples"
       ],
       "correctIndex": 0,
-      "explanation": "The city walls and the king's house were broken down and destroyed, as described in verse 10 during the fall of Jerusalem.",
-      "refStart": "2 Kings 25:10",
+      "explanation": "Nebuzaradan burned the LORD's house and the king's house (2 Kings 25:9), and the Chaldean army broke down the walls around Jerusalem (2 Kings 25:10).",
+      "refStart": "2 Kings 25:9",
       "refEnd": "2 Kings 25:10"
     },
     {
@@ -39157,7 +39157,7 @@
         "He sends messengers to neighboring nations"
       ],
       "correctIndex": 2,
-      "explanation": "In verse 2, Absalom positions himself at the city gate to listen to those who come with grievances, gaining their support and popularity among the elders.",
+      "explanation": "Absalom stood beside the way of the gate and heard those who came for judgment; so he stole the hearts of the men of Israel (2 Samuel 15:2-6).",
       "refStart": "2 Samuel 15:1",
       "refEnd": "2 Samuel 15:6"
     },
@@ -39177,7 +39177,7 @@
         "Protector of Jerusalem"
       ],
       "correctIndex": 1,
-      "explanation": "In verse 7, Absalom declares his intention to go to Hebron and claim himself as king, rallying support to overthrow David.",
+      "explanation": "Absalom sent spies through all the tribes saying, when the trumpet sounds, \"Absalom is king in Hebron!\" (2 Samuel 15:10).",
       "refStart": "2 Samuel 15:1",
       "refEnd": "2 Samuel 15:12"
     },
@@ -41737,7 +41737,7 @@
         "Uzzah"
       ],
       "correctIndex": 0,
-      "explanation": "Joab, David's commander, is mentioned several times as leading the troops (2 Samuel 8:16).",
+      "explanation": "Joab the son of Zeruiah was over the army (2 Samuel 8:16).",
       "refStart": "2 Samuel 8:16",
       "refEnd": "2 Samuel 8:17"
     },
@@ -43731,13 +43731,13 @@
       "sources": [],
       "text": "In Amos 4, what consequence does God mention as a result of Israel's disobedience?",
       "options": [
-        "Destruction by fire",
+        "Loss of their temple",
         "Withholding rain and causing drought",
         "Loss of kingship",
         "Famine in Judah"
       ],
       "correctIndex": 1,
-      "explanation": "Amos 4:7-8 notes how God caused drought as a consequence of Israel's disobedience, withholding rain even when they sought the Lord.",
+      "explanation": "\"I also have withheld the rain from you\"; cities staggered to find water, \"yet you haven't returned to me\" (Amos 4:7-8).",
       "refStart": "Amos 4:6",
       "refEnd": "Amos 4:8"
     },
@@ -60709,15 +60709,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How does Moses respond to God's promise of sending His angel in Exodus 33:13?",
+      "text": "In Exodus 33:13, what does Moses ask God to show him?",
       "options": [
-        "He asks for more miracles",
-        "He seeks God’s presence to go with them",
-        "He requests a sign to confirm",
-        "He offers sacrifices"
+        "His way",
+        "His face",
+        "The promised land",
+        "A sign in the sky"
       ],
-      "correctIndex": 1,
-      "explanation": "In verse 13, Moses asks God to show him His ways and to continue in His presence, emphasizing that God's presence is what distinguishes Israel from other nations.",
+      "correctIndex": 0,
+      "explanation": "Moses said, 'Please show me your way, now, that I may know you' (Exodus 33:13).",
       "refStart": "Exodus 33:12",
       "refEnd": "Exodus 33:17"
     },
@@ -62589,17 +62589,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was the purpose of the plagues in Egypt?",
+      "text": "What purpose does Moses give in Exodus 8:10 for removing the frogs at the time Pharaoh chose?",
       "options": [
-        "To punish Pharaoh and Egypt for enslaving Israel",
+        "That Pharaoh may know there is no one like the LORD our God",
         "To test the waters of Egypt’s faith",
         "To convince the Israelites to stay",
         "To demonstrate supernatural power to neighboring nations"
       ],
       "correctIndex": 0,
-      "explanation": "The plagues were a demonstration of God's power meant to persuade Pharaoh to release the Israelites and to show His sovereignty (Exodus 8:1-19).",
-      "refStart": "Exodus 8:1",
-      "refEnd": "Exodus 8:19"
+      "explanation": "Moses said, 'Let it be according to your word, that you may know that there is no one like the LORD our God' (Exodus 8:10).",
+      "refStart": "Exodus 8:8",
+      "refEnd": "Exodus 8:10"
     },
     {
       "id": "exodus-8-6",
@@ -68109,7 +68109,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "How long was Ezekiel to act out Jerusalem’s siege in total?",
+      "text": "In all, how many days was Ezekiel to lie on his sides (Ezekiel 4:4-6)?",
       "options": [
         "430 days",
         "300 days",
@@ -69177,9 +69177,9 @@
         "He performs the priestly duties"
       ],
       "correctIndex": 0,
-      "explanation": "Ezekiel 46:12 indicates that the prince is involved in offering sacrifices during festivals, highlighting his integral role in the worship practices.",
-      "refStart": "Ezekiel 46:12",
-      "refEnd": "Ezekiel 46:12"
+      "explanation": "At the appointed feasts \"the prince shall go in with them when they go in\" (Ezekiel 46:9-10), and the feast offerings are set out in 46:11.",
+      "refStart": "Ezekiel 46:9",
+      "refEnd": "Ezekiel 46:11"
     },
     {
       "id": "ezekiel-46-7",
@@ -81429,7 +81429,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is the confident attitude encouraged in Hebrews 10:19-22 for believers?",
+      "text": "What is the confident attitude encouraged in Hebrews 10:19-23 for believers?",
       "options": [
         "To approach God with fear",
         "To hold fast the confession of hope",
@@ -84397,7 +84397,7 @@
         "One year"
       ],
       "correctIndex": 1,
-      "explanation": "Hosea is commanded to stay with Gomer for many days, symbolizing patience and ongoing mercy (Hosea 3:3).",
+      "explanation": "Hosea told her, \"You shall stay with me many days\" (Hosea 3:3).",
       "refStart": "Hosea 3:3",
       "refEnd": "Hosea 3:3"
     },
@@ -100849,7 +100849,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was the initial reaction of the officials when the scroll was read in the temple?",
+      "text": "How did the princes react when Baruch read the scroll to them in the scribe's room (Jeremiah 36:15-16)?",
       "options": [
         "They dismissed it",
         "They turned in fear to one another",
@@ -100857,7 +100857,7 @@
         "They burned it immediately"
       ],
       "correctIndex": 1,
-      "explanation": "Jeremiah 36:16: when they heard all the words, they turned in fear one toward another and said they must tell the king.",
+      "explanation": "Jeremiah 36:15-16: Baruch read it in their hearing, and when they had heard all the words, 'they turned in fear one toward another.'",
       "refStart": "Jeremiah 36:11",
       "refEnd": "Jeremiah 36:16"
     },
@@ -117717,7 +117717,7 @@
         "He established the priesthood"
       ],
       "correctIndex": 2,
-      "explanation": "God says, 'I gave you a land on which you had not labored... I sent the hornet before you' (Joshua 24:12-13).",
+      "explanation": "God says, 'I sent the hornet before you... I gave you a land on which you had not labored' (Joshua 24:12-13).",
       "refStart": "Joshua 24:11",
       "refEnd": "Joshua 24:13"
     },
@@ -126158,8 +126158,8 @@
       ],
       "correctIndex": 0,
       "explanation": "If he will not redeem the field, it 'shall not be redeemed any more'; when it goes out in the Jubilee it is 'holy to the LORD, as a devoted field' (Leviticus 27:20-21).",
-      "refStart": "Leviticus 27:21",
-      "refEnd": "Leviticus 27:22"
+      "refStart": "Leviticus 27:20",
+      "refEnd": "Leviticus 27:21"
     },
     {
       "id": "leviticus-27-7",
@@ -136077,7 +136077,7 @@
         "They will be disgraced by God"
       ],
       "correctIndex": 3,
-      "explanation": "Micah proclaims that false prophets who lead people astray will face disgrace from God, and their visions will be exposed (verse 5).",
+      "explanation": "The prophets who lead God's people astray will have no vision; 'the seers shall be disappointed, and the diviners confounded' (Micah 3:5-7).",
       "refStart": "Micah 3:5",
       "refEnd": "Micah 3:7"
     },
@@ -136637,7 +136637,7 @@
         "Weak"
       ],
       "correctIndex": 1,
-      "explanation": "Nahum describes God as 'jealous' and 'avenging,' emphasizing God's righteous anger against sin, particularly in Nahum 1:2.",
+      "explanation": "'The LORD is a jealous God and avenges' (Nahum 1:2).",
       "refStart": "Nahum 1:2",
       "refEnd": "Nahum 1:2"
     },
@@ -140497,7 +140497,7 @@
         "The heads of the families"
       ],
       "correctIndex": 0,
-      "explanation": "The Levites were to give a tenth of the tithe as a heave offering to Aaron the priest (Numbers 18:26-28).",
+      "explanation": "The Levites were to give a tithe of the tithe and \"give the LORD's wave offering to Aaron the priest\" (Numbers 18:26, 28).",
       "refStart": "Numbers 18:26",
       "refEnd": "Numbers 18:28"
     },
@@ -140549,7 +140549,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What special portion were the Levites to give as a heave offering in Numbers 18?",
+      "text": "What special portion were the Levites to give as a wave offering in Numbers 18?",
       "options": [
         "A portion of the bread and wine",
         "A tithe of the tithes received",
@@ -140557,7 +140557,7 @@
         "Sacrifices from their own livestock"
       ],
       "correctIndex": 1,
-      "explanation": "The Levites gave a tenth of the tithe as the LORD's heave offering to Aaron the priest (Numbers 18:26-28).",
+      "explanation": "The Levites were to \"offer up a wave offering of it for the LORD, a tithe of the tithe\" (Numbers 18:26).",
       "refStart": "Numbers 18:26",
       "refEnd": "Numbers 18:32"
     },
@@ -142152,12 +142152,12 @@
       "text": "What did Moses laying his hands on Joshua signify in Numbers 27?",
       "options": [
         "Blessing the harvest",
-        "Commissioning Joshua and giving him some of Moses' honor",
+        "Commissioning Joshua and giving him authority",
         "Praying for rain",
         "Cursing his enemies"
       ],
       "correctIndex": 1,
-      "explanation": "God told Moses to lay his hand on Joshua, commission him, and put some of his honor on him so Israel would obey (Numbers 27:18-20, 23).",
+      "explanation": "Moses was to lay his hand on Joshua, commission him, and \"give authority to him, that all the congregation... may obey\" (Numbers 27:18-20, 23).",
       "refStart": "Numbers 27:18",
       "refEnd": "Numbers 27:23"
     },
@@ -144051,13 +144051,13 @@
       "sources": [],
       "text": "According to Numbers 6, what are Nazarites not allowed to do?",
       "options": [
-        "Cut their hair",
+        "Live in tents",
         "Consume wine or strong drink",
         "Engage in trade",
         "Offer sacrifices"
       ],
       "correctIndex": 1,
-      "explanation": "The Nazarite vow prohibits drinking wine or strong drink during the period of the vow, as specified in Numbers 6:3-4.",
+      "explanation": "The Nazirite \"shall separate himself from wine and strong drink\" (Numbers 6:3).",
       "refStart": "Numbers 6:3",
       "refEnd": "Numbers 6:4"
     },
@@ -147689,7 +147689,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to Proverbs 21:6, what is the outcome of acquiring treasures by worthless pursuits?",
+      "text": "According to Proverbs 21:6, what is getting treasures by a lying tongue?",
       "options": [
         "They lead to a fulfilling life",
         "They are a fleeting pursuit",
@@ -147697,7 +147697,7 @@
         "They result in honest gain"
       ],
       "correctIndex": 1,
-      "explanation": "Proverbs 21:6 states that acquiring treasures by lying or worthless pursuits is vanity and leads to distraction, not lasting wealth.",
+      "explanation": "\"Getting treasures by a lying tongue is a fleeting vapor for those who seek death\" (Proverbs 21:6).",
       "refStart": "Proverbs 21:6",
       "refEnd": "Proverbs 21:6"
     },
@@ -150629,15 +150629,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is the reason given in Psalm 100 for why the Lord is good?",
+      "text": "According to Psalm 100:5, what of the LORD's endures forever?",
       "options": [
-        "His love endures forever",
-        "He created the universe",
-        "He rewards the righteous",
-        "His strength is forever"
+        "His loving kindness",
+        "His creation",
+        "His temple",
+        "His strength"
       ],
       "correctIndex": 0,
-      "explanation": "The psalm states that the Lord’s love endures forever, which is why He is good (verse 5).",
+      "explanation": "\"For the LORD is good. His loving kindness endures forever, his faithfulness to all generations\" (Psalm 100:5).",
       "refStart": "Psalms 100:5",
       "refEnd": "Psalms 100:5"
     },
@@ -150671,13 +150671,13 @@
       "sources": [],
       "text": "What does Psalm 100 affirm about God's faithfulness?",
       "options": [
-        "His faithfulness lasts forever",
+        "His faithfulness is to all generations",
         "He occasionally helps His people",
         "He rewards only the righteous",
         "His promises are temporary"
       ],
       "correctIndex": 0,
-      "explanation": "Psalm 100 clearly states that God's faithfulness endures forever (verse 5).",
+      "explanation": "\"His loving kindness endures forever, his faithfulness to all generations\" (Psalm 100:5).",
       "refStart": "Psalms 100:5",
       "refEnd": "Psalms 100:5"
     },
@@ -152809,17 +152809,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What do the psalmists declare about Israel in Psalms 115?",
+      "text": "What does Psalm 115:9 call Israel to do?",
       "options": [
-        "They trust in idols",
-        "They trust in the Lord",
-        "They rely on military power",
-        "They worship false gods"
+        "Trust in idols",
+        "Trust in the LORD",
+        "Rely on military power",
+        "Worship false gods"
       ],
       "correctIndex": 1,
-      "explanation": "In Psalms 115:9, it states that Israel trusts in the Lord, highlighting dependence on God rather than idols.",
-      "refStart": "Psalms 115:1",
-      "refEnd": "Psalms 115:10"
+      "explanation": "\"Israel, trust in the LORD! He is their help and their shield\" (Psalm 115:9).",
+      "refStart": "Psalms 115:9",
+      "refEnd": "Psalms 115:9"
     },
     {
       "id": "psalms-115-2",
@@ -153477,9 +153477,9 @@
         "Fear only"
       ],
       "correctIndex": 2,
-      "explanation": "\"I will delight myself in your statutes. I will not forget your word\" (Psalm 119:16).",
-      "refStart": "Psalms 119:1",
-      "refEnd": "Psalms 119:16"
+      "explanation": "\"My soul is consumed with longing for your ordinances at all times\" (Psalm 119:20).",
+      "refStart": "Psalms 119:20",
+      "refEnd": "Psalms 119:20"
     },
     {
       "id": "psalms-119-5",
@@ -155892,12 +155892,12 @@
       "text": "What does Psalms 132 say about the importance of the Lord’s anointed?",
       "options": [
         "He will build a temple",
-        "He will be honored forever",
+        "His crown will shine",
         "He will lead Israel in battle",
         "He will establish justice"
       ],
       "correctIndex": 1,
-      "explanation": "The psalm indicates that the Lord chooses His anointed, and promises eternal honor and throne (verse 17).",
+      "explanation": "\"I have ordained a lamp for my anointed. I will clothe his enemies with shame, but on himself, his crown will shine\" (Psalm 132:17-18).",
       "refStart": "Psalms 132:17",
       "refEnd": "Psalms 132:18"
     },
@@ -177413,12 +177413,12 @@
       "options": [
         "Reconciliation with God",
         "Eternal life",
-        "Victory over sin",
+        "Peace with God",
         "All of the above"
       ],
       "correctIndex": 3,
-      "explanation": "Romans 5:10-11: 'we were reconciled to God'; 5:21: 'as sin reigned in death, even so grace might reign through righteousness to eternal life.'",
-      "refStart": "Romans 5:10",
+      "explanation": "Romans 5:1: 'we have peace with God through our Lord Jesus Christ'; 5:10: 'we were reconciled to God'; 5:21: 'grace might reign through righteousness to eternal life.'",
+      "refStart": "Romans 5:1",
       "refEnd": "Romans 5:21"
     },
     {
