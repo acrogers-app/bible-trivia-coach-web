@@ -3,8 +3,9 @@
 All notable changes to this project are documented here.
 Semantic versioning: MAJOR.MINOR.PATCH (1.2.0 = new features, 1.1.1 = bug
 fixes, 2.0.0 = major redesign). Update this file with every change and commit
-it with every release. The in-app "What's New" modal is keyed to the version
-in `src/lib/gameFx.ts` (`APP_VERSION`) — bump both together.
+it with every release. The in-app "What's New" popup (iOS only) is keyed to
+`WHATS_NEW_VERSION` in `src/lib/gameFx.ts`: change its text and bump that value together,
+only when there is news to show. Keep `APP_VERSION` there equal to the marketing version.
 
 ## [1.2.4] — 2026-07-22
 ### Fixed

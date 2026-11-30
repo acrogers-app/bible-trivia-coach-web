@@ -1,118 +1,249 @@
-# Releasing Bible Study Coach to the app stores
+# Releasing Bible Study Coach (iOS, web/PWA, Android)
 
-Both release flows start the same way — build the web bundle and sync it
-into the native projects:
+One product, one repo, three platforms. This file is the **app-specific** release
+checklist and runbook. It sits under two portfolio documents and does not repeat them:
 
-```sh
-npm run cap:sync
+- `/Volumes/Nvme4TB/projects/docs/PRE_SUBMISSION_CHECKLIST.md`: App Store rules for every
+  app (purchase verification, agreements, metadata guard, What's New freshness, screenshot
+  coverage, App Privacy, age rating, Add for Review preflight, review contact
+  `allen@webeuseful.com`, "Decisions that always need Allen"). **It wins on any conflict.**
+- `/Volumes/Nvme4TB/projects/docs/APP_READINESS.md`: accessibility, security, privacy and
+  procurement rows (with status values and evidence rules).
+
+**Marks used below:** **[R]** required, **[C]** conditional (the condition is stated),
+**[N/A]** not applicable to this app (with the reason), **[Owner]** a decision only Allen
+(or counsel, where stated) makes. Claude never fills an [Owner] item, a store form, a
+privacy answer, a legal claim or release copy by guessing.
+
+## 0. Preflight stop rule (every platform, every release)
+
+Do **not** submit, release, promote or deploy while any of these is true:
+
+- An open blocker is listed in the release record (§1), including any [Owner] item
+  without a recorded answer.
+- A required [R] asset, field or form for that platform is missing or unverified.
+- The binary/deployment has not been verified against the intended commit: the release
+  record names the commit, and the build was made from a clean tree at that commit
+  (`git archive <sha>` copy or clean worktree), with the version and build numbers and
+  the bundled question banks checked inside the built artifact.
+- The privacy policy, `PrivacyInfo.xcprivacy`, App Store privacy answers and Play data
+  safety answers disagree with each other or with the code.
+
+Commit, push, merge (merging to `main` deploys production), archive, upload, attach a
+build, submit, release and changing availability each need Allen's explicit go-ahead.
+
+## 1. Release record (copy for each release)
+
+Keep it in the session notes or PR body. Fill only facts you observed.
+
+```
+Release: <platform> <version> (<build>)       Date:
+Commit: <sha>  Branch:  Clean tree: yes/no   PR:
+Artifact: <path>  sha256:  Signed by:         Verified against commit: yes/no (how)
+Checks: tsc / lint / validate:questions / validate:topics / test:learn / build / cap:sync
+Tested on: <SIMULATOR|DEVICE|BROWSER> <device, OS, pose, appearance, text size>
+What's New (store): <approved text + approval date>    In-app popup: <changed? approved?>
+Store forms re-checked: privacy / age rating / pricing / availability / review notes
+Open blockers:
+[Owner] decisions pending:
 ```
 
-## Versioning (bump before every store upload)
+## 2. All platforms
 
-| Where | Keys |
-|---|---|
-| `android/app/build.gradle` | `versionCode` (must increase every upload) + `versionName` |
-| Xcode → App target → General | Version (marketing) + Build (must increase) |
+### Versioning [R]
 
-## Android (Google Play)
+| Where | Keys | Rule |
+|---|---|---|
+| `ios/App/App.xcodeproj/project.pbxproj` | `MARKETING_VERSION`, `CURRENT_PROJECT_VERSION` (6 entries each: app, Watch app, complication, Debug/Release) | Build must be new for that version, even if an earlier upload never shipped (1.2.7 (8) was rejected as a "Redundant Binary Upload") |
+| `android/app/build.gradle` | `versionCode` (must increase every upload), `versionName` | |
+| `package.json` | `version` | Bump for significant releases (CLAUDE.md) |
+| `src/lib/gameFx.ts` | `APP_VERSION` (= marketing version); `WHATS_NEW_VERSION` only when the popup text changes | In-app popup, §2. Not the store text |
+| `CHANGELOG.md` | new entry | |
+
+### Code and clean tree [R]
+
+- [ ] `git status` clean apart from the intended release changes; never `git add .`.
+- [ ] Build from a clean copy of the release commit (the worktree may lack packages).
+- [ ] `npm ci`, `npx tsc --noEmit`, `npm run check` (lint, build, `validate:questions`,
+      `validate:topics`, `test:learn`): record counts, including warnings.
+- [ ] `npm run cap:sync` after the last web change (runs `build:mobile`, the static export).
+- [ ] Release builds have no `NEXT_PUBLIC_LEARN_PREVIEW`; hidden family lessons stay hidden.
+
+### Launch screen and navigation [R]
+
+- Native app (iOS/Android shell): opens on **`/play`** (header + Play / Learn / Read /
+  Settings bar). `src/components/NativeLaunchRedirect.tsx` sends an exact `/` to `/play`
+  inside Capacitor only.
+- Website: `/` is the marketing page. Installed PWA: opens `start_url` from
+  `public/manifest.webmanifest` (currently `/play`).
+- [ ] Check after every release build: cold launch of a fresh install, relaunch, a tab
+      round trip, and a Back control (Privacy or Child Safety) in the app; `/` in a browser.
+
+### In-app "What's New" popup [C: when the release has user-facing news]
+
+- `WhatsNewModal` in `src/app/play/page.tsx`, iOS app only. Seen state is localStorage
+  `bible-whats-new-seen`, an exact match on `WHATS_NEW_VERSION`; every device (new installs
+  included) sees each new value once.
+- [ ] Text matches this release's verified changes, or the popup is removed. **[Owner]**
+      approves the wording. It is separate from the store "What's New" fields.
+
+### Privacy and policy pages [R]
+
+- [ ] `/privacy` and `/safety` match current behavior on every platform. Effective date set
+      only when the publish gate in `src/app/privacy/page.tsx` is cleared. **[Owner/counsel]**
+      for controller identity, children's privacy, sale/sharing, retention and deletion.
+- [ ] `ios/App/App/PrivacyInfo.xcprivacy`, App Store privacy answers and Play data safety
+      agree with the policy and the code. Never "Data Not Collected" while that is unsettled.
+
+## 3. iOS / iPadOS / watchOS (App Store)
+
+Follow `PRE_SUBMISSION_CHECKLIST.md` §0–§3 in full. App-specific items:
+
+| Item | Mark | Notes |
+|---|---|---|
+| Xcode/SDK minimum | [R] | Check Apple's "Upcoming requirements" page each release (source 6) |
+| Signing | [R] | Apple Distribution, team W4S9QQB434, for app, Watch app and complication; `codesign --verify --deep --strict` |
+| Export compliance | [R] | `ITSAppUsesNonExemptEncryption = false` is in `Info.plist`; re-check if networking or crypto changes (source 8) |
+| Screenshots | [R] iPhone, iPad (app runs on iPad), Apple Watch (ships a Watch app) | Current sizes and slots only from Apple's spec page and the version page (source 1). Duo slot: [Owner] per portfolio §2a; any Apple deadline for it is UNVERIFIED |
+| App previews | [C] optional | Source 1 |
+| Name, subtitle, category, privacy policy URL, content rights | [R] (subtitle optional) | App Information (source 2) |
+| Description, keywords, support URL, copyright | [R] | Read against this release's diff (portfolio §2) |
+| Promotional text, marketing URL | [C] optional | Required status of promotional text: UNVERIFIED |
+| What's New (store) | [R] for every update | [Owner] approves exact text; no emoji |
+| Age rating questionnaire | [R] | [Owner] answers; no `null` answers (portfolio §2e) |
+| App Privacy (nutrition label) | [R] | [Owner/counsel]; see §2 Privacy |
+| Pricing and availability | [R] | [Owner]; never change availability without Allen |
+| In-app purchase `com.webeuseful.BibleTriviaCoach.pro` | [C] when the IAP or purchase code changed | Purchase verification on file (portfolio §0); Restore Purchases present (Guideline 3.1.1) |
+| Kids Category / "Made for Kids" | [N/A] unless Allen opts in | Not in the Kids Category. Opting in is [Owner] and can't be undone after approval (source 2); then Guideline 1.3 applies |
+| Sign-in info for review | [N/A] | No accounts |
+| Account deletion (5.1.1(v)) | [N/A] | No accounts |
+| App Review contact and notes | [R] | Contact `allen@webeuseful.com`; notes rewritten for this version (no stale text) |
+| TestFlight What to Test | [R] before external testing | Internal group first; external builds go through Beta App Review (source 7) |
+| Build selection | [R] | Attach only the build whose artifact matches the release commit (§0) |
+| Submission | [Owner] | Release type is Allen's choice |
+| After submission | [R] | Status is "Waiting for Review"; record the submission ID; after release, install from the App Store, cold launch, check `/play`, Privacy, Restore, Watch |
+
+Build commands:
+
+```sh
+xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release \
+  -destination 'generic/platform=iOS' -archivePath <archive> archive
+xcodebuild -exportArchive -archivePath <archive> \
+  -exportOptionsPlist ios/App/ExportOptions.plist -exportPath <export dir>
+```
+
+Simulator check builds need a specific simulator (`-destination 'id=<udid>'`). A
+generic iOS Simulator destination tries to build the Watch complication for iOS and fails.
+Upload with Transporter or Xcode Organizer.
+
+Screenshot capture: Release build without `NEXT_PUBLIC_LEARN_PREVIEW`, status bar set with
+`xcrun simctl status_bar <udid> override --time 9:41 --batteryState charged --batteryLevel 100`.
+Sets live in `store-assets/screenshots/<size>/`. Displays we capture (sizes from source 1,
+not hard-coded here): iPhone Dynamic Island medium [R], iPhone large [C, scaled if empty],
+iPad 13-inch [R], Apple Watch [R], iPhone Duo outer and inner [Owner, see above].
+
+## 4. Web and PWA (biblestudy.webeuseful.com)
+
+| Item | Mark | Notes |
+|---|---|---|
+| Deploy path | [R] | Merge to `main` auto-deploys production. [Owner] go-ahead. Never `vercel deploy --prod` |
+| Deployment budget | [R] | 100 per 24 h; check before exceeding 80 (CLAUDE.md) |
+| Preview check | [R] | Check the Vercel preview of the PR before merging |
+| Post-deploy screenshots | [R] for UI changes | CLAUDE.md "After Every UI-Affecting Deploy": play, settings, day picker, By Book; dark and light; 390 and 768 px |
+| Backend-only changes | [C] | Report "backend-only, no visual change" plus functional proof (curl/API) |
+| Manifest installability | [R] | `public/manifest.webmanifest`: `name`/`short_name`, `icons`, `start_url`, `display` (source 15) |
+| Service worker cache | [C] when cached assets change | Bump the cache name |
+| What's New | [N/A] | No store text. `CHANGELOG.md` entry instead |
+| Stripe (web Pro) | [C] when checkout code changes | Shared Stripe account rules in CLAUDE.md; `metadata.app = "bible"` allowlist |
+| After deploy | [R] | Confirm a deployment exists for the commit; `/` marketing, `/play`, `/privacy`, `/safety` load; `/api/analytics` returns 410 |
+
+## 5. Android (Google Play)
+
+Current state: package `com.acrogers.bibletriviacoach`, free tier only (Pro purchase UI
+gated off), `targetSdkVersion 36`, `versionName 1.0.2` / `versionCode 5`.
+
+| Item | Mark | Notes |
+|---|---|---|
+| Target API level | [R] | Check Google's current deadline each release (source 12) |
+| Android App Bundle + Play App Signing | [R] | Upload key outside the repo (setup below) |
+| Store listing: icon, feature graphic, phone screenshots, short and full description | [R] | Specs only from source 10. Tablet screenshots [C] |
+| Privacy policy URL | [R] | Same policy as iOS (§2) |
+| Data safety form | [R] for any non-internal track | [Owner/counsel]; must match the policy (source 11) |
+| Ads declaration | [R] | No ads |
+| Target audience and content / Families policy | [R] | [Owner]: if children are in the target audience, the Families policy applies (source 11) |
+| Content rating (IARC) | [R] | [Owner] answers |
+| App access | [N/A] | No sign-in |
+| Release notes ("What's new") | [R] per release | [Owner] approves; length limit on source 13 |
+| Testing track | [R] | Internal first. [C] personal accounts created after 13 Nov 2023 need a closed test with the required testers and days before production (source 13) |
+| Rollout | [Owner] | Staged or full; managed publishing preferred |
+| After release | [R] | Install from Play, cold launch, check `/play`, Privacy, offline Read |
 
 One-time setup:
 
-1. Generate an upload keystore — pick your own passwords and keep the
-   keystore **outside the repo** (the repo volume is exFAT):
+1. Generate an upload keystore with your own passwords and keep it **outside the repo**
+   (the repo volume is exFAT):
    ```sh
    keytool -genkeypair -v \
      -keystore ~/keystores/btc-upload.jks \
      -alias btc-upload -keyalg RSA -keysize 2048 -validity 10000
    ```
-   Back it up somewhere safe. With Play App Signing (the default), Google
-   holds the real signing key and this is only your upload key — but losing
-   it still means a support ticket.
-2. `cp android/keystore.properties.example android/keystore.properties`
-   and fill in the paths/passwords. This file is gitignored — never commit it.
-3. Create the app in the [Play Console](https://play.google.com/console)
-   ($25 one-time) with package `com.acrogers.bibletriviacoach`.
+   Back it up. With Play App Signing, Google holds the app signing key; this is only your
+   upload key, but losing it still means a support ticket.
+2. `cp android/keystore.properties.example android/keystore.properties` and fill in the
+   paths and passwords. The file is gitignored; never commit it.
 
 Every release:
 
 ```sh
+npm run cap:sync
 cd android
 JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home" \
   ./gradlew bundleRelease
 ```
 
-The signed bundle lands at
+The bundle lands at
 `~/.gradle-builds/bible-trivia-coach/_app/outputs/bundle/release/app-release.aab`
-(build outputs are redirected off the exFAT volume — see android/build.gradle).
-Upload the `.aab` in Play Console → your app → Production (or Internal
-testing first, recommended).
+(build outputs are redirected off the exFAT volume; see `android/build.gradle`).
 
-## iOS (App Store)
+## 6. Sources (official pages, checked 2026-11-30)
 
-One-time setup:
+Re-read these before each release; requirements and sizes change. "UNVERIFIED" above
+means the official page did not confirm the point when checked.
 
-1. Enroll in the [Apple Developer Program](https://developer.apple.com/programs/)
-   ($99/yr) with the team already configured in the project (W4S9QQB434).
-2. Create the app record in [App Store Connect](https://appstoreconnect.apple.com)
-   with bundle ID `com.acrogers.bibletriviacoach`.
+Apple
+1. Screenshot specifications: https://developer.apple.com/help/app-store-connect/reference/screenshot-specifications
+   · App previews: https://developer.apple.com/help/app-store-connect/reference/app-preview-specifications
+2. App information: https://developer.apple.com/help/app-store-connect/reference/app-information/app-information
+   · Platform version information: https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information
+   · Required, localizable and editable properties: https://developer.apple.com/help/app-store-connect/reference/required-localizable-and-editable-properties
+3. App Privacy details: https://developer.apple.com/app-store/app-privacy-details/
+   · Privacy manifest: https://developer.apple.com/documentation/bundleresources/privacy-manifest-files
+   · Required-reason APIs: https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api
+4. Age ratings: https://developer.apple.com/help/app-store-connect/reference/age-ratings-values-and-definitions
+5. Pricing and availability: https://developer.apple.com/help/app-store-connect/reference/pricing-and-availability/app-pricing-and-availability
+   · Submit an in-app purchase: https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-in-app-purchase
+6. Upcoming requirements (SDK minimums): https://developer.apple.com/news/upcoming-requirements/
+7. TestFlight: https://developer.apple.com/help/app-store-connect/test-a-beta-version/overview-of-testflight
+   · Test information: https://developer.apple.com/help/app-store-connect/test-a-beta-version/provide-test-information
+8. Submitting for review: https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/overview-of-submitting-for-review
+   · Choose a build: https://developer.apple.com/help/app-store-connect/manage-builds/choose-a-build-to-submit
+   · Export compliance: https://developer.apple.com/help/app-store-connect/manage-app-information/overview-of-export-compliance
+9. App Review Guidelines (1.3 Kids, 2.3.8, 3.1.1, 5.1.1, 5.1.4): https://developer.apple.com/app-store/review/guidelines/
 
-Every release — either use Xcode (Product → Archive → Distribute App), or
-from the terminal:
+Google
+10. Store listing assets: https://support.google.com/googleplay/android-developer/answer/9866151
+11. App content (privacy policy, ads, target audience, content rating): https://support.google.com/googleplay/android-developer/answer/9859455
+    · Data safety: https://support.google.com/googleplay/android-developer/answer/10787469
+    · Target audience: https://support.google.com/googleplay/android-developer/answer/9867159
+    · Families policy: https://support.google.com/googleplay/android-developer/answer/9893335
+    · Content rating: https://support.google.com/googleplay/android-developer/answer/9859655
+12. Target API level: https://support.google.com/googleplay/android-developer/answer/11926878
+13. Release notes: https://support.google.com/googleplay/android-developer/answer/9859348
+    · Testing tracks: https://support.google.com/googleplay/android-developer/answer/9845334
+    · New personal account testing: https://support.google.com/googleplay/android-developer/answer/14151465
+14. Play App Signing: https://support.google.com/googleplay/android-developer/answer/9842756
+    · App bundles: https://developer.android.com/guide/app-bundle
 
-```sh
-xcodebuild -project ios/App/App.xcodeproj -scheme App \
-  -configuration Release -destination 'generic/platform=iOS' \
-  -archivePath ~/Library/Developer/Xcode/Archives/App.xcarchive archive
-
-xcodebuild -exportArchive \
-  -archivePath ~/Library/Developer/Xcode/Archives/App.xcarchive \
-  -exportOptionsPlist ios/App/ExportOptions.plist \
-  -exportPath ~/Library/Developer/Xcode/Archives/export
-```
-
-Upload the exported `.ipa` with Xcode's Organizer or
-`xcrun altool`/Transporter. Run a TestFlight round before submitting for
-review.
-
-Every upload needs a build number App Store Connect hasn't seen for that
-version, even if the earlier upload never shipped (1.2.7 (8) was rejected as
-a "Redundant Binary Upload" and went out as (9)).
-
-### App Store screenshots
-
-Check the current list in App Store Connect (app → iOS version → Previews and
-Screenshots) and Apple's
-[screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications)
-before each new set. As of Nov 2026 the version page shows four slots:
-iPhone with Dynamic Island (medium), **iPhone Duo** (new), iPad 13″ and
-Apple Watch Ultra 4. Other sizes are under "View All Sizes in Media Manager"
-and scale from these if left empty. The sizes we capture (portrait unless
-noted) are:
-
-| Display | Size (px) | Simulator | Status |
-|---|---|---|---|
-| iPhone Duo, outer (folded) | 1398 × 2034 | iPhone Duo, folded | **New.** Required from April 2027 for apps built with the iOS 27.1 SDK; earns the "made for iPhone Duo" badge |
-| iPhone Duo, inner (open) | 2853 × 2007 landscape (or 2007 × 2853) | iPhone Duo, open | **New**, same as above |
-| iPhone, Dynamic Island, medium (6.3″) | 1206 × 2622 | iPhone 17 / 18 Pro | **Required** |
-| iPhone, Dynamic Island, large (6.9″) | 1320 × 2868 | iPhone 18 Pro Max | Optional; scaled from Face ID large if missing |
-| iPhone, Face ID, large (6.5″) | 1284 × 2778 or 1242 × 2688 | iPhone 14 Plus | Optional; scaled from 6.9″ if missing |
-| iPad 13″ | 2064 × 2752 | iPad Pro 13-inch (M5) | **Required** (the app runs on iPad) |
-| Apple Watch | e.g. 422 × 514 (Ultra 3/4) or 416 × 496 (Series 10–12) | Apple Watch sim | **Required** (the app ships a Watch app) |
-
-Capture from a Release build without `NEXT_PUBLIC_LEARN_PREVIEW`, with the
-status bar set to 9:41 and full battery
-(`xcrun simctl status_bar <udid> override --time 9:41 --batteryState charged --batteryLevel 100`).
-1–10 images per size, PNG or JPEG, no transparency. Sets live in
-`store-assets/screenshots/<size>/`.
-
-## Pre-submission checklist
-
-- [ ] `npm run check` passes
-- [ ] `npm run cap:sync` run after the last web change
-- [ ] Version/build numbers bumped on the platform you're uploading
-- [ ] Tested on a real device (haptics + notifications)
-- [ ] Play data-safety / App Store privacy answers match
-      `ios/App/App/PrivacyInfo.xcprivacy` and the privacy policy. Quiz
-      analytics are off (`ANALYTICS_ENABLED=false`) and `/api/analytics`
-      is retired (410 Gone), so no quiz results are collected.
-- [ ] Store listing copy stays in the coach voice — warm, no guilt
+Web
+15. Installable PWAs: https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable
+    · `start_url`: https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/start_url

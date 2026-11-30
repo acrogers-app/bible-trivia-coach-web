@@ -14,6 +14,7 @@ import {
   getQuizSummaryLine,
   getDailyChallengeNudgeLine,
 } from '@/lib/coachVoice';
+import { Capacitor } from '@capacitor/core';
 import BottomNav from '../../components/BottomNav';
 import ReadingControlsBar from '../../components/ReadingControlsBar';
 import { sendQuizAnalytics, makeSessionId } from '../../lib/analytics';
@@ -27,8 +28,8 @@ import LearnCard from '../../components/learn/LearnCard';
 import { useLearnData, useUsableTopics } from '../../lib/learn/useLearn';
 import FamilyLessonsLink from '../../components/learn/FamilyLessonsLink';
 import {
-  APP_VERSION,
-  VERSION_SEEN_KEY,
+  WHATS_NEW_VERSION,
+  WHATS_NEW_SEEN_KEY,
   FAMILY_SAFETY_SEEN_KEY,
   PLAYER_NAME_KEY,
   BIBLE_NAMES,
@@ -3160,51 +3161,70 @@ function DailyReadingScreen(props: {
 
 // ---- v1.2.0 game-feel shared pieces ----
 
-/** "What's New" — shown once per version (localStorage bible-version-seen). */
+/**
+ * In-app "What's New" — iOS app only, shown once per WHATS_NEW_VERSION (localStorage
+ * bible-whats-new-seen). New installs see it on their first visit to Play. The lines describe
+ * the iOS 1.2.7 release, so the website and Android never show it.
+ */
 function WhatsNewModal() {
   // localStorage as external store (repo lint: no setState-in-effect reads).
   // Server snapshot pretends "seen" so nothing flashes during SSR/hydration.
   const seen = useSyncExternalStore(
     subscribeLS,
-    () => readLS(VERSION_SEEN_KEY),
-    () => APP_VERSION,
+    () => readLS(WHATS_NEW_SEEN_KEY),
+    () => WHATS_NEW_VERSION,
   );
 
   function dismiss() {
-    writeLS(VERSION_SEEN_KEY, APP_VERSION);
+    writeLS(WHATS_NEW_SEEN_KEY, WHATS_NEW_VERSION);
   }
 
-  // Only re-show for a new major.minor — patch releases (1.2.0 → 1.2.1)
-  // shouldn't nag users with the same feature list again
-  const minorOf = (v: string | null) => (v ?? '').split('.').slice(0, 2).join('.');
-  if (minorOf(seen) === minorOf(APP_VERSION)) return null;
+  if (Capacitor.getPlatform() !== 'ios') return null;
+  if (seen === WHATS_NEW_VERSION) return null;
   return (
     <div className="btc-modal-overlay" role="dialog" aria-modal="true">
       <div className="btc-modal">
-        <h3>🎉 What&apos;s New in v{APP_VERSION.split('.').slice(0, 2).join('.')}</h3>
+        <h3>🎉 What&apos;s New in {WHATS_NEW_VERSION}</h3>
         <div className="btc-modal-row">
-          <span className="icon">👥</span>
+          <span className="icon">🎓</span>
           <span>
-            <strong>Family Night upgraded!</strong>
+            <strong>Learn</strong>
             <br />
-            Choose Bible character names — plus a new scoreboard and winner
-            celebration.
+            A new Learn tab with a short lesson, &ldquo;Saved by grace&rdquo; (Ephesians
+            2:1–10), and a 5-question check.
           </span>
         </div>
         <div className="btc-modal-row">
-          <span className="icon">🎮</span>
+          <span className="icon">🎧</span>
           <span>
-            <strong>Game-like experience</strong>
+            <strong>Listen offline</strong>
             <br />
-            Animated buttons and timer, streak counter, starry sky.
+            Recorded narration for lessons and the Gospel of Mark plays without a connection.
           </span>
         </div>
         <div className="btc-modal-row">
-          <span className="icon">🔒</span>
+          <span className="icon">🗣️</span>
           <span>
-            <strong>Safety improvements</strong>
+            <strong>Better voices</strong>
             <br />
-            Privacy notice for families — no real names ever required.
+            Reads with the Enhanced or Premium voices you&apos;ve downloaded in iOS, with a
+            Pause/Stop bar.
+          </span>
+        </div>
+        <div className="btc-modal-row">
+          <span className="icon">📱</span>
+          <span>
+            <strong>More screens</strong>
+            <br />
+            Improved layouts for iPad and iPhone Duo.
+          </span>
+        </div>
+        <div className="btc-modal-row">
+          <span className="icon">▶️</span>
+          <span>
+            <strong>Straight to Play</strong>
+            <br />
+            The app now opens on the Play screen.
           </span>
         </div>
         <button

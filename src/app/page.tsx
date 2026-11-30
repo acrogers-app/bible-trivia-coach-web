@@ -2,10 +2,12 @@ import Link from 'next/link';
 import Image from 'next/image';
 import HomePricing from './HomePricing';
 import { LiveTotalPromo } from '@/components/LiveTotalPromo';
+import NativeLaunchRedirect from '@/components/NativeLaunchRedirect';
 
 export default function HomePage() {
   return (
     <div className="btc-root" style={{ backgroundColor: 'var(--btc-elevated)' }}>
+      <NativeLaunchRedirect />
       <div
         className="btc-card"
         style={{
