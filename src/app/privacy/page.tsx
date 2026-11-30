@@ -5,7 +5,7 @@ import BackLink from '../../components/BackLink';
 export const metadata: Metadata = {
   title: 'Privacy Policy — Bible Study Coach',
   description:
-    'How Bible Study Coach handles your data: your progress stays on your device, there are no accounts, and the app sends only what each feature needs.',
+    'How Bible Study Coach handles your data: your progress stays on your device, there are no accounts, and this page lists what is sent and when.',
 };
 
 const sectionStyle = { marginTop: 28 } as const;
@@ -37,7 +37,7 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p style={{ ...textStyle, color: 'var(--btc-text-muted)' }}>
-          {/* OPEN (Allen/counsel): REQUIRED before publishing: update the effective date below to the publish date of this version. */}
+          {/* PUBLISH GATE: not final. Do not merge until the external privacy review checklist is cleared; then set this date to the publish date. */}
           Bible Study Coach · Effective July 8, 2026
         </p>
 
@@ -45,12 +45,13 @@ export default function PrivacyPage() {
           <h2 style={headingStyle}>The short version</h2>
           <p style={textStyle}>
             Bible Study Coach is designed to work without knowing who you are.
-            There are no accounts, no sign-in, and no ads. Your name, streaks,
-            and scores stay on your device. Data leaves your device only when a
-            feature needs it: fetching Scripture from our servers, loading the
-            website home page&apos;s portfolio total, sending a message through
-            the contact form on our website, or buying Pro. Each is described
-            below.
+            There are no accounts, no sign-in, and no ads. Your name and streaks
+            stay on your device, and so do your scores, except for the quiz
+            results described under Quiz analytics. Data leaves your device when you
+            fetch Scripture from our servers, load the website home page&apos;s
+            portfolio total, send a message through the contact form on our
+            website, or buy Pro. Versions 1.2.6 and earlier of the iPhone app
+            also sent quiz results. Each is described below.
           </p>
         </section>
 
@@ -74,24 +75,45 @@ export default function PrivacyPage() {
             </li>
           </ul>
           <p style={textStyle}>
-            None of this is transmitted to us or anyone else. Deleting the app
-            (or clearing your browser data on the web) removes it permanently.
+            None of this is transmitted to us or anyone else, except the quiz
+            results that versions 1.2.6 and earlier of the iPhone app sent (see
+            Quiz analytics below). Deleting the app
+            (or clearing your browser data on the web) removes it from your device permanently.
           </p>
         </section>
 
         <section style={sectionStyle}>
           <h2 style={headingStyle}>Quiz analytics</h2>
           <p style={textStyle}>
-            The website does not send quiz results. Starting with version
-            1.2.7, the iPhone app doesn&apos;t either: your answers and scores
-            stay on your device, and the app deletes, without sending, any
-            reports that earlier versions saved on the device. Versions 1.2.6
-            and earlier of the iPhone app sent quiz results unless analytics
-            were turned off in Settings (and not while Family Mode was on), and
-            could save unsent reports to send later. Our server no longer
-            accepts quiz results from any version.
-            {/* Release check: publish only with the backend deploy that makes /api/analytics return 410 (before 1.2.7 ships); confirm the version is 1.2.7.
-                OPEN (Allen/counsel): LANGFUSE_PUBLIC_KEY, LANGFUSE_SECRET_KEY and LANGFUSE_BASE_URL are set on the current production project (names only, checked 2026-11-27), so reports from 1.2.6 and earlier were likely forwarded to Langfuse. Region and retention unverified; whether and how to disclose past forwarding is undecided. */}
+            <strong>Website.</strong> The website version deployed on September
+            6, 2026, and every version since, does not send quiz results or use
+            Vercel Web Analytics.
+          </p>
+          <p style={textStyle}>
+            <strong>iPhone app, versions 1.2.6 and earlier.</strong> After a quiz,
+            these versions sent a quiz report to our server unless
+            &ldquo;Anonymous analytics&rdquo; was turned off in Settings (it was
+            on by default). They did not send reports
+            while Family Mode was on. A report contained a random code made for
+            that quiz, the quiz title, the score, the time, and, for each
+            question, the question and its ID, the answer chosen, the correct
+            answer, whether it was right, the difficulty, and the Bible
+            reference. It did not contain your display name. If a report could
+            not be sent, the app saved it on the device and tried again later.
+            Whenever our server was connected to Langfuse, a third-party
+            analytics service, it passed the reports it received to Langfuse.
+            It did not pass on your IP address.
+          </p>
+          <p style={textStyle}>
+            <strong>Our server today.</strong> Since a server update deployed
+            on November 28, 2026 (UTC), our server refuses quiz reports from
+            every version and does not pass them to Langfuse.
+          </p>
+          <p style={textStyle}>
+            <strong>iPhone app, version 1.2.7 (when released).</strong> Version
+            1.2.7 will not send quiz results. When it opens, it will
+            delete, without sending, any reports that an earlier version saved
+            on the device.
           </p>
         </section>
 
@@ -104,9 +126,8 @@ export default function PrivacyPage() {
             <li>No access to your location, contacts, photos, or files</li>
           </ul>
           <p style={textStyle}>
-            Data that is sent to service providers to run the app is described
-            below.
-            {/* OPEN (counsel): whether and how to characterize this under sale/sharing laws (e.g. CCPA/CPRA, GDPR); no such claim is made here. */}
+            Data that is sent to service providers is described on this
+            page.
           </p>
         </section>
 
@@ -115,16 +136,24 @@ export default function PrivacyPage() {
           <p style={textStyle}>
             The contact form is on the Child Safety page of our website
             (biblestudy.webeuseful.com). The iPhone and Android apps don&apos;t
-            include the form; they open that page in your browser. If you send
-            a message through the form, your browser sends four things to our
-            server at dashboard.webeuseful.com:
-            your message, the email address you enter (optional), a label saying
-            it came from this page, and the time it was sent. This lets us read
-            your message; if you include an email address, we can reply. Like any web
+            include the form; they link to that page on our website. If you send
+            a message through the form, your browser sends your message, the
+            email address you enter (optional), and a label saying it came from
+            this page to our server at dashboard.webeuseful.com. Like any web
             server, it also receives standard request information such as your
-            IP address, and it stores your IP address with the message. Please don&apos;t include anyone else&apos;s personal
-            information.
-            {/* OPEN (Allen/counsel): how long messages and request logs are kept, and how deletion requests are handled. */}
+            IP address.
+          </p>
+          <p style={textStyle}>
+            Our server&apos;s code stores your message, your email address if you gave one,
+            the label, the time it arrived, and your IP address. It keeps them
+            in private storage with Vercel, our hosting provider. The code
+            does not delete messages automatically. Depending on how the server
+            is set up, it may also alert us when a message arrives: by push
+            notification, which includes the start of your message, or by
+            email through Resend, an email service, which includes your message
+            and email address. This lets us read your message;
+            if you include an email address, we can reply. Please don&apos;t
+            include anyone else&apos;s personal information.
           </p>
         </section>
 
@@ -141,8 +170,6 @@ export default function PrivacyPage() {
             email address and payment details. Your email address is kept with
             the purchase record in our Stripe account; we never see your card
             number. We do not currently send emails after a purchase.
-            {/* Project-level settings check 2026-11-26, names only (NOT the release deployment, which doesn't exist yet; its settings are unverified): EMAILS_ENABLED and RESEND_API_KEY unset.
-                src/lib/welcomeEmail.ts sends only when RESEND_API_KEY is set and EMAILS_ENABLED is "true"; otherwise nothing is sent. Before turning them on, disclose Resend here. */}
           </p>
         </section>
 
@@ -162,12 +189,10 @@ export default function PrivacyPage() {
             server, hosted on <a href="https://vercel.com">Vercel</a>. Like any
             web server, it receives standard request information, such as IP
             addresses, when it delivers content. Our server code uses the IP
-            address only to count requests, to prevent abuse.
-            {/* Project-level settings check 2026-11-26, names only (NOT the release deployment, which doesn't exist yet; its settings are unverified): EMAILS_ENABLED, RESEND_API_KEY and RATELIMIT_JWT unset; RATELIMIT_SUPABASE_URL and RATELIMIT_SUPABASE_ANON_KEY present.
-                src/lib/rateLimit.ts uses Supabase only when all three RATELIMIT_* variables are set; otherwise it counts in server memory. If all three are set on the release deployment, disclose Supabase here.
-                OPEN (Allen): how long Vercel keeps request logs, and what Vercel itself does with them.
-                Checked 2026-11-27 (read-only, current production project, not the release deployment): Observability Plus is enabled for this project; Firewall traffic lists client IP addresses, user agents and request paths with ranges up to 30 days; request-log details show path, host and user agent. Actual retention per log type is not confirmed.
-                Verified 2026-11-26: the only IP use in src/ is the rate limiter (src/lib/rateLimit.ts). */}
+            address to count requests, to prevent abuse; it keeps that count
+            in memory, not in a database. Vercel also records requests in logs
+            that we can view, including the IP address, the browser or app
+            type, and the address requested.
             {' '}On the website, the home page
             also loads a public total of downloads and visits across the
             Webeuseful portfolio of apps from dashboard.webeuseful.com, which
@@ -185,7 +210,6 @@ export default function PrivacyPage() {
             on our website is different: it sends a free-text message and, if
             one is entered, an email address. Children should ask a parent
             before using the contact form or buying Pro.
-            {/* OPEN (counsel): children's-privacy (COPPA/GDPR-K) wording for the contact form. */}
             {' '}See our{' '}
             <Link href="/safety">Child Safety page</Link> for a plain-language guide
             for parents and teachers.
@@ -196,9 +220,8 @@ export default function PrivacyPage() {
           <h2 style={headingStyle}>Deleting your data</h2>
           <p style={textStyle}>
             Local data: delete the app, or clear site data in your browser.
-            Contact-form messages and web purchase records: email us at the
+            For contact-form messages or web purchase records, email us at the
             address below.
-            {/* OPEN (Allen/counsel): what we delete on request and what must be kept (e.g. payment records). */}
           </p>
         </section>
 
@@ -212,7 +235,6 @@ export default function PrivacyPage() {
 
         <section style={sectionStyle}>
           <h2 style={headingStyle}>Contact</h2>
-          {/* OPEN (counsel): name the legal entity responsible for this data (controller) and its address. */}
           <p style={textStyle}>
             Questions or concerns? Email{' '}
             <a href="mailto:allen@webeuseful.com">

@@ -10692,14 +10692,14 @@
       "text": "Which family clan is mentioned as having members serving as gatekeepers?",
       "options": [
         "The sons of Aaron",
-        "The sons of Asaph the singer",
+        "The sons of Heman the singer",
         "The descendants of Obed-Edom",
         "The family of David"
       ],
       "correctIndex": 2,
-      "explanation": "Obed-Edom and his sons are specifically mentioned as gatekeepers, serving in different divisions (verses 8-9).",
-      "refStart": "1 Chronicles 26:8",
-      "refEnd": "1 Chronicles 26:9"
+      "explanation": "Obed-Edom's sons and grandsons, \"sixty-two of Obed-Edom\" (verse 8), are listed among the divisions of the doorkeepers (verses 4-8, 12).",
+      "refStart": "1 Chronicles 26:4",
+      "refEnd": "1 Chronicles 26:12"
     },
     {
       "id": "1_chronicles-26-7",
@@ -13133,11 +13133,11 @@
       "options": [
         "Speak loudly and do not stop.",
         "Speak only when others are present.",
-        "Speak to God quietly in your heart.",
+        "Let everyone speak at once",
         "Speak in turn, and only if there is interpretation."
       ],
       "correctIndex": 3,
-      "explanation": "Paul advises that one should speak in turn and ensure there is interpretation so that all may learn and be encouraged (verses 27–28).",
+      "explanation": "Paul says two or at most three should speak, \"in turn; and let one interpret.\" If there is no interpreter, the speaker should keep silent in the assembly (verses 27-28).",
       "refStart": "1 Corinthians 14:27",
       "refEnd": "1 Corinthians 14:28"
     },
@@ -22677,7 +22677,7 @@
         "He was waiting for a sign from God"
       ],
       "correctIndex": 2,
-      "explanation": "David respected God's anointing of Saul as king and refused to harm him (verse 10).",
+      "explanation": "David said, \"Who can stretch out his hand against the LORD's anointed, and be guiltless?\" (verse 9; see also verse 11).",
       "refStart": "1 Samuel 26:9",
       "refEnd": "1 Samuel 26:11"
     },
@@ -29789,15 +29789,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was built inside the temple to house the Ark of the Covenant?",
+      "text": "In 2 Chronicles 3:8-10, what did Solomon overlay with fine gold and place two carved cherubim in?",
       "options": [
         "A courtyard",
-        "A sanctuary",
-        "An inner sanctuary called the Most Holy Place",
+        "The king's house",
+        "The most holy place",
         "A porch"
       ],
       "correctIndex": 2,
-      "explanation": "The inner sanctuary called the Most Holy Place was built to house the Ark, as described in verses 8-9.",
+      "explanation": "\"He made the most holy place... and he overlaid it with fine gold\" (verse 8), and \"in the most holy place he made two cherubim by carving\" (verse 10).",
       "refStart": "2 Chronicles 3:8",
       "refEnd": "2 Chronicles 3:10"
     },
@@ -40489,17 +40489,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is a recurring theme in David’s song in 2 Samuel 22?",
+      "text": "In 2 Samuel 22:2-3, how does David describe the LORD?",
       "options": [
-        "God’s justice",
-        "God’s faithfulness",
-        "God’s silence",
-        "God’s punishment"
+        "My rock, my fortress, and my deliverer",
+        "My judge, my king, and my lawgiver",
+        "My shepherd, my guide, and my teacher",
+        "My portion, my cup, and my lot"
       ],
-      "correctIndex": 1,
-      "explanation": "Throughout the chapter, David emphasizes God's faithfulness in rescuing, protecting, and providing for him (verses 21-25).",
-      "refStart": "2 Samuel 22:21",
-      "refEnd": "2 Samuel 22:27"
+      "correctIndex": 0,
+      "explanation": "David sang, \"The LORD is my rock, my fortress, and my deliverer\" (2 Samuel 22:2), and \"God is my rock in whom I take refuge\" (22:3).",
+      "refStart": "2 Samuel 22:2",
+      "refEnd": "2 Samuel 22:3"
     },
     {
       "id": "2_samuel-22-6",
@@ -46989,15 +46989,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is the overarching message of Daniel 9?",
+      "text": "In Daniel 9:4-19, what does Daniel do?",
       "options": [
-        "God’s sovereign plan and mercy",
-        "The coming of the Messiah",
-        "The importance of fasts",
-        "Prophecies about future kingdoms"
+        "He confesses Israel's sin and asks God for mercy",
+        "He interprets the king's dream",
+        "He refuses the king's food",
+        "He writes a decree for the king"
       ],
       "correctIndex": 0,
-      "explanation": "Daniel 9 highlights God's sovereignty and mercy, as it centers on prayer, repentance, and trusting in God's plan for Israel’s future, including the coming of the Messiah.",
+      "explanation": "Daniel prays, \"We have sinned\" (9:5), and asks God to hear \"for your great mercies' sake... Lord, forgive\" (Daniel 9:18-19).",
       "refStart": "Daniel 9:4",
       "refEnd": "Daniel 9:19"
     },
@@ -65600,12 +65600,12 @@
       "text": "What is the Lord's judgment against the Ammonites in Ezekiel 25?",
       "options": [
         "They will be spared and blessed",
-        "They will be made a desolation",
+        "They will be cut off and destroyed",
         "They will become allies of Israel",
         "They will be led into captivity"
       ],
       "correctIndex": 1,
-      "explanation": "God declares that He will make Ammon a desolation and a reproach among neighboring nations (Ezekiel 25:5-7).",
+      "explanation": "The Lord says, \"I will cut you off from the peoples, and I will cause you to perish out of the countries. I will destroy you\" (Ezekiel 25:7).",
       "refStart": "Ezekiel 25:5",
       "refEnd": "Ezekiel 25:7"
     },
@@ -65797,17 +65797,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What metaphor does Ezekiel use to describe Tyre’s fall?",
+      "text": "In Ezekiel 26:4-5, what picture is used for Tyre's fall?",
       "options": [
         "A sinking ship",
         "A fallen tower",
-        "A wrecked city built on a rock",
+        "A bare rock for spreading nets",
         "A broken sword"
       ],
       "correctIndex": 2,
-      "explanation": "Ezekiel describes Tyre as a city built on a rock that will be broken and thrown down, emphasizing its destruction and vulnerability, particularly in verses about its walls and fortifications.",
+      "explanation": "\"I will also scrape her dust from her, and make her a bare rock. She will be a place for the spreading of nets in the middle of the sea\" (Ezekiel 26:4-5).",
       "refStart": "Ezekiel 26:4",
-      "refEnd": "Ezekiel 26:14"
+      "refEnd": "Ezekiel 26:5"
     },
     {
       "id": "ezekiel-26-6",
@@ -68588,26 +68588,6 @@
       "explanation": "It had a wall around it, to make a separation between that which was holy and that which was common (Ezekiel 42:20).",
       "refStart": "Ezekiel 42:20",
       "refEnd": "Ezekiel 42:20"
-    },
-    {
-      "id": "ezekiel-42-6",
-      "difficulty": "medium",
-      "category": "Old Testament",
-      "playful": false,
-      "sourceType": "scripture",
-      "learnMore": "",
-      "sources": [],
-      "text": "How are the dimensions of the chambers described in Ezekiel 42?",
-      "options": [
-        "They are uniform in size",
-        "They vary in height and length",
-        "They are measured with exact cubits",
-        "They are circular in shape"
-      ],
-      "correctIndex": 2,
-      "explanation": "Ezekiel 42:3 and 7 mention measurements in cubits, providing precise dimensions that show the carefully planned structure of the chambers.",
-      "refStart": "Ezekiel 42:1",
-      "refEnd": "Ezekiel 42:14"
     },
     {
       "id": "ezekiel-42-7",
@@ -86357,17 +86337,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Which prophetic theme is prominent in Isaiah 14?",
+      "text": "In Isaiah 14:13-15, what happens to the one who said, \"I will ascend into heaven\"?",
       "options": [
-        "Deliverance from exile",
-        "The sovereignty of God over nations",
-        "Judgment on pride and arrogance",
-        "Promises of a future king"
+        "He is brought down to Sheol",
+        "He is given a throne above the stars",
+        "He is made like the Most High",
+        "He is seated on the mountain of assembly"
       ],
-      "correctIndex": 2,
-      "explanation": "The chapter vividly depicts divine judgment on pride and arrogance, emphasizing that God opposes the proud and humbles them (verses 12-15).",
+      "correctIndex": 0,
+      "explanation": "He said, \"I will ascend into heaven\" (14:13), \"yet you shall be brought down to Sheol, to the depths of the pit\" (Isaiah 14:15).",
       "refStart": "Isaiah 14:12",
-      "refEnd": "Isaiah 14:23"
+      "refEnd": "Isaiah 14:15"
     },
     {
       "id": "isaiah-15-1",
@@ -89657,15 +89637,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to Isaiah 34, what is the fate of the hills and mountains of Edom?",
+      "text": "According to Isaiah 34:9-10, what will happen to the land of Edom?",
       "options": [
-        "They will be covered with trees",
-        "They will be rendered desolate and waste",
-        "They will become fertile plains",
-        "They will be rebuilt as cities"
+        "It will be covered with trees",
+        "It will lie waste from generation to generation",
+        "It will become fertile plains",
+        "It will be rebuilt with cities"
       ],
       "correctIndex": 1,
-      "explanation": "Isaiah 34 describes the land as becoming utterly desolate, with hills and mountains turned into a wilderness (verse 9).",
+      "explanation": "Its land \"will become burning pitch\" and \"from generation to generation, it will lie waste\" (Isaiah 34:9-10).",
       "refStart": "Isaiah 34:9",
       "refEnd": "Isaiah 34:10"
     },
@@ -89925,9 +89905,9 @@
         "Sending tribute"
       ],
       "correctIndex": 1,
-      "explanation": "The Rabshakeh urged Jerusalem to surrender and warned that trusting in Egypt or God would not save them, as seen in Isaiah 36:4-6.",
+      "explanation": "The Rabshakeh mocked their trust in Egypt (verse 6) and in the LORD (verses 7, 15) and urged them, \"Make your peace with me, and come out to me\" (verse 16).",
       "refStart": "Isaiah 36:4",
-      "refEnd": "Isaiah 36:6"
+      "refEnd": "Isaiah 36:16"
     },
     {
       "id": "isaiah-36-3",
@@ -90497,17 +90477,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Why is Isaiah 39 considered a turning point in Isaiah’s prophecy?",
+      "text": "According to Isaiah 39:6-7, what will happen to Hezekiah's treasures and sons?",
       "options": [
-        "It introduces the theme of exile",
-        "It highlights Isaiah’s visions",
-        "It shows Jerusalem’s victory",
-        "It reveals Isaiah’s death"
+        "They will be carried away to Babylon",
+        "They will be taken to Egypt",
+        "They will be kept safe in Jerusalem",
+        "They will be given to the king of Assyria"
       ],
       "correctIndex": 0,
-      "explanation": "Isaiah 39:6-7 foretells that Hezekiah's treasures and sons will be carried to Babylon, introducing the exile that the following chapters address with comfort.",
+      "explanation": "Isaiah says all that is in his house \"will be carried to Babylon,\" and his sons \"will be eunuchs in the king of Babylon's palace\" (Isaiah 39:6-7).",
       "refStart": "Isaiah 39:6",
-      "refEnd": "Isaiah 39:8"
+      "refEnd": "Isaiah 39:7"
     },
     {
       "id": "isaiah-4-2",
@@ -151965,7 +151945,7 @@
         "He hopes for divine mercy alone"
       ],
       "correctIndex": 0,
-      "explanation": "The psalmist expresses confidence that God is the righteous judge who will thrive in justice and vengeance (see verses 4, 7).",
+      "explanation": "In verse 4 he answers his accusers with prayer, and in verse 7 he asks that when his accuser is judged he \"come out guilty,\" leaving the judgment to God.",
       "refStart": "Psalms 109:4",
       "refEnd": "Psalms 109:7"
     },
@@ -161400,12 +161380,12 @@
       "text": "What is the psalmist's declaration about God's favor?",
       "options": [
         "God’s favor is temporary",
-        "God's favor is everlasting for those who trust Him",
+        "God's favor lasts a lifetime",
         "Favor depends on human effort",
         "Favor is only for the righteous"
       ],
       "correctIndex": 1,
-      "explanation": "The psalm declares that God's favor lasts a lifetime, especially in verse 5, emphasizing God's enduring kindness to those who trust Him.",
+      "explanation": "Psalm 30:5 says, \"His anger is but for a moment. His favor is for a lifetime.\"",
       "refStart": "Psalms 30:5",
       "refEnd": "Psalms 30:5"
     },
@@ -161420,12 +161400,12 @@
       "text": "Verse 12 mentions giving praise for what reason?",
       "options": [
         "For providing material blessings",
-        "For delivering the psalmist from despair and healing",
+        "For turning his mourning into dancing",
         "For accepting sacrifices",
         "For the psalmist's personal achievements"
       ],
       "correctIndex": 1,
-      "explanation": "Verse 12 states the purpose is to praise God for turning mourning into dancing, for healing, and for lifting the psalmist from despair.",
+      "explanation": "\"You have turned my mourning into dancing for me... to the end that my heart may sing praise to you\" (verses 11-12).",
       "refStart": "Psalms 30:11",
       "refEnd": "Psalms 30:12"
     },
@@ -165605,7 +165585,7 @@
         "They are silent foes"
       ],
       "correctIndex": 1,
-      "explanation": "David describes the enemies as malicious and violent, seeking to attack without cause (verse 2).",
+      "explanation": "David calls them \"workers of iniquity\" and \"bloodthirsty men\" who \"lie in wait for my soul,\" though he has not sinned against them (verses 2-3).",
       "refStart": "Psalms 59:2",
       "refEnd": "Psalms 59:3"
     },

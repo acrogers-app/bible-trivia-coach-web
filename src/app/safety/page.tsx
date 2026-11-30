@@ -59,8 +59,8 @@ export default function SafetyPage() {
             <strong>Not other users.</strong> There is no messaging, chat,
             comments, or friend lists between users. Family Night multiplayer is
             pass-and-play on one device in the same room — nothing is shared
-            online. The contact form on our website sends a message to us
-            only; if an email address is included, we can reply to it. The
+            online. The contact form on our website sends a message to us,
+            not to other users; if an email address is included, we can reply to it. The
             iPhone and Android apps don&apos;t include the form; they link to
             this page on the website instead.
           </p>
@@ -72,21 +72,28 @@ export default function SafetyPage() {
             <li>No accounts or sign-in</li>
             <li>No real names — the optional display name stays on the device</li>
             <li>No age, location, contacts, photos, or advertising identifiers</li>
-            <li>Progress, streaks, and scores are stored only on your device</li>
+            <li>Progress, streaks, and scores are stored on your device (versions 1.2.6 and earlier of the iPhone app also sent quiz results; see below)</li>
           </ul>
           <p style={textStyle}>
-            The app currently sends no quiz statistics. Data leaves the device
-            only to fetch Scripture from our servers, to load the website
+            Versions 1.2.6 and earlier of the iPhone app sent quiz results
+            (the questions, answers chosen, and scores, with no name) unless
+            &ldquo;Anonymous analytics&rdquo; was turned off in Settings (it was
+            on by default), and never while Family Mode was on. Since a server
+            update deployed on November 28, 2026 (UTC), our server refuses
+            those results, and version 1.2.7, when released, will not send
+            them. The website version deployed on September 6, 2026, and every
+            version since, does not send quiz results. Otherwise, data
+            leaves the device only to fetch Scripture from our servers, to load the website
             home page&apos;s Webeuseful portfolio total (downloads and visits
             across our apps; the website only, not the iPhone or Android
             apps), when someone uses the website&apos;s contact form, when Pro
             is bought on the website, or when Pro is bought in the iPhone app
             (Apple handles that purchase). Each of these requests also carries standard
             technical information that any web server receives, such as the
-            device&apos;s IP address. The website&apos;s contact form sends four things to our
-            server at dashboard.webeuseful.com: your message, the email address
-            you enter (optional), a label saying it came from this page, and
-            the time it was sent. See the{' '}
+            device&apos;s IP address. The website&apos;s contact form sends your
+            message, the email address you enter (optional), and a label saying
+            it came from this page to our server at dashboard.webeuseful.com,
+            whose code stores them with the time and your IP address. See the{' '}
             <Link href="/privacy">full privacy policy</Link> for details.
           </p>
         </section>
@@ -123,21 +130,22 @@ export default function SafetyPage() {
           <h2 style={headingStyle}>Who receives data?</h2>
           <p style={textStyle}>
             The app shows no ads and contains no advertising code or
-            advertising identifiers. To run the app, some data is sent
-            to service providers: our website&apos;s hosting provider (Vercel),
+            advertising identifiers. Some data is sent to service
+            providers: our website&apos;s hosting provider (Vercel),
             which receives every request to the website, such as loading a
             page, fetching Scripture (including from the iPhone app), or
             starting a website purchase, along with the standard request
             information described above; our
             dashboard server for website contact-form messages and the
-            website&apos;s portfolio total;
-            Stripe for purchases on the website; and Apple for purchases in the
-            iPhone app. The{' '}
+            website&apos;s portfolio total, which, depending on its setup, may
+            alert us about new messages by push notification or by email
+            through Resend;
+            Stripe for purchases on the website; Apple for purchases in the
+            iPhone app; and, for quiz results sent by versions 1.2.6 and
+            earlier of the iPhone app while our server was connected to it,
+            Langfuse, an analytics service. The{' '}
             <Link href="/privacy">privacy policy</Link> lists what each one
             receives.
-            {/* OPEN (counsel): whether and how to characterize this under sale/sharing laws (e.g. CCPA/CPRA, GDPR); no such claim is made here. */}
-            {/* OPEN (Allen/counsel): how providers may use this data and how long it is kept;
-                the dashboard server code is not in this repo. */}
           </p>
         </section>
 
