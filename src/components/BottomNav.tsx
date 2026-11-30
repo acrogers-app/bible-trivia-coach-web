@@ -4,6 +4,8 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect } from 'react';
 import { applySettingsToDocument, loadSettings, onSettingsChanged } from '../lib/appSettings';
+import { useDuoSplit } from '../lib/duoLayout';
+import { useLearnData, useUsableTopics } from '../lib/learn/useLearn';
 
 function BoltIcon() {
   return (
@@ -33,6 +35,20 @@ function BookIcon() {
   );
 }
 
+function CapIcon() {
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M2.5 9 12 4.5 21.5 9 12 13.5 2.5 9Zm4 2v4.5c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3V11m4-2v5.5"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
 function GearIcon() {
   return (
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -47,14 +63,21 @@ function GearIcon() {
   );
 }
 
-const items = [
-  { href: '/play',     label: 'Play',     icon: <BoltIcon /> },
-  { href: '/read',     label: 'Read',     icon: <BookIcon /> },
-  { href: '/settings', label: 'Settings', icon: <GearIcon /> },
-];
+const PLAY = { href: '/play', label: 'Play', icon: <BoltIcon /> };
+// Learn appears only when at least one lesson is usable (approved, or a preview build), the
+// same rule as the Learn card on Play, so a build with no reviewed lessons keeps three tabs.
+const LEARN = { href: '/learn', label: 'Learn', icon: <CapIcon /> };
+const READ = { href: '/read', label: 'Read', icon: <BookIcon /> };
+const SETTINGS = { href: '/settings', label: 'Settings', icon: <GearIcon /> };
 
 export default function BottomNav() {
   const pathname = usePathname() || '';
+  // iPhone Duo half-open as a book: the centred tabs would sit on the active fold, so they move
+  // into the leading half (fold position reported by the iOS host; see lib/duoLayout).
+  const { fold } = useDuoSplit();
+  const besideFold = fold?.axis === 'vertical' && fold.active;
+  const hasLessons = useUsableTopics(useLearnData().data).length > 0;
+  const items = hasLessons ? [PLAY, LEARN, READ, SETTINGS] : [PLAY, READ, SETTINGS];
 
   useEffect(() => {
     const apply = () => applySettingsToDocument(loadSettings());
@@ -77,11 +100,14 @@ export default function BottomNav() {
         borderTop: '1.5px solid var(--btc-nav-border, rgba(0,0,0,0.09))',
         boxShadow: '0 -2px 12px rgba(0,0,0,0.08)',
         paddingBottom: 'env(safe-area-inset-bottom)',
+        paddingLeft: 'env(safe-area-inset-left)',
+        paddingRight: 'env(safe-area-inset-right)',
       }}
     >
       <div style={{
-        maxWidth: 520, margin: '0 auto',
-        display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)',
+        maxWidth: besideFold ? `calc(${fold.start}px - env(safe-area-inset-left) - 16px)` : 520,
+        margin: besideFold ? '0 auto 0 8px' : '0 auto',
+        display: 'grid', gridTemplateColumns: `repeat(${items.length}, 1fr)`,
       }}>
         {items.map((it) => {
           const active = pathname === it.href || pathname.startsWith(it.href + '/');

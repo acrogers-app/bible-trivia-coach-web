@@ -2,7 +2,7 @@
 // version-gated "What's New", and the (very) subtle timer tick.
 // Everything here is device-local: no player data ever leaves the device.
 
-export const APP_VERSION = '1.2.4';
+export const APP_VERSION = '1.2.7';
 
 // localStorage as an external store (for useSyncExternalStore — the repo's
 // lint forbids reading localStorage into state inside effects).
@@ -45,7 +45,14 @@ export function subscribeLS(fn: () => void): () => void {
     window.removeEventListener('storage', handler);
   };
 }
+/** Old What's New key (major.minor of APP_VERSION). No longer read; kept so the name isn't reused. */
 export const VERSION_SEEN_KEY = 'bible-version-seen';
+/**
+ * In-app "What's New" popup. Shown once per device for each WHATS_NEW_VERSION (exact match on
+ * the saved value). Bump it only when the popup text changes, not for every patch.
+ */
+export const WHATS_NEW_VERSION = '1.2.7';
+export const WHATS_NEW_SEEN_KEY = 'bible-whats-new-seen';
 export const FAMILY_SAFETY_SEEN_KEY = 'bible-family-safety-seen';
 export const PLAYER_NAME_KEY = 'bible-player-name';
 

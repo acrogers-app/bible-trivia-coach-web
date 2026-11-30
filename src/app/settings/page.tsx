@@ -1,7 +1,10 @@
 'use client';
 
 import { useEffect, useMemo, useState, useSyncExternalStore } from 'react';
+import Link from 'next/link';
 import BottomNav from '../../components/BottomNav';
+import DuoSplit from '../../components/duo/DuoSplit';
+import { useDuoSplit } from '../../lib/duoLayout';
 import {
   type AppSettings,
   applySettingsToDocument,
@@ -26,6 +29,8 @@ import { subscribeLS } from '../../lib/gameFx';
 import { getThemePref, setThemePref, type ThemePref } from '../../lib/theme';
 import { useIsPro } from '../../lib/pro';
 import { restorePro, usePurchasesAvailable, type RestoreResult } from '../../lib/iap';
+import { isNoveltyVoice, voiceQualityTier } from '../../lib/speech';
+import { listNativeVoices, nativeSpeak, nativeStop, nativeTtsAvailable, type NativeVoice } from '../../lib/nativeTts';
 
 type VoiceOpt = SpeechSynthesisVoice;
 
@@ -58,7 +63,8 @@ function voiceScore(v: VoiceOpt, targetLang: string) {
   const target = (targetLang || '').toLowerCase();
   const vlang = (v.lang || '').toLowerCase();
 
-  let s = 0;
+  // Downloaded Premium/Enhanced Apple voices first (same ranking as Learn's voice picker).
+  let s = voiceQualityTier(v) * 100;
   if (vlang === target) s += 20;
   if (primaryLang(v.lang) === primaryLang(targetLang)) s += 10;
 
@@ -73,7 +79,7 @@ function voiceScore(v: VoiceOpt, targetLang: string) {
   if (n.includes('victoria')) s += 35;
 
   if (v.default) s += 30;
-  if (isBlockedVoiceName(v.name)) s -= 999;
+  if (isBlockedVoiceName(v.name) || isNoveltyVoice(v)) s -= 999;
 
   return s;
 }
@@ -99,6 +105,18 @@ export default function SettingsPage() {
   const [voices, setVoices] = useState<VoiceOpt[]>([]);
   const [status, setStatus] = useState<string>('');
   const [isNative] = useState<boolean>(() => isNativeApp());
+  const [playerName, setPlayerName] = useState<string>(() => {
+    try { return (window.localStorage.getItem('btc_player_name') || '').trim(); } catch { return ''; }
+  });
+  function editName() {
+    const value = (window.prompt('What should Coach call you?', playerName) ?? playerName).trim();
+    try {
+      if (value) window.localStorage.setItem('btc_player_name', value);
+      else window.localStorage.removeItem('btc_player_name');
+    } catch {}
+    setPlayerName(value);
+  }
+  const duo = useDuoSplit();
   const familyOn = useSyncExternalStore(onFamilyModeChanged, isFamilyMode, () => false);
   const [familyPin, setFamilyPin] = useState<string>('');
   const [familyStatus, setFamilyStatus] = useState<string>('');
@@ -113,7 +131,7 @@ export default function SettingsPage() {
       }
       enableFamilyMode(familyPin);
       setFamilyPin('');
-      setFamilyStatus('Family Mode is ON. All analytics are off. Keep the PIN somewhere safe.');
+      setFamilyStatus('Family Mode is ON. Keep the PIN somewhere safe.');
     } else if (disableFamilyMode(familyPin)) {
       setFamilyPin('');
       setFamilyStatus('Family Mode is off.');
@@ -127,7 +145,25 @@ export default function SettingsPage() {
     applySettingsToDocument(saved);
   }, [saved]);
 
+  // In the iOS app the voices come from the native engine, which (unlike the web view) also has
+  // the Enhanced/Premium voices downloaded in iOS Settings. Re-read on return to the app, so a
+  // voice downloaded meanwhile shows up.
+  const [nativeVoices] = useState<boolean>(() => nativeTtsAvailable());
   useEffect(() => {
+    if (!nativeVoices) return;
+    const load = () => {
+      if (document.hidden) return;
+      listNativeVoices()
+        .then((list) => setVoices(list.map((v) => ({ ...v, default: false, localService: true }) as unknown as VoiceOpt)))
+        .catch(() => {});
+    };
+    load();
+    document.addEventListener('visibilitychange', load);
+    return () => { document.removeEventListener('visibilitychange', load); void nativeStop(); };
+  }, [nativeVoices]);
+
+  useEffect(() => {
+    if (nativeVoices) return;
     function load() {
       try {
         const v = window.speechSynthesis?.getVoices?.() ?? [];
@@ -143,7 +179,7 @@ export default function SettingsPage() {
         window.speechSynthesis?.removeEventListener?.('voiceschanged', load);
       } catch {}
     };
-  }, []);
+  }, [nativeVoices]);
 
   // Settings are only applied on Save — not during editing
 
@@ -225,12 +261,18 @@ export default function SettingsPage() {
   }
 
   function testVoice() {
+    const sampleText = 'In the beginning, God created the heavens and the earth.';
+    if (nativeVoices) {
+      const chosen = draft.readerVoiceURI ? voices.find((x) => x.voiceURI === draft.readerVoiceURI) : null;
+      const use = (chosen || best) as unknown as NativeVoice | null;
+      void nativeStop().then(() => nativeSpeak(sampleText, use, draft.readerRate)).catch(() => {});
+      return;
+    }
     try {
       if (!('speechSynthesis' in window)) return;
 
       window.speechSynthesis.cancel();
-      const sample = 'In the beginning, God created the heavens and the earth.';
-      const u = new SpeechSynthesisUtterance(sample);
+      const u = new SpeechSynthesisUtterance(sampleText);
 
       u.lang = draft.readerLang || 'en-US';
       u.rate = draft.readerRate;
@@ -248,13 +290,25 @@ export default function SettingsPage() {
 
   const autoLabel = best ? `Auto (best: ${best.name} • ${best.lang})` : 'Auto (best available)';
 
-  return (
-    <div className="btc-root" style={{ paddingBottom: 110 }}>
-      <BottomNav />
-      <div className="btc-card">
+  // Large/foldable displays (iPhone Duo inner display, iPad): two panes, the settings you preview
+  // and Save on one side, the ones that apply immediately on the other. Phone: the original order.
+  const blocks = {
+    header: (
+      <>
         <h1 style={{ marginTop: 0 }}>Settings</h1>
         <p className="btc-text-muted">Preview changes, then Save.</p>
-
+        {/* Your name (moved here from the Play home page). Saved right away, like before. */}
+        <div style={{ ...card, display: 'flex', alignItems: 'center', gap: 12 }}>
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <div style={labelSmall}>Your name</div>
+            <div style={{ fontWeight: 700, marginTop: 2 }}>{playerName || 'Not set'}</div>
+            <div className="btc-text-muted" style={{ fontSize: 12, marginTop: 2 }}>What Coach calls you.</div>
+          </div>
+          <button type="button" onClick={editName} style={btn}>{playerName ? 'Change' : 'Add name'}</button>
+        </div>
+      </>
+    ),
+    appearance: (
         <div style={card}>
           <h2 style={h2}>App appearance</h2>
 
@@ -281,19 +335,12 @@ export default function SettingsPage() {
               <input type="checkbox" checked={draft.reduceMotion} onChange={(e) => update({ reduceMotion: e.target.checked })} />
               <span><strong>Reduce motion</strong></span>
             </label>
-            <label style={row}>
-              <input
-                type="checkbox"
-                checked={draft.analyticsEnabled !== false}
-                onChange={(e) => update({ analyticsEnabled: e.target.checked })}
-              />
-              <span>
-                <strong>Anonymous analytics</strong>
-                <span className="btc-text-muted" style={{ fontSize: 12, display: 'block', marginTop: 2 }}>
-                  Helps improve questions. No personal data collected.
-                </span>
-              </span>
-            </label>
+            {/* Analytics are hard-disabled (ANALYTICS_ENABLED=false in src/lib/analytics.ts), so the
+                former opt-out checkbox had no effect. The stored analyticsEnabled preference is still
+                read there as an opt-out gate; it is left untouched. */}
+            <p className="btc-text-muted" style={{ ...row, fontSize: 12, margin: 0 }}>
+              Quiz analytics are currently off; no quiz results are sent.
+            </p>
             {isNative && (
               <label style={row}>
                 <input
@@ -328,19 +375,19 @@ export default function SettingsPage() {
             </div>
           </div>
         </div>
-
-        <ThemeCard />
-
+    ),
+    theme: <ThemeCard />,
+    family: (
         <div style={card}>
           <h2 style={h2}>👨‍👩‍👧 Family Mode</h2>
           <p className="btc-text-muted" style={{ fontSize: 13, marginTop: 8, marginBottom: 0 }}>
-            For families and classrooms. When on, <strong>all</strong> analytics are
-            turned off (overriding the toggle above) and a Family Mode banner shows
-            so everyone can see it&apos;s active. A parent PIN is required to turn it
-            back off. Applies immediately — no Save needed.
+            For families and classrooms. When on, a Family Mode banner shows so
+            everyone can see it&apos;s active, and turning it off asks for the parent
+            PIN. Applies immediately — no Save needed.
           </p>
           <p className="btc-text-muted" style={{ fontSize: 13, marginTop: 6, marginBottom: 0 }}>
-            💡 Set a PIN so kids can&apos;t change settings without permission.
+            💡 The PIN is a simple deterrent against casual changes. It
+            doesn&apos;t lock other settings and isn&apos;t strong security.
           </p>
           <div style={{ display: 'flex', gap: 10, marginTop: 12, flexWrap: 'wrap', alignItems: 'center' }}>
             <input
@@ -359,10 +406,11 @@ export default function SettingsPage() {
           </div>
           <div className="btc-text-muted" style={{ fontSize: 12, marginTop: 8 }}>
             {familyStatus || (familyOn ? 'Family Mode is ON.' : 'Family Mode is off.')}{' '}
-            <a href="/safety">Read our child safety promise →</a>
+            <Link href="/safety">Read our child safety promise →</Link>
           </div>
         </div>
-
+    ),
+    readListen: (
         <div style={card}>
           <h2 style={h2}>Read &amp; Listen</h2>
 
@@ -405,6 +453,14 @@ export default function SettingsPage() {
 
             <div style={{ marginTop: 10, padding: 12, borderRadius: 14, background: 'var(--btc-elevated)', border: '1px solid var(--btc-border)' }}>
               <div style={{ fontWeight: 900, marginBottom: 6 }}>Voice quality</div>
+              {nativeVoices ? (
+              <div style={{ fontSize: 12, lineHeight: 1.6, color: 'var(--btc-text-mid)' }}>
+                For a more natural voice, download a free <strong>Premium</strong> or <strong>Enhanced</strong> voice:
+                iPhone <strong>Settings › Accessibility › Read &amp; Speak › Voices › English</strong>.
+                It appears in the list below when you come back.<br /><br />
+                Best detected: <strong>{best ? `${best.name} (${best.lang})` : 'Unknown'}</strong>
+              </div>
+              ) : (
               <div style={{ fontSize: 12, lineHeight: 1.6, color: 'var(--btc-text-mid)' }}>
                 Voice quality depends on your browser/device.<br />
                 For the most natural voice on Apple devices, <strong>Safari</strong> is recommended.<br />
@@ -412,6 +468,7 @@ export default function SettingsPage() {
                 Best detected: <strong>{best ? `${best.name} (${best.lang})` : 'Unknown'}</strong><br />
                 Google voices available: <strong>{googleAvail ? 'Yes' : 'No'}</strong>
               </div>
+              )}
             </div>
 
             <div style={{ marginTop: 12, display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
@@ -426,7 +483,7 @@ export default function SettingsPage() {
               <option value="">{autoLabel}</option>
               {voiceOptions.map((v) => (
                 <option key={v.voiceURI} value={v.voiceURI}>
-                  {v.name} ({v.lang}){v.default ? ' • default' : ''}
+                  {v.name} ({v.lang}){voiceQualityTier(v) === 3 && !/premium/i.test(v.name) ? ' • Premium' : ''}{voiceQualityTier(v) === 2 && !/enhanced/i.test(v.name) ? ' • Enhanced' : ''}{v.default ? ' • default' : ''}
                 </option>
               ))}
             </select>
@@ -444,11 +501,15 @@ export default function SettingsPage() {
             </div>
           </div>
         </div>
-
-        {/* Restore is meaningless where no purchase path exists (Android
-            free-tier build) — gate inside the card so hook order is stable. */}
-        {isNative && <PurchasesCard />}
-
+    ),
+    purchases: (
+      <>
+        {/* Pro lives here, not on the Play home. The card hides itself where no purchase
+            path exists (Android free-tier build); Restore shows only in the iOS app. */}
+        <PurchasesCard native={isNative} />
+      </>
+    ),
+    saveBar: (
         <div style={{ display: 'flex', gap: 10, marginTop: 12, flexWrap: 'wrap', alignItems: 'center' }}>
           <button type="button" onClick={save} disabled={!dirty} style={btnPrimary}>Save</button>
           <button type="button" onClick={cancel} disabled={!dirty} style={btn}>Cancel</button>
@@ -457,10 +518,61 @@ export default function SettingsPage() {
             {dirty ? 'Unsaved changes' : 'All changes saved'} {status ? `• ${status}` : ''}
           </span>
         </div>
-
+    ),
+    note: (
         <div className="btc-text-muted" style={{ marginTop: 12 }}>
           Note: word highlighting depends on browser/voice support.
         </div>
+    ),
+  };
+
+  if (duo.mode !== 'single') {
+    return (
+      <div className="btc-root" style={{ paddingBottom: 110 }}>
+        <BottomNav />
+        <div className="btc-card">
+          <DuoSplit
+            layout={duo}
+            primaryLabel="Settings to preview and save"
+            secondaryLabel="Settings that apply immediately"
+            primary={<>
+              {blocks.header}
+              {blocks.appearance}
+              {blocks.readListen}
+              {blocks.saveBar}
+              {blocks.note}
+            </>}
+            secondary={<>
+              <h2 style={{ ...h2, marginTop: 4 }}>Applies immediately</h2>
+              {blocks.theme}
+              {blocks.family}
+              {blocks.purchases}
+            </>}
+          />
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="btc-root" style={{ paddingBottom: 110 }}>
+      <BottomNav />
+      <div className="btc-card">
+        {blocks.header}
+
+        {blocks.appearance}
+
+        {blocks.theme}
+
+        {blocks.family}
+
+        {blocks.readListen}
+
+        {blocks.purchases}
+
+        {blocks.saveBar}
+
+        {blocks.note}
       </div>
     </div>
   );
@@ -498,7 +610,7 @@ function ThemeCard() {
             aria-pressed={pref === o.key}
             style={{
               padding: '10px 16px',
-              borderRadius: 999,
+              borderRadius: 22,
               fontWeight: 700,
               fontSize: 13,
               cursor: 'pointer',
@@ -520,7 +632,7 @@ function ThemeCard() {
 
 // ── Purchases (iOS only): explicit user-initiated Restore Purchases with
 // visible success/failure feedback — required by App Review Guideline 3.1.1.
-function PurchasesCard() {
+function PurchasesCard({ native }: { native: boolean }) {
   const pro = useIsPro();
   const purchasable = usePurchasesAvailable();
   const [state, setState] = useState<'idle' | 'working' | RestoreResult>('idle');
@@ -539,16 +651,25 @@ function PurchasesCard() {
 
   return (
     <div style={card}>
-      <h2 style={h2}>Purchases</h2>
+      <h2 style={h2}>Bible Study Coach Pro</h2>
       <div className="btc-text-muted" style={{ marginTop: 6, fontSize: 13 }}>
         {pro
-          ? 'Bible Coach Pro is unlocked on this device. Thank you!'
-          : 'Already bought Bible Coach Pro? Restore it here on any device signed in to the same Apple ID.'}
+          ? 'Bible Study Coach Pro is unlocked on this device. Thank you!'
+          : native
+            ? 'Unlimited challenges, all difficulty levels, family game history, and more. Already bought it? Restore it on any device signed in to the same Apple ID.'
+            : 'Unlimited challenges, all difficulty levels, family game history, and more.'}
       </div>
       <div style={{ display: 'flex', gap: 10, alignItems: 'center', marginTop: 10, flexWrap: 'wrap' }}>
+        {!pro && purchasable && (
+          <Link href="/pricing" style={{ ...btn, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', fontWeight: 800 }}>
+            Unlock Pro →
+          </Link>
+        )}
+        {native && (
         <button type="button" onClick={onRestore} disabled={state === 'working'} style={btn}>
           {state === 'working' ? 'Restoring…' : 'Restore Purchases'}
         </button>
+        )}
         {state === 'restored' && (
           <span style={{ fontSize: 13, fontWeight: 600, color: 'var(--btc-accent-deep)' }}>
             ✓ Purchases restored.
