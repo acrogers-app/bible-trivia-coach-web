@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
-<!-- PROVISIONAL (2026-11-27), not approved for release: NSPrivacyCollectedDataTypes is empty because 1.2.7 opens the contact form in Safari and sends no analytics. Scripture requests still reach the Vercel backend, whose IP and log retention and use are unverified; decide the final declaration (and the App Store Connect answers) after provider facts and counsel review. -->
+<!-- Approved by the owner 2026-11-30: NSPrivacyCollectedDataTypes is empty (App Store Connect: Data Not Collected) because 1.2.7 opens the contact form in Safari, sends no analytics, and purchases go through Apple. -->
 <dict>
 	<key>NSPrivacyTracking</key>
 	<false/>

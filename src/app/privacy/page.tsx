@@ -37,9 +37,19 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p style={{ ...textStyle, color: 'var(--btc-text-muted)' }}>
-          {/* PUBLISH GATE: not final. Do not merge until the external privacy review checklist is cleared; then set this date to the publish date. */}
-          Bible Study Coach · Effective July 8, 2026
+          {/* Finalized by the owner 2026-11-30: controller Webeuseful (Allen Rogers); contact-form messages kept until deletion is requested. */}
+          Bible Study Coach · Effective November 30, 2026
         </p>
+
+        <section style={sectionStyle}>
+          <h2 style={headingStyle}>Who we are</h2>
+          <p style={textStyle}>
+            Bible Study Coach is made by Webeuseful, owned and run by Allen
+            Rogers. Webeuseful is responsible for the personal information
+            described on this page. You can reach us at the address under
+            Contact below.
+          </p>
+        </section>
 
         <section style={sectionStyle}>
           <h2 style={headingStyle}>The short version</h2>
@@ -51,7 +61,8 @@ export default function PrivacyPage() {
             fetch Scripture from our servers, load the website home page&apos;s
             portfolio total, send a message through the contact form on our
             website, or buy Pro. Versions 1.2.6 and earlier of the iPhone app
-            also sent quiz results. Each is described below.
+            also sent quiz results. Each is described below. We do not sell
+            your personal information or use it for advertising.
           </p>
         </section>
 
@@ -146,8 +157,9 @@ export default function PrivacyPage() {
           <p style={textStyle}>
             Our server&apos;s code stores your message, your email address if you gave one,
             the label, the time it arrived, and your IP address. It keeps them
-            in private storage with Vercel, our hosting provider. The code
-            does not delete messages automatically. Depending on how the server
+            in private storage with Vercel, our hosting provider. We keep
+            messages until you ask us to delete them; the code does not delete
+            them automatically. Depending on how the server
             is set up, it may also alert us when a message arrives: by push
             notification, which includes the start of your message, or by
             email through Resend, an email service, which includes your message
