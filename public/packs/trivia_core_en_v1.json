@@ -2577,7 +2577,7 @@
         "Roman soldiers"
       ],
       "correctIndex": 1,
-      "explanation": "Some Jews opposed Paul and brought him before the judgment seat, as described in Acts 18:12, which led to his defense before Gallio.",
+      "explanation": "The Jews rose up against Paul and brought him before the judgment seat (Acts 18:12), but Gallio refused to judge the matter (18:14-16).",
       "refStart": "Acts 18:12",
       "refEnd": "Acts 18:17"
     },
@@ -3717,9 +3717,9 @@
         "Herod"
       ],
       "correctIndex": 1,
-      "explanation": "Festus is the Roman governor who addresses Paul in Acts 25:1-4, as he takes over the case from Felix.",
+      "explanation": "Festus came into the province (Acts 25:1) and later answered Paul at Caesarea, “To Caesar you shall go” (25:9-12).",
       "refStart": "Acts 25:1",
-      "refEnd": "Acts 25:3"
+      "refEnd": "Acts 25:12"
     },
     {
       "id": "acts-25-2",
@@ -5851,13 +5851,13 @@
       "sources": [],
       "text": "What did Jesus teach about prayer and forgiveness in this chapter?",
       "options": [
-        "Pray often and forgive others",
+        "Pray believing and forgive others",
         "Pray loudly in public",
         "Fast regularly",
         "Ignore others' faults"
       ],
       "correctIndex": 0,
-      "explanation": "Jesus teaches that prayer should be accompanied by forgiving others to ensure our own prayers are heard (verse 25).",
+      "explanation": "Mark 11:24-25: believe when you pray, and forgive anyone you have something against, so that your Father in heaven may also forgive your transgressions.",
       "refStart": "Mark 11:24",
       "refEnd": "Mark 11:25"
     },
@@ -8997,7 +8997,7 @@
         "Construction of a new altar"
       ],
       "correctIndex": 0,
-      "explanation": "The arrival was marked by joyful celebration, with David singing and offering sacrifices (verse 28).",
+      "explanation": "All Israel brought up the ark with shouting, cornets, trumpets, cymbals, and harps (verse 28), and seven bulls and seven rams were sacrificed (verse 26).",
       "refStart": "1 Chronicles 15:25",
       "refEnd": "1 Chronicles 15:28"
     },
@@ -10089,7 +10089,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was David instructed to do to complete the altar and stop the plague?",
+      "text": "What did David do on the altar at Ornan's threshing floor before the plague was stopped?",
       "options": [
         "Offer sacrifices",
         "Use incense",
@@ -10097,7 +10097,7 @@
         "Pour out water"
       ],
       "correctIndex": 0,
-      "explanation": "God instructed David to offer burnt sacrifices on the altar to stop the plague (verse 26).",
+      "explanation": "1 Chronicles 21:26-27: David offered burnt offerings and peace offerings and called on the LORD, who answered by fire; then the angel put his sword back into its sheath.",
       "refStart": "1 Chronicles 21:26",
       "refEnd": "1 Chronicles 21:27"
     },
@@ -12557,7 +12557,7 @@
         "They received blessings"
       ],
       "correctIndex": 2,
-      "explanation": "Verse 10 mentions that those who tested God and fell in the wilderness were destroyed, emphasizing consequences of disobedience.",
+      "explanation": "Verse 5 says they were overthrown in the wilderness; verses 9-10 say some who tested perished by the serpents and some who grumbled perished by the destroyer.",
       "refStart": "1 Corinthians 10:5",
       "refEnd": "1 Corinthians 10:10"
     },
@@ -13589,15 +13589,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Paul say about the wisdom of this age compared to God's wisdom?",
+      "text": "In 1 Corinthians 2:6, what does Paul say about the rulers of this world?",
       "options": [
-        "It is superior",
-        "It is understanding divine mysteries",
-        "It is fading and foolish",
-        "It is eternal"
+        "They are superior",
+        "They understand God's hidden wisdom",
+        "They are coming to nothing",
+        "They are eternal"
       ],
       "correctIndex": 2,
-      "explanation": "Paul states that the wisdom of this age is foolishness to God and is temporary (verse 6-7).",
+      "explanation": "1 Corinthians 2:6: Paul speaks a wisdom not of the rulers of this world, who are coming to nothing; 2:8 adds that none of them knew God's hidden wisdom.",
       "refStart": "1 Corinthians 2:6",
       "refEnd": "1 Corinthians 2:8"
     },
@@ -17777,9 +17777,9 @@
         "He prayed for guidance"
       ],
       "correctIndex": 0,
-      "explanation": "Ahab dismissed Micaiah’s warning, expressing his preference to listen to the prophets who favored going into battle (verse 13-15).",
+      "explanation": "Ahab said he hated Micaiah because he never prophesied good about him (verse 8), and after the warning he said, “Didn't I tell you that he would not prophesy good concerning me, but evil?” (verse 18).",
       "refStart": "1 Kings 22:8",
-      "refEnd": "1 Kings 22:15"
+      "refEnd": "1 Kings 22:18"
     },
     {
       "id": "1_kings-22-4",
@@ -20077,9 +20077,9 @@
         "He sought Samuel's advice"
       ],
       "correctIndex": 1,
-      "explanation": "Saul responded with immediate action by assembling an army to defend Jabesh Gilead (verses 4-6).",
-      "refStart": "1 Samuel 11:4",
-      "refEnd": "1 Samuel 11:6"
+      "explanation": "God's Spirit came on Saul (verse 6); he sent pieces of oxen throughout Israel, and the people came out as one man and were counted at Bezek (verses 7-8).",
+      "refStart": "1 Samuel 11:6",
+      "refEnd": "1 Samuel 11:8"
     },
     {
       "id": "1_samuel-11-3",
@@ -27937,9 +27937,9 @@
         "By citing previous kings"
       ],
       "correctIndex": 1,
-      "explanation": "In verse 7, Jehoshaphat reminds judges that they serve the Lord, who is their judge, to encourage righteous judgment in reverence to God.",
-      "refStart": "2 Chronicles 19:7",
-      "refEnd": "2 Chronicles 19:9"
+      "explanation": "Jehoshaphat told the judges, \"You don't judge for man, but for the LORD; and he is with you in the judgment\" (2 Chronicles 19:6).",
+      "refStart": "2 Chronicles 19:6",
+      "refEnd": "2 Chronicles 19:7"
     },
     {
       "id": "2_chronicles-19-5",
@@ -29437,7 +29437,7 @@
         "They withdrew peacefully"
       ],
       "correctIndex": 1,
-      "explanation": "The chapter states that the enemies of Judah defeated them and took captives, especially the Edomites and Philistines (verses 5-6, 17).",
+      "explanation": "The king of Syria carried away a great multitude of captives to Damascus, and Pekah killed 120,000 in Judah in one day (2 Chronicles 28:5-6).",
       "refStart": "2 Chronicles 28:5",
       "refEnd": "2 Chronicles 28:6"
     },
@@ -30049,17 +30049,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What did Hezekiah instruct the priests to do with the large heaps of offerings?",
+      "text": "What did Hezekiah command the people in Jerusalem to do in 2 Chronicles 31:4?",
       "options": [
-        "Sell them in markets",
-        "Use them for building projects",
-        "Set them aside for the priests and Levites",
-        "Return them to the people"
+        "Sell their goods in the markets",
+        "Give money for building projects",
+        "Give the portion of the priests and the Levites",
+        "Return home to their cities"
       ],
       "correctIndex": 2,
-      "explanation": "Verses 4-5 show Hezekiah’s instruction for the offerings to be allocated to the priests and levites for their sustenance and duties.",
+      "explanation": "\"He commanded the people who lived in Jerusalem to give the portion of the priests and the Levites, that they might give themselves to the LORD's law\" (2 Chronicles 31:4).",
       "refStart": "2 Chronicles 31:4",
-      "refEnd": "2 Chronicles 31:10"
+      "refEnd": "2 Chronicles 31:5"
     },
     {
       "id": "2_chronicles-31-4",
@@ -30097,9 +30097,9 @@
         "He left it to the priests alone"
       ],
       "correctIndex": 1,
-      "explanation": "Hezekiah appointed officials and priests to oversee and manage the offerings, as seen in verses 2 and 4.",
+      "explanation": "Hezekiah appointed the divisions of the priests and Levites (31:2), and overseers served under Conaniah and Shimei \"by the appointment of Hezekiah the king\" (2 Chronicles 31:12-13).",
       "refStart": "2 Chronicles 31:2",
-      "refEnd": "2 Chronicles 31:5"
+      "refEnd": "2 Chronicles 31:13"
     },
     {
       "id": "2_chronicles-31-6",
@@ -30912,12 +30912,12 @@
       "text": "What attitude did the leaders and people have towards God's messengers in this chapter?",
       "options": [
         "They listened and repented",
-        "They ignored and persecuted them",
+        "They mocked and scoffed at them",
         "They eagerly received them",
         "They kept them in exile"
       ],
       "correctIndex": 1,
-      "explanation": "The chapter indicates that the leaders and people repeatedly mocked, despised, and persecuted God's messengers (verses 15-16).",
+      "explanation": "They mocked the messengers of God, despised his words, and scoffed at his prophets (2 Chronicles 36:16).",
       "refStart": "2 Chronicles 36:15",
       "refEnd": "2 Chronicles 36:16"
     },
@@ -31597,9 +31597,9 @@
         "To honor local tribes"
       ],
       "correctIndex": 1,
-      "explanation": "Verse 6 emphasizes that Solomon's goal was to strengthen the defenses and control over the land of Judah and Israel.",
-      "refStart": "2 Chronicles 8:6",
-      "refEnd": "2 Chronicles 8:10"
+      "explanation": "Solomon built fortified cities with walls, gates, and bars, plus storage cities and cities for his chariots and horsemen (2 Chronicles 8:5-6).",
+      "refStart": "2 Chronicles 8:5",
+      "refEnd": "2 Chronicles 8:6"
     },
     {
       "id": "2_chronicles-8-5",
@@ -32149,16 +32149,16 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to 2 Corinthians 10, what is the main purpose of Paul’s weapons and authority?",
+      "text": "According to 2 Corinthians 10:8, for what purpose did the Lord give Paul his authority?",
       "options": [
-        "To persuade and build up believers",
+        "For building them up, not for casting them down",
         "To dominate opponents spiritually",
         "To establish personal fame",
         "To enforce legal rules"
       ],
       "correctIndex": 0,
-      "explanation": "Paul’s weapons and authority are meant for persuading and building up believers, not for self-exaltation or domination (verses 4–5, 8), focusing on spiritual correction and encouragement.",
-      "refStart": "2 Corinthians 10:4",
+      "explanation": "\"Our authority, which the Lord gave for building you up and not for casting you down\" (2 Corinthians 10:8).",
+      "refStart": "2 Corinthians 10:8",
       "refEnd": "2 Corinthians 10:8"
     },
     {
@@ -34497,7 +34497,7 @@
         "He was one of Joash's tutors"
       ],
       "correctIndex": 2,
-      "explanation": "Jehoiada was the priest who orchestrated the safe hiding of Joash and helped lead the uprising against Athaliah, guiding Joash during his early reign (2 Kings 11:4-12).",
+      "explanation": "In the seventh year Jehoiada made a covenant with the captains, showed them the king's son, and brought him out and crowned him (2 Kings 11:4-12).",
       "refStart": "2 Kings 11:4",
       "refEnd": "2 Kings 11:12"
     },
@@ -35597,7 +35597,7 @@
         "He counseled to seek help from other nations"
       ],
       "correctIndex": 1,
-      "explanation": "Isaiah assured Hezekiah that God had heard his prayer and that Sennacherib would not enter Jerusalem (2 Kings 19:6-7, 20).",
+      "explanation": "Isaiah said, \"Don't be afraid of the words that you have heard... I will cause him to fall by the sword in his own land\" (2 Kings 19:6-7).",
       "refStart": "2 Kings 19:6",
       "refEnd": "2 Kings 19:7"
     },
@@ -37653,12 +37653,12 @@
       "options": [
         "That Hazael would be a great king",
         "That Hazael would bring peace to Israel",
-        "That Hazael would become king and execute vengeance",
+        "That Hazael would become king of Syria and do great evil to Israel",
         "That Hazael would leave Israel in peace"
       ],
       "correctIndex": 2,
-      "explanation": "Elisha prophesied that Hazael would become king of Aram and would inflict vengeance on Israel (verse 13).",
-      "refStart": "2 Kings 8:13",
+      "explanation": "Elisha wept, \"Because I know the evil that you will do to the children of Israel,\" and said, \"The LORD has shown me that you will be king over Syria\" (2 Kings 8:12-13).",
+      "refStart": "2 Kings 8:12",
       "refEnd": "2 Kings 8:14"
     },
     {
@@ -41209,15 +41209,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was David's response when they anointed him king over Israel?",
+      "text": "What did King David do with the elders of Israel at Hebron?",
       "options": [
-        "He refused at first",
-        "He accepted freely",
-        "He mourned",
-        "He sought God's direction"
+        "He refused the crown at first",
+        "He made a covenant with them before the LORD",
+        "He sent them home",
+        "He mourned for Saul"
       ],
       "correctIndex": 1,
-      "explanation": "David was made king over all Israel, and he became their leader from that day forward (2 Samuel 5:3-4).",
+      "explanation": "King David made a covenant with them in Hebron before the LORD; and they anointed David king over Israel (2 Samuel 5:3).",
       "refStart": "2 Samuel 5:3",
       "refEnd": "2 Samuel 5:4"
     },
@@ -42972,12 +42972,12 @@
       "text": "How does Paul describe his situation at the time of writing 2 Timothy 4?",
       "options": [
         "He is in comfortable exile",
-        "He is chained in prison",
+        "He is about to depart, having finished the course",
         "He is traveling freely",
         "He is with other apostles"
       ],
       "correctIndex": 1,
-      "explanation": "Paul states in 2 Timothy 4:6 that he is being poured out like a drink offering and is about to depart, indicating he is in prison awaiting execution.",
+      "explanation": "\"For I am already being offered, and the time of my departure has come. I have fought the good fight. I have finished the course\" (2 Timothy 4:6-7).",
       "refStart": "2 Timothy 4:6",
       "refEnd": "2 Timothy 4:8"
     },
@@ -47849,15 +47849,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What purpose do Israelites serve by gathering tithes in Deuteronomy 14?",
+      "text": "According to Deuteronomy 14:28-29, who were to eat the third-year tithe stored within the gates?",
       "options": [
-        "To support the priests and Levites",
-        "To build temples",
-        "To purchase land",
-        "To fund warfare"
+        "The Levite, the foreigner, the fatherless, and the widow",
+        "The king and his officers",
+        "The army before battle",
+        "The merchants of the city"
       ],
       "correctIndex": 0,
-      "explanation": "Deuteronomy 14 instructs Israelites to set aside tithes to support the Levites and contribute to the celebration before God.",
+      "explanation": "The Levite, the foreigner living among you, the fatherless, and the widow who are within your gates shall come, and shall eat and be satisfied (Deuteronomy 14:29).",
       "refStart": "Deuteronomy 14:27",
       "refEnd": "Deuteronomy 14:29"
     },
@@ -51857,7 +51857,7 @@
         "To share their faith"
       ],
       "correctIndex": 1,
-      "explanation": "Deuteronomy 7 instructs the Israelites to completely destroy the nations' idols and avoid intermarriage with them, emphasizing total removal of their influence (Deuteronomy 7:2-4).",
+      "explanation": "'You shall utterly destroy them. You shall make no covenant with them, nor show mercy to them' (Deuteronomy 7:2); verses 3-4 forbid intermarriage with them.",
       "refStart": "Deuteronomy 7:1",
       "refEnd": "Deuteronomy 7:10"
     },
@@ -53009,7 +53009,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to Ecclesiastes 2:17, how did the author feel about the fate of the wise and the fool?",
+      "text": "According to Ecclesiastes 2:16, how did the author feel about the fate of the wise and the fool?",
       "options": [
         "The wise and fool alike die",
         "The wise will inherit the earth",
@@ -53017,7 +53017,7 @@
         "Wisdom guarantees longevity"
       ],
       "correctIndex": 0,
-      "explanation": "Ecclesiastes 2:16-17 states that both the wise and the fool die, emphasizing that death is the great equalizer regardless of wisdom.",
+      "explanation": "'The wise man must die just like the fool!' (Ecclesiastes 2:16).",
       "refStart": "Ecclesiastes 2:12",
       "refEnd": "Ecclesiastes 2:17"
     },
@@ -61505,7 +61505,7 @@
         "He was the leader of the Israelite army"
       ],
       "correctIndex": 1,
-      "explanation": "Exodus 37:1 states that Bezalel was appointed by God to craft the ark and other sacred objects, highlighting his role as a skilled artisan and leader in craftsmanship.",
+      "explanation": "Exodus 37:1 says 'Bezalel made the ark of acacia wood,' and the chapter goes on to describe him making the mercy seat and cherubim, showing his role as the craftsman of these objects.",
       "refStart": "Exodus 37:1",
       "refEnd": "Exodus 37:9"
     },
@@ -65740,12 +65740,12 @@
       "text": "How does Ezekiel describe the destruction of Tyre in this chapter?",
       "options": [
         "A peaceful decline",
-        "Harsh storm and siege",
+        "A siege by many nations",
         "Sudden fire",
         "Internal rebellion"
       ],
       "correctIndex": 1,
-      "explanation": "Ezekiel describes Tyre's destruction using imagery of a siege and devastation, indicating a violent and comprehensive downfall, as seen in verses about ships being broken and city being wrecked.",
+      "explanation": "God will bring many nations against Tyre 'as the sea causes its waves to come up' (26:3); the enemy will make forts, cast up a mound, and break down her walls and towers (Ezekiel 26:8-12).",
       "refStart": "Ezekiel 26:3",
       "refEnd": "Ezekiel 26:14"
     },
@@ -66565,7 +66565,7 @@
         "They will be honored more"
       ],
       "correctIndex": 0,
-      "explanation": "Ezekiel 30:13 states that Egypt's idols and altars will be shattered, symbolizing the destruction of false worship and the dominance of God's judgment.",
+      "explanation": "'I will also destroy the idols, and I will cause the images to cease from Memphis' (Ezekiel 30:13).",
       "refStart": "Ezekiel 30:13",
       "refEnd": "Ezekiel 30:19"
     },
@@ -68645,7 +68645,7 @@
         "They are decorative features"
       ],
       "correctIndex": 1,
-      "explanation": "Ezekiel 42 emphasizes that these chambers are designed for storing temple utensils and for priestly activities, supporting the functioning of the temple worship.",
+      "explanation": "The north and south rooms are holy rooms where the priests eat the most holy things and lay them up, with the meal, sin, and trespass offerings (Ezekiel 42:13), and change their garments (42:14).",
       "refStart": "Ezekiel 42:1",
       "refEnd": "Ezekiel 42:14"
     },
@@ -68817,7 +68817,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "In Ezekiel 44, who is allowed to enter the inner court?",
+      "text": "According to Ezekiel 44:15-16, who shall enter God's sanctuary and come near to his table?",
       "options": [
         "The Zadokite priests",
         "All descendants of Levi",
@@ -68825,8 +68825,8 @@
         "The elders of Israel"
       ],
       "correctIndex": 0,
-      "explanation": "Ezekiel 44:15 specifies that only the Zadokite priests, who remained faithful, are permitted to enter the inner court and perform duties there.",
-      "refStart": "Ezekiel 44:1",
+      "explanation": "The Levitical priests, the sons of Zadok, \"shall enter into my sanctuary, and they shall come near to my table, to minister to me\" (Ezekiel 44:15-16).",
+      "refStart": "Ezekiel 44:15",
       "refEnd": "Ezekiel 44:16"
     },
     {
@@ -69157,7 +69157,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is the rule for the prince when entering and leaving the temple area?",
+      "text": "According to Ezekiel 46:1-8, how does the prince enter and leave on the Sabbath and the new moon?",
       "options": [
         "He enters through the north gate and leaves through the south",
         "He may enter freely at any gate",
@@ -69165,9 +69165,9 @@
         "He must enter through the front gate only"
       ],
       "correctIndex": 2,
-      "explanation": "Ezekiel 46:2, 12 states that the prince enters through the east gate and departs the same way, signifying his special role and access.",
+      "explanation": "The prince enters by the porch of the inner court's east gate (Ezekiel 46:1-2), and \"he shall go out by its way\" (Ezekiel 46:8).",
       "refStart": "Ezekiel 46:1",
-      "refEnd": "Ezekiel 46:2"
+      "refEnd": "Ezekiel 46:8"
     },
     {
       "id": "ezekiel-46-4",
@@ -69537,17 +69537,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "In Ezekiel 48, what is the entire land described as?",
+      "text": "According to Ezekiel 48:29, how is the land to be divided to the tribes of Israel?",
       "options": [
-        "A large wilderness",
-        "A boundary for worship",
-        "A restored and holy land",
-        "A city centered community"
+        "By lot, for inheritance",
+        "By the prince's choice",
+        "By purchase",
+        "By the size of each army"
       ],
-      "correctIndex": 2,
-      "explanation": "The chapter depicts the land as a restored, holy territory designated for God's people, reflecting divine blessing and order.",
-      "refStart": "Ezekiel 48:1",
-      "refEnd": "Ezekiel 48:35"
+      "correctIndex": 0,
+      "explanation": "\"This is the land which you shall divide by lot to the tribes of Israel for inheritance\" (Ezekiel 48:29).",
+      "refStart": "Ezekiel 48:29",
+      "refEnd": "Ezekiel 48:29"
     },
     {
       "id": "ezekiel-48-8",
@@ -70817,17 +70817,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What did the older generation compare the new foundation to?",
+      "text": "What had the old men who wept at the laying of the foundation seen (Ezra 3:12)?",
       "options": [
         "A great victory",
-        "The foundation of the old temple",
-        "A new beginning",
+        "The first house",
+        "A vision of the new temple",
         "A sign of disaster"
       ],
       "correctIndex": 1,
-      "explanation": "Ezra 3:12 describes how some elders remembered and compared the new foundation to the old temple’s foundation, expressing nostalgia.",
-      "refStart": "Ezra 3:10",
-      "refEnd": "Ezra 3:13"
+      "explanation": "\"The old men who had seen the first house, when the foundation of this house was laid before their eyes, wept with a loud voice\" (Ezra 3:12).",
+      "refStart": "Ezra 3:12",
+      "refEnd": "Ezra 3:12"
     },
     {
       "id": "ezra-3-6",
@@ -70905,9 +70905,9 @@
         "Exiled Babylonians"
       ],
       "correctIndex": 0,
-      "explanation": "In Ezra 4:1-2, adversaries of Judah and Benjamin approached the leaders, offering help to rebuild the temple, but they were rejected because they did not share the same faith.",
+      "explanation": "In Ezra 4:1-2, the adversaries of Judah and Benjamin came to Zerubbabel and the heads of fathers' households, saying, \"Let us build with you\"; the leaders refused them (Ezra 4:3).",
       "refStart": "Ezra 4:1",
-      "refEnd": "Ezra 4:2"
+      "refEnd": "Ezra 4:3"
     },
     {
       "id": "ezra-4-2",
@@ -71600,12 +71600,12 @@
       "text": "How does Ezra respond upon learning about the people's sins?",
       "options": [
         "He rejoices",
-        "He prays and weeps",
+        "He falls on his knees and prays",
         "He ignores it",
         "He seeks military action"
       ],
       "correctIndex": 1,
-      "explanation": "Ezra responds with prayer and weeping over the sins of the people (verse 5-6), showing his deep remorse and concern.",
+      "explanation": "At the evening offering Ezra fell on his knees, spread out his hands to the LORD, and prayed, confessing the people's guilt (Ezra 9:5-6).",
       "refStart": "Ezra 9:5",
       "refEnd": "Ezra 9:15"
     },
@@ -72679,7 +72679,7 @@
       "sources": [],
       "text": "What was created on the first day according to Genesis 1?",
       "options": [
-        "Light and darkness",
+        "Light, divided from the darkness",
         "Sky and sea",
         "Plants and animals",
         "Humans"
@@ -74705,7 +74705,7 @@
         "He was mistaken"
       ],
       "correctIndex": 1,
-      "explanation": "Abraham feared for his life, fearing that he might be killed because of Sarah’s beauty, which is explained in Genesis 20:11.",
+      "explanation": "Abraham said, \"Surely the fear of God is not in this place. They will kill me for my wife's sake\" (Genesis 20:11).",
       "refStart": "Genesis 20:11",
       "refEnd": "Genesis 20:11"
     },
@@ -75137,15 +75137,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is Abraham's main reason for insisting on paying for the land?",
+      "text": "How much silver did Abraham weigh out to Ephron for the field (Genesis 23:16)?",
       "options": [
-        "To honor the owner",
-        "To avoid dispute and ensure legality",
-        "Because he had excess wealth",
-        "To show humility"
+        "Fifty shekels",
+        "One hundred shekels",
+        "Four hundred shekels",
+        "One thousand shekels"
       ],
-      "correctIndex": 1,
-      "explanation": "Abraham wants to ensure the land’s transaction is legally binding and free from dispute, as indicated by his emphasis on paying the full price (verses 13-16).",
+      "correctIndex": 2,
+      "explanation": "Abraham weighed to Ephron the silver he had named, four hundred shekels of silver, according to the current merchants' standard (Genesis 23:16).",
       "refStart": "Genesis 23:13",
       "refEnd": "Genesis 23:16"
     },
@@ -76985,9 +76985,9 @@
         "Request to trade"
       ],
       "correctIndex": 2,
-      "explanation": "Shechem expresses a desire to marry Dinah and makes a proposal to Jacob and his sons (Genesis 34:4).",
-      "refStart": "Genesis 34:4",
-      "refEnd": "Genesis 34:4"
+      "explanation": "Shechem said to her father and to her brothers, \"Ask me a great amount for a dowry, and I will give whatever you ask of me, but give me the young lady as a wife\" (Genesis 34:11-12).",
+      "refStart": "Genesis 34:11",
+      "refEnd": "Genesis 34:12"
     },
     {
       "id": "genesis-34-5",
@@ -78545,7 +78545,7 @@
         "He sent them away immediately"
       ],
       "correctIndex": 1,
-      "explanation": "Joseph expressed joy and prepared a meal for his brothers when they arrived with Benjamin (Genesis 43:16-17).",
+      "explanation": "When Joseph saw Benjamin with them, he told his steward to bring the men into the house and prepare a meal, for they would dine with him at noon (Genesis 43:16-17).",
       "refStart": "Genesis 43:16",
       "refEnd": "Genesis 43:17"
     },
@@ -79357,15 +79357,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What significance does Jacob place on the blessing of Ephraim and Manasseh?",
+      "text": "What did Jacob tell Joseph God would do for him (Genesis 48:21)?",
       "options": [
-        "It signifies the transfer of land",
-        "It underscores God's promise to Israel",
-        "It represents family unity",
-        "It establishes political authority"
+        "Make him king over Egypt",
+        "Be with him and bring him again to the land of his fathers",
+        "Give him rest in Goshen forever",
+        "Send him back to Haran"
       ],
       "correctIndex": 1,
-      "explanation": "Jacob's blessing with God's guidance emphasizes God's ongoing promise and covenant with Israel and his descendants (Genesis 48:21).",
+      "explanation": "\"Behold, I am dying, but God will be with you, and bring you again to the land of your fathers\" (Genesis 48:21).",
       "refStart": "Genesis 48:21",
       "refEnd": "Genesis 48:21"
     },
@@ -80065,7 +80065,7 @@
         "Gather the elders"
       ],
       "correctIndex": 0,
-      "explanation": "Genesis 7:1 states that Noah was instructed to bring his family and animals into the ark, along with provisions, to survive the flood.",
+      "explanation": "The LORD told Noah to come into the ship with all his household, taking seven pairs of every clean animal and two of the unclean (Genesis 7:1-3).",
       "refStart": "Genesis 7:1",
       "refEnd": "Genesis 7:5"
     },
@@ -81157,7 +81157,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Haggai 2:6-7 say about the future when the new temple is completed?",
+      "text": "What does Haggai 2:6-9 say about the future of the new temple?",
       "options": [
         "A new heaven and earth will be established",
         "The glory of this latter house will surpass the former",
@@ -82657,17 +82657,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "Which phrase describes Christ’s role as a high priest in Hebrews 5?",
+      "text": "According to Hebrews 5:7, what did Christ offer up in the days of his flesh?",
       "options": [
-        "He offers prayers and sacrifices",
-        "He judges the living and the dead",
-        "He teaches the law",
-        "He leads military campaigns"
+        "Prayers and petitions with strong crying and tears",
+        "Burnt offerings at the temple",
+        "Gold and frankincense",
+        "A tenth of the plunder"
       ],
       "correctIndex": 0,
-      "explanation": "Hebrews 5 highlights that Christ, as a high priest, offers both prayers and sacrifices for the people, bridging humanity and God.",
+      "explanation": "\"He, in the days of his flesh, having offered up prayers and petitions with strong crying and tears to him who was able to save him from death\" (Hebrews 5:7).",
       "refStart": "Hebrews 5:7",
-      "refEnd": "Hebrews 5:10"
+      "refEnd": "Hebrews 5:7"
     },
     {
       "id": "hebrews-6-1",
@@ -84617,15 +84617,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Hosea say about the impact of Israel’s unfaithfulness on God’s relationship with them?",
+      "text": "According to Hosea 4:3, what happens to the land because of Israel's sins?",
       "options": [
-        "God remains patient and forgiving",
-        "God is angry but will not abandon them",
-        "The land mourns and curses come upon it",
-        "God turns away from Israel entirely"
+        "It yields a double harvest",
+        "It is given to Judah",
+        "It mourns, and those who dwell in it waste away",
+        "It is flooded by the sea"
       ],
       "correctIndex": 2,
-      "explanation": "Hosea 4:3 indicates that the land mourns because of bloodshed and unfaithfulness, reflecting God's grief and the consequences of Israel's sin.",
+      "explanation": "\"Therefore the land will mourn, and everyone who dwells in it will waste away\" (Hosea 4:3).",
       "refStart": "Hosea 4:1",
       "refEnd": "Hosea 4:3"
     },
@@ -86105,7 +86105,7 @@
         "They will change colors"
       ],
       "correctIndex": 2,
-      "explanation": "Verses 10 and 13 mention the stars being darkened as part of the cosmic signs accompanying God's judgment on Babylon.",
+      "explanation": "\"For the stars of the sky and its constellations will not give their light\" (Isaiah 13:10).",
       "refStart": "Isaiah 13:10",
       "refEnd": "Isaiah 13:13"
     },
@@ -87385,7 +87385,7 @@
         "Forty days"
       ],
       "correctIndex": 1,
-      "explanation": "Isaiah's act is a sign for three years, representing the duration of shame for Egypt and Cush (verse 3).",
+      "explanation": "\"My servant Isaiah has walked naked and barefoot three years for a sign and a wonder concerning Egypt and concerning Ethiopia\" (Isaiah 20:3).",
       "refStart": "Isaiah 20:3",
       "refEnd": "Isaiah 20:4"
     },
@@ -87445,7 +87445,7 @@
         "It symbolized the prophet's humility"
       ],
       "correctIndex": 1,
-      "explanation": "The act served as a visual sign to Israel and surrounding nations about the shame that would come upon Egypt and Cush, lasting three years (verse 3).",
+      "explanation": "Isaiah's three years naked and barefoot were a sign that the king of Assyria would lead away the captives of Egypt and Ethiopia in shame (Isaiah 20:3-4).",
       "refStart": "Isaiah 20:3",
       "refEnd": "Isaiah 20:4"
     },
@@ -87597,15 +87597,15 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Isaiah see in the vision in Isaiah 21:3-4?",
+      "text": "How does Isaiah describe his reaction to the vision in Isaiah 21:3-4?",
       "options": [
         "Joyful celebration",
-        "Sighs of despair and fainting",
-        "A peaceful night",
-        "The glory of the Lord"
+        "Anguish, pain and trembling",
+        "A peaceful calm",
+        "Bold confidence"
       ],
       "correctIndex": 1,
-      "explanation": "Isaiah describes sighing and fainting, indicating deep distress and sorrow as part of the vision of coming judgment.",
+      "explanation": "\"My thighs are filled with anguish. Pains have seized me... The twilight that I desired has been turned into trembling for me\" (Isaiah 21:3-4).",
       "refStart": "Isaiah 21:3",
       "refEnd": "Isaiah 21:4"
     },
@@ -87797,16 +87797,16 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What overall message does Isaiah 22 convey about humility and authority?",
+      "text": "What overall message does Isaiah 22:15-25 convey about authority?",
       "options": [
         "Humility leads to downfall",
-        "Divine authority is given to those who serve humbly",
+        "God gives and removes positions of authority",
         "Only kings deserve trust",
         "Arrogance is rewarded by God"
       ],
       "correctIndex": 1,
-      "explanation": "The chapter emphasizes that true authority comes from God and is connected to humility, warning against arrogance and self-exaltation (verses 15-25).",
-      "refStart": "Isaiah 22:22",
+      "explanation": "God thrusts Shebna from his office and gives it to Eliakim (Isaiah 22:19-21), yet even the nail fastened in a sure place will give way (Isaiah 22:25).",
+      "refStart": "Isaiah 22:15",
       "refEnd": "Isaiah 22:25"
     },
     {
@@ -88665,7 +88665,7 @@
         "They will stand firm"
       ],
       "correctIndex": 2,
-      "explanation": "Isaiah 28:15 warns that relying on false counsel leads to destruction, contrasting with the righteous foundation offered by God.",
+      "explanation": "Those who \"made lies our refuge\" (Isaiah 28:15) will see the hail sweep away the refuge of lies and will be trampled down (Isaiah 28:17-18).",
       "refStart": "Isaiah 28:15",
       "refEnd": "Isaiah 28:18"
     },
@@ -88845,7 +88845,7 @@
         "It will escape judgment"
       ],
       "correctIndex": 2,
-      "explanation": "Isaiah indicates that the pride of the city will be humbled, and it will be brought low before being restored (Isaiah 29:4).",
+      "explanation": "\"You will be brought down, and will speak out of the ground. Your speech will mumble out of the dust\" (Isaiah 29:4).",
       "refStart": "Isaiah 29:4",
       "refEnd": "Isaiah 29:6"
     },
@@ -88977,17 +88977,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Isaiah predict will happen to the leaders and elders of Jerusalem?",
+      "text": "According to Isaiah 3:5, what will happen among the people of Jerusalem?",
       "options": [
         "They will be honored",
-        "They will be humbled and oppressed",
+        "They will be oppressed, everyone by another",
         "They will flee to other lands",
         "They will repent and return"
       ],
       "correctIndex": 1,
-      "explanation": "Isaiah 3 prophesies that the leaders and elders will suffer shame and distress because of the nation's rebellion, as described in verses 5-6.",
+      "explanation": "\"The people will be oppressed, everyone by another, and everyone by his neighbor\" (Isaiah 3:5).",
       "refStart": "Isaiah 3:5",
-      "refEnd": "Isaiah 3:7"
+      "refEnd": "Isaiah 3:5"
     },
     {
       "id": "isaiah-3-6",
@@ -88997,7 +88997,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "According to Isaiah 3, what is the reaction God will have toward Jerusalem’s pride?",
+      "text": "According to Isaiah 3:16-17, how will the LORD respond to the arrogance of the daughters of Zion?",
       "options": [
         "He will bless them",
         "He will humble them",
@@ -89005,9 +89005,9 @@
         "He will strengthen their pride"
       ],
       "correctIndex": 1,
-      "explanation": "Isaiah 3 indicates that God's punishment will result in humbling Jerusalem’s pride, leading to downfall and shame (verses 5-7).",
-      "refStart": "Isaiah 3:5",
-      "refEnd": "Isaiah 3:6"
+      "explanation": "Because \"the daughters of Zion are arrogant,\" \"the Lord brings sores on the crown of the head of the women of Zion, and the LORD will make their scalps bald\" (Isaiah 3:16-17).",
+      "refStart": "Isaiah 3:16",
+      "refEnd": "Isaiah 3:17"
     },
     {
       "id": "isaiah-3-7",
@@ -89197,17 +89197,17 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What is promised to those who wait on the Lord in Isaiah 30?",
+      "text": "According to Isaiah 30:15, what would Israel have in returning, rest, quietness and confidence?",
       "options": [
-        "Safety and strength",
+        "Salvation and strength",
         "Immediate relief from trouble",
         "Recognition by nations",
         "Wealth and prosperity"
       ],
       "correctIndex": 0,
-      "explanation": "Isaiah 30:15 encourages waiting on the Lord, promising that strength and safety will come through trust in Him.",
+      "explanation": "\"You will be saved in returning and rest. Your strength will be in quietness and in confidence\" (Isaiah 30:15).",
       "refStart": "Isaiah 30:15",
-      "refEnd": "Isaiah 30:16"
+      "refEnd": "Isaiah 30:15"
     },
     {
       "id": "isaiah-31-1",
@@ -90137,7 +90137,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What was the geographical context of this confrontation?",
+      "text": "In Isaiah 37, the confrontation was between which city and which empire?",
       "options": [
         "Jerusalem and Assyria",
         "Babylon and Persia",
@@ -90145,7 +90145,7 @@
         "Assyria and Media"
       ],
       "correctIndex": 0,
-      "explanation": "The confrontation took place in Jerusalem, with Assyria’s Sennacherib besieging the city, as described in Isaiah 37.",
+      "explanation": "Sennacherib of Assyria threatened Jerusalem, but the LORD said, \"He will not come to this city\" (Isaiah 37:33).",
       "refStart": "Isaiah 37:14",
       "refEnd": "Isaiah 37:37"
     },
@@ -90505,7 +90505,7 @@
         "It reveals Isaiah’s death"
       ],
       "correctIndex": 0,
-      "explanation": "This chapter marks the beginning of Isaiah’s prophecy about exile and future judgment, indicating a shift from comfort to warning for Judah.",
+      "explanation": "Isaiah 39:6-7 foretells that Hezekiah's treasures and sons will be carried to Babylon, introducing the exile that the following chapters address with comfort.",
       "refStart": "Isaiah 39:6",
       "refEnd": "Isaiah 39:8"
     },
@@ -90937,7 +90937,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does Isaiah 41 highlight as evidence of God's power over idols and false gods?",
+      "text": "What does Isaiah 41:24 say about the idols?",
       "options": [
         "They are powerful",
         "They can be hidden",
@@ -90945,9 +90945,9 @@
         "They are misunderstood"
       ],
       "correctIndex": 2,
-      "explanation": "God points out that idols are nothing and have no power, emphasizing His supremacy.",
-      "refStart": "Isaiah 41:7",
-      "refEnd": "Isaiah 41:20"
+      "explanation": "\"Behold, you are nothing, and your work is nothing\" (Isaiah 41:24).",
+      "refStart": "Isaiah 41:24",
+      "refEnd": "Isaiah 41:24"
     },
     {
       "id": "isaiah-41-8",
@@ -91079,13 +91079,13 @@
       "sources": [],
       "text": "How does Isaiah 42:10 describe the praise to God?",
       "options": [
-        "Shout for joy and sing the praise of the Lord",
+        "Sing a new song to the LORD, his praise from the end of the earth",
         "Be silent before the Lord",
         "Sing only in sacred places",
         "Pray quietly in your hearts"
       ],
       "correctIndex": 0,
-      "explanation": "Isaiah 42:10 calls for a loud shout and singing to the Lord, encouraging all creation to praise God's deeds and sovereignty.",
+      "explanation": "\"Sing to the LORD a new song, and his praise from the end of the earth\" (Isaiah 42:10).",
       "refStart": "Isaiah 42:10",
       "refEnd": "Isaiah 42:10"
     },
@@ -92525,7 +92525,7 @@
         "Ignore suffering"
       ],
       "correctIndex": 0,
-      "explanation": "Isaiah 50:10 encourages those who fear the Lord to trust in His name and walk in His light, emphasizing faith during difficult times.",
+      "explanation": "Isaiah 50:10: whoever fears the LORD yet 'walks in darkness and has no light, let him trust in the LORD's name, and rely on his God.'",
       "refStart": "Isaiah 50:10",
       "refEnd": "Isaiah 50:10"
     },
@@ -98685,9 +98685,9 @@
         "They will have peace in their kingship"
       ],
       "correctIndex": 2,
-      "explanation": "The chapter foretells that evil kings, like Jehoiakim and Jehoiachin, will face destruction and captivity as God's judgment (Jeremiah 22:17-19).",
+      "explanation": "Jeremiah 22:18-19: Jehoiakim will not be lamented and will be 'buried with the burial of a donkey'; verses 24-27: Coniah (Jehoiachin) will be cast out into another country and die there.",
       "refStart": "Jeremiah 22:13",
-      "refEnd": "Jeremiah 22:19"
+      "refEnd": "Jeremiah 22:27"
     },
     {
       "id": "jeremiah-22-6",
@@ -118560,7 +118560,7 @@
       "text": "What does Joshua tell the soldiers to do when attacking Ai the second time?",
       "options": [
         "Attack from the front only",
-        "Lure the city with a small force and ambush behind",
+        "Draw the city's men out by fleeing, with an ambush behind",
         "Surround the city silently at night",
         "Lay siege for several weeks"
       ],
@@ -125565,7 +125565,7 @@
         "Burnt sacrifices"
       ],
       "correctIndex": 2,
-      "explanation": "Leviticus 23:10–14 discusses the offering of firstfruits, which includes the wave offering of grain or barley during festivals like Passover and Pentecost, symbolizing gratitude for the harvest.",
+      "explanation": "Leviticus 23:10-14 commands bringing a sheaf of the first fruits of the harvest to the priest, who waves it before the LORD on the day after the Sabbath.",
       "refStart": "Leviticus 23:10",
       "refEnd": "Leviticus 23:14"
     },
@@ -151365,7 +151365,7 @@
         "By recounting the history of Israel"
       ],
       "correctIndex": 1,
-      "explanation": "Psalm 106 opens with a call to give thanks to the Lord for His steadfast love and wonderful works, emphasizing gratitude at the start (Psalm 106:1).",
+      "explanation": "Psalm 106 opens, \"Give thanks to the LORD, for he is good, for his loving kindness endures forever\" (Psalm 106:1).",
       "refStart": "Psalms 106:1",
       "refEnd": "Psalms 106:1"
     },
@@ -159119,13 +159119,13 @@
       "sources": [],
       "text": "What does the psalmist say about the Lord in Psalms 16?",
       "options": [
-        "He is his chosen portion and cup",
+        "He assigned his portion and his cup",
         "He is distant and unresponsive",
         "He is only a distant hope",
         "He is the creator he forgets"
       ],
       "correctIndex": 0,
-      "explanation": "The psalmist declares that the Lord is his chosen portion and cup, signifying full devotion and reliance (verse 5).",
+      "explanation": "\"The LORD assigned my portion and my cup. You made my lot secure\" (Psalm 16:5).",
       "refStart": "Psalms 16:5",
       "refEnd": "Psalms 16:6"
     },
@@ -159299,13 +159299,13 @@
       "sources": [],
       "text": "According to Psalm 17, what is the psalmist's confidence in God's protection?",
       "options": [
-        "God will preserve his soul from violence",
+        "God will keep him as the apple of His eye",
         "God will grant him wealth",
         "God will make him famous",
         "God will help him win battles"
       ],
       "correctIndex": 0,
-      "explanation": "In verse 8, the psalmist asks God to keep him as the apple of His eye and to hide him in the shadow of His wings, indicating trust in God's protection.",
+      "explanation": "\"Keep me as the apple of your eye. Hide me under the shadow of your wings\" (Psalm 17:8).",
       "refStart": "Psalms 17:8",
       "refEnd": "Psalms 17:9"
     },
@@ -161497,7 +161497,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "What does the psalmist seek in verse 3?",
+      "text": "What does the psalmist seek in Psalm 31:3?",
       "options": [
         "Long life",
         "God's guidance and protection",
@@ -161505,7 +161505,7 @@
         "A change of circumstances"
       ],
       "correctIndex": 1,
-      "explanation": "He asks that God guides him and sustains him, knowing God's name is a refuge (verse 3).",
+      "explanation": "Psalm 31:3: 'For you are my rock and my fortress, therefore for your name's sake lead me and guide me.'",
       "refStart": "Psalms 31:1",
       "refEnd": "Psalms 31:10"
     },
@@ -162837,7 +162837,7 @@
       "sourceType": "scripture",
       "learnMore": "",
       "sources": [],
-      "text": "From which verse does the psalmist express waiting patiently for God?",
+      "text": "In Psalm 40, in which verse does the psalmist say he waited patiently for the LORD?",
       "options": [
         "Verse 1",
         "Verse 3",
@@ -164125,7 +164125,7 @@
         "Inheritance guarantees prosperity"
       ],
       "correctIndex": 0,
-      "explanation": "Verse 11 indicates that even inheritance does not prevent death, emphasizing the fleeting nature of earthly possessions.",
+      "explanation": "Psalm 49:10: wise men die, and the fool and the senseless perish, 'and leave their wealth to others.' Inheritance cannot save from death.",
       "refStart": "Psalms 49:1",
       "refEnd": "Psalms 49:20"
     },
@@ -164205,7 +164205,7 @@
         "They are humble and repentant"
       ],
       "correctIndex": 0,
-      "explanation": "The passage states that the wicked cannot stand before God or have a place among the righteous (verse 5).",
+      "explanation": "Psalm 5:4-5: 'Evil can't live with you. The arrogant will not stand in your sight. You hate all workers of iniquity.'",
       "refStart": "Psalms 5:4",
       "refEnd": "Psalms 5:5"
     },
@@ -165885,7 +165885,7 @@
         "Peace and rest"
       ],
       "correctIndex": 0,
-      "explanation": "The psalm repeatedly asks God for deliverance and victory, such as in verse 1 where it asks for help against enemies. This shows a reliance on God's power during times of trouble.",
+      "explanation": "The psalm asks God for help and victory, as in verse 11: 'Give us help against the adversary, for the help of man is vain.' This shows reliance on God's power in trouble.",
       "refStart": "Psalms 60:1",
       "refEnd": "Psalms 60:12"
     },
@@ -167859,13 +167859,13 @@
       "sources": [],
       "text": "How does the psalmist describe his hope in Psalms 71:14?",
       "options": [
-        "In God's salvation and strength",
-        "In his own righteousness",
-        "In worldly wealth",
-        "In human wisdom"
+        "He will always hope and add to God's praise",
+        "He hopes in his own righteousness",
+        "He hopes in worldly wealth",
+        "He hopes in human wisdom"
       ],
       "correctIndex": 0,
-      "explanation": "The psalmist expresses hope in God's salvation and strength, trusting God as his confident source of help (verse 14).",
+      "explanation": "Psalm 71:14: 'But I will always hope, and will add to all of your praise.'",
       "refStart": "Psalms 71:14",
       "refEnd": "Psalms 71:14"
     },
@@ -167885,7 +167885,7 @@
         "He boasts of his strength"
       ],
       "correctIndex": 1,
-      "explanation": "The psalmist acknowledges aging but places his trust in God's ongoing support and righteousness, not fearing the process (verses 9-10).",
+      "explanation": "Psalm 71:9: 'Don't reject me in my old age. Don't forsake me when my strength fails.' The psalmist relies on God, not his own strength, as he ages.",
       "refStart": "Psalms 71:9",
       "refEnd": "Psalms 71:10"
     },
@@ -171979,15 +171979,15 @@
       "sources": [],
       "text": "According to Psalms 97, how should the righteous respond to God's reign?",
       "options": [
-        "Rejoice and shout for joy",
+        "Be glad in the LORD and give thanks",
         "Remain silent in awe",
         "Seek to impose His justice",
         "Ignore worldly troubles"
       ],
       "correctIndex": 0,
-      "explanation": "Verses 8-9 encourage those who are righteous to rejoice because God, the Lord, reigns and exalts Himself above the earth.",
-      "refStart": "Psalms 97:8",
-      "refEnd": "Psalms 97:9"
+      "explanation": "Psalm 97:12: 'Be glad in the LORD, you righteous people! Give thanks to his holy Name.'",
+      "refStart": "Psalms 97:11",
+      "refEnd": "Psalms 97:12"
     },
     {
       "id": "psalms-97-6",
@@ -180239,13 +180239,13 @@
       "sources": [],
       "text": "What does Titus 2:6 teach young men to be?",
       "options": [
-        "Self-controlled and respectful",
+        "Sober minded",
         "Bold and assertive",
         "Silent and observant",
         "Highly ambitious"
       ],
       "correctIndex": 0,
-      "explanation": "Titus 2:6 instructs young men to be temperate and have self-control in everything.",
+      "explanation": "Titus 2:6: 'Likewise, exhort the younger men to be sober minded.'",
       "refStart": "Titus 2:6",
       "refEnd": "Titus 2:7"
     },
