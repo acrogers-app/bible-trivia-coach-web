@@ -7,6 +7,14 @@ it with every release. The in-app "What's New" popup (iOS only) is keyed to
 `WHATS_NEW_VERSION` in `src/lib/gameFx.ts`: change its text and bump that value together,
 only when there is news to show. Keep `APP_VERSION` there equal to the marketing version.
 
+## [1.2.8] — 2026-12-01
+### Added
+- Learn: a new Family topic with two parent-and-child lessons, "Growing in wisdom"
+  (Luke 2:41–52, Deuteronomy 6:6–7, Ephesians 6:1–4) and "Why God made a day of rest"
+  (Genesis 2:1–3, Exodus 20:8–11, Mark 2:23–28). Each has the Scripture passage with
+  recorded narration, a short explanation, talk-together questions, an activity, a prayer,
+  a safety note for parents and a 5-question check. Approved by Allen 2026-12-01.
+
 ## [1.2.4] — 2026-07-22
 ### Fixed
 - Day picker list readable in dark mode (dark surface, light text, themed
