@@ -40,6 +40,134 @@
     { "id": "abraham", "title": "Abraham", "type": "person", "relatedTopicIds": ["faith"], "lessons": [] },
     { "id": "david", "title": "David", "type": "person", "relatedTopicIds": ["prayer"], "lessons": [] },
     { "id": "peter", "title": "Peter", "type": "person", "relatedTopicIds": ["mark"], "lessons": [] },
-    { "id": "mark", "title": "Mark", "type": "book", "relatedTopicIds": ["kingdom-of-god", "peter"], "lessons": [] }
+    { "id": "mark", "title": "Mark", "type": "book", "relatedTopicIds": ["kingdom-of-god", "peter"], "lessons": [] },
+    {
+      "id": "family",
+      "title": "Family",
+      "type": "theme",
+      "summary": "Short lessons for a parent and child to read and talk through together.",
+      "relatedTopicIds": [],
+      "lessons": [
+        {
+          "id": "family-1",
+          "title": "Growing in wisdom",
+          "passages": [
+            {
+              "start": "Luke 2:41",
+              "end": "Luke 2:52"
+            },
+            {
+              "start": "Deuteronomy 6:6",
+              "end": "Deuteronomy 6:7"
+            },
+            {
+              "start": "Ephesians 6:1",
+              "end": "Ephesians 6:4"
+            }
+          ],
+          "explanation": "Luke gives one short look at Jesus as a boy. When he was twelve, his family went to Jerusalem for the Passover, as they did every year. On the way home, Mary and Joseph realized he was not with them. After three days they found him in the temple, “sitting in the middle of the teachers, both listening to them and asking them questions” (verse 46). Then he went home to Nazareth with them and “was subject to them” (verse 51). Luke sums up those years in one line: Jesus “increased in wisdom and stature, and in favor with God and men” (verse 52). Growing up takes time. Deuteronomy 6:6–7 shows where much of that growing happens: parents talk about God’s words in ordinary moments, at home, on the road, at bedtime and in the morning. Ephesians 6:1–4 speaks to both sides of the family. Children are to obey their parents “in the Lord,” and fathers are told not to provoke their children to wrath but to “nurture them in the discipline and instruction of the Lord.”",
+          "deeper": {
+            "text": "Luke records only Jesus’ short answer in verse 49 and does not say what he and the teachers discussed, so this lesson does not guess further. Christians read “obey your parents in the Lord” (Ephesians 6:1) together with verse 4’s charge to parents, and teachers explain how the two fit in different ways. Most agree that “in the Lord” describes obedience that belongs inside loyalty to Christ, not going along with anything an adult says. If you want to go further, ask a pastor or teacher in your church how they understand these verses.",
+            "viewsDiffer": true
+          },
+          "reflectPrompt": "What is one thing you are learning to do now that you will be able to do on your own someday?",
+          "questionIds": [
+            "family-1-q1",
+            "family-1-q2",
+            "family-1-q3",
+            "family-1-q4",
+            "family-1-q5"
+          ],
+          "family": {
+            "ages": "About 6–11, with a parent",
+            "minutes": "5–10 minutes",
+            "parentIntro": "Children grow in wisdom, responsibility and confidence a little at a time, and Luke shows that Jesus grew too. Read the passages aloud together, then talk through two or three of the questions below. There are no wrong answers in the talk-together part. This week, try the activity: one real job your child learns by watching you, helping you, then doing it while you cheer them on.",
+            "safetyNote": "Obeying parents “in the Lord” never means keeping a secret that feels wrong or going along with someone who hurts or frightens them. Tell your child plainly: if anything ever feels unsafe, you can always tell me, or another trusted adult such as a teacher, a pastor or a relative. You will never be in trouble for asking for help.",
+            "discussion": [
+              "Jesus listened to the teachers and asked them questions. What is a question you would like to ask about God or the Bible?",
+              "Luke says Jesus grew in wisdom. What is something you can do now that you couldn’t do last year?",
+              "Deuteronomy 6:7 talks about home, the road, bedtime and the morning. When is the easiest time for our family to talk about God?",
+              "What is one job you would like to learn to do on your own? How could we practice it together?"
+            ],
+            "activity": {
+              "title": "Watch, help, try",
+              "intro": "Pick one real job your child is ready to learn, such as packing a lunch, feeding a pet or writing a grocery list. Choose something safe for their age, and stay close for anything with heat, sharp tools or water.",
+              "steps": [
+                "Watch: you do the job while your child watches and asks questions.",
+                "Help: do it together, taking turns with each step.",
+                "Try: your child does it while you watch and encourage."
+              ],
+              "followUp": "Afterward, ask: Which part was hardest? What could you teach someone else?"
+            },
+            "prayer": "God, thank you for our family. Help us listen to you and to each other. Help us grow in wisdom like Jesus did, one step at a time. Amen."
+          },
+          "review": {
+            "status": "approved",
+            "reviewer": "Allen Rogers",
+            "reviewedAt": "2026-12-01"
+          }
+        },
+        {
+          "id": "family-2",
+          "title": "Why God made a day of rest",
+          "passages": [
+            {
+              "start": "Genesis 2:1",
+              "end": "Genesis 2:3"
+            },
+            {
+              "start": "Exodus 20:8",
+              "end": "Exodus 20:11"
+            },
+            {
+              "start": "Mark 2:23",
+              "end": "Mark 2:28"
+            }
+          ],
+          "explanation": "At the very start of the Bible, after six days of creating, God stopped. Genesis 2:2 says “he rested on the seventh day from all his work which he had done.” God was not tired. Isaiah 40:28 says the Creator “doesn’t faint. He isn’t weary.” The Hebrew word for rested, shabath (Strong’s H7673), means to stop or cease. God stopped because his work was finished. Then “God blessed the seventh day, and made it holy” (Genesis 2:3). Rest was part of creation from the beginning, as a gift. Later, God gave his people the Sabbath command: “Remember the Sabbath day, to keep it holy” (Exodus 20:8). Six days were for work, and the seventh was for stopping. Everyone in the household rested, including children, servants, animals and visitors (verse 10). The reason God gave points back to creation: “in six days the LORD made heaven and earth ... and rested the seventh day” (verse 11). Resting copies God’s own pattern and trusts him to take care of us while we stop. In Mark 2, some religious leaders complained when Jesus’ disciples picked heads of grain on the Sabbath. Jesus answered, “The Sabbath was made for man, not man for the Sabbath” (verse 27). The day of rest was made to help people, not to be a heavy load. Jesus also invites everyone who is tired: “Come to me, all you who labor and are heavily burdened, and I will give you rest” (Matthew 11:28).",
+          "deeper": {
+            "text": "Deuteronomy 5:12–15 repeats the Sabbath command and adds another reason: Israel was to remember that they had been slaves in Egypt and that God set them free, “that your male servant and your female servant may rest as well as you” (verse 14). Christians practice rest in different ways. Some keep the Sabbath on Saturday, the seventh day. Many gather for worship on Sunday, the day Jesus rose, and treat it as a day of rest. Others believe Christ fulfills the Sabbath and that its rest can be practiced on any day. This lesson does not choose between these views. If you want to go further, ask a pastor or teacher in your church how they understand the Sabbath today.",
+            "viewsDiffer": true
+          },
+          "reflectPrompt": "What helps you feel truly rested, and when could you make time for it this week?",
+          "questionIds": [
+            "family-2-q1",
+            "family-2-q2",
+            "family-2-q3",
+            "family-2-q4",
+            "family-2-q5"
+          ],
+          "family": {
+            "ages": "About 6–11, with a parent",
+            "minutes": "5–10 minutes",
+            "parentIntro": "Busy weeks can leave the whole family tired. This lesson shows that God built rest into the world from the very beginning, not because he was tired, but as a gift for us. Read the passages aloud together, then talk through two or three of the questions below. There are no wrong answers in the talk-together part. This week, try the activity: plan one unhurried family rest time together and keep it.",
+            "safetyNote": "Rest is a gift, never a punishment. If your child often seems too worried, scared or upset to rest or sleep, gently ask about it. Tell your child plainly: if anything is keeping you from feeling safe, at home, at school or anywhere else, you can always tell me, or another trusted adult such as a teacher, a pastor or a relative. You will never be in trouble for asking for help.",
+            "discussion": [
+              "God wasn’t tired, but he still stopped and rested. Why do you think he did that?",
+              "What makes you feel tired or rushed during the week?",
+              "Jesus said the Sabbath was made for people. What do you think a day of rest could do for our family?",
+              "What are some ways to rest that aren’t just sleeping? Which one do you like best?"
+            ],
+            "activity": {
+              "title": "Plan a family rest time",
+              "intro": "Choose a few hours this week to stop and rest together. Keep it simple and unhurried. The goal is not a perfect day, but time to slow down and enjoy God and each other.",
+              "steps": [
+                "Choose: pick a time together and put it on the calendar.",
+                "Stop: set chores, homework and screens aside for that time.",
+                "Enjoy: do restful things together, such as a walk outside, a slow meal, a game, reading or naps.",
+                "Thank: before it ends, each person names one thing they are thankful to God for."
+              ],
+              "followUp": "Afterward, ask: How did you feel during our rest time? What would you like to do again?"
+            },
+            "prayer": "God, thank you for making a day of rest and for taking care of us. Help us stop, slow down and trust you. Thank you, Jesus, for giving rest to everyone who is tired. Amen."
+          },
+          "review": {
+            "status": "approved",
+            "reviewer": "Allen Rogers",
+            "reviewedAt": "2026-12-01"
+          }
+        }
+      ]
+    }
   ]
 }

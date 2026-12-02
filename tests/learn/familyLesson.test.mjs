@@ -1,4 +1,4 @@
-// Family lesson draft (content/learn/drafts/family.json) and the family-session rules.
+// Family lessons (approved 2026-12-01, shipped in public/data/topics_en_v1.json) and the family-session rules.
 // Run: npm run test:learn
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -7,13 +7,14 @@ import path from 'node:path';
 import Database from 'better-sqlite3';
 import * as C from '../../src/lib/learn/content.ts';
 
-const DRAFT = JSON.parse(fs.readFileSync('content/learn/drafts/family.json', 'utf8'));
 const SHIPPED = JSON.parse(fs.readFileSync('public/data/topics_en_v1.json', 'utf8'));
 const PACK = JSON.parse(fs.readFileSync('public/packs/trivia_core_en_v1.json', 'utf8'));
-const lesson = DRAFT.topics.find((t) => t.id === 'family').lessons.find((l) => l.id === 'family-1');
+const FAMILY = SHIPPED.topics.find((t) => t.id === 'family');
+const FAMILY_QS = PACK.questions.filter((q) => q.id.startsWith('family-'));
+const lesson = FAMILY.lessons.find((l) => l.id === 'family-1');
 
 const BOOKS = { Genesis: 1, Exodus: 2, Deuteronomy: 5, Isaiah: 23, Matthew: 40, Mark: 41, Luke: 42, Ephesians: 49 };
-const sabbath = DRAFT.topics.find((t) => t.id === 'family').lessons.find((l) => l.id === 'family-2');
+const sabbath = FAMILY.lessons.find((l) => l.id === 'family-2');
 const db = new Database(path.join(process.cwd(), 'db', 'web.sqlite'), { readonly: true });
 const verse = db.prepare('SELECT text FROM verses WHERE book_id = ? AND chapter = ? AND number = ?');
 function parse(ref) {
@@ -34,10 +35,11 @@ const inPassage = (ref, l = lesson) => {
   });
 };
 
-test('the family lesson is a draft and is not in the shipped Learn file', () => {
-  assert.equal(lesson.review.status, 'draft');
-  assert.ok(!SHIPPED.topics.some((t) => t.id === 'family'), 'family topic must not ship before approval');
-  assert.ok(!SHIPPED.topics.flatMap((t) => t.lessons).some((l) => l.id === 'family-1'));
+test('the family lesson is approved and its check questions are in the trivia pack', () => {
+  assert.equal(lesson.review.status, 'approved');
+  assert.ok(lesson.review.reviewer && /^\d{4}-\d{2}-\d{2}$/.test(lesson.review.reviewedAt));
+  const bank = new Set(PACK.questions.map((q) => q.id));
+  for (const id of lesson.questionIds) assert.ok(bank.has(id), id);
 });
 
 test('the family session is complete and has the trusted-adult safety note', () => {
@@ -59,7 +61,7 @@ test('familySessionProblems flags a missing safety note, too many questions and 
 });
 
 test('discussion is kept apart from scoring: the check uses only the five quiz questions', () => {
-  const qs = new Map(DRAFT.questions.map((q) => [q.id, q]));
+  const qs = new Map(FAMILY_QS.map((q) => [q.id, q]));
   const check = C.selectCheckQuestions(lesson, qs);
   assert.equal(check.length, C.CHECK_SIZE);
   const checkText = check.map((q) => q.text).join(' ');
@@ -67,18 +69,18 @@ test('discussion is kept apart from scoring: the check uses only the five quiz q
 });
 
 test('every check question has one valid answer and cites a verse inside the lesson passages', () => {
-  for (const q of DRAFT.questions) {
+  for (const q of FAMILY_QS) {
     assert.ok(q.correctIndex >= 0 && q.correctIndex < q.options.length, q.id);
     assert.equal(new Set(q.options).size, q.options.length, `${q.id}: duplicate options`);
-    const owner = DRAFT.topics.flatMap((t) => t.lessons).find((l) => l.questionIds.includes(q.id));
+    const owner = SHIPPED.topics.flatMap((t) => t.lessons).find((l) => l.questionIds.includes(q.id));
     assert.ok(owner, `${q.id}: not used by any lesson`);
     assert.ok(inPassage(q.refStart, owner) && inPassage(q.refEnd, owner), `${q.id}: ${q.refStart} is outside the passages`);
-    assert.ok(!PACK.questions.some((p) => p.id === q.id), `${q.id}: id already used in the pack`);
+    assert.equal(PACK.questions.filter((p) => p.id === q.id).length, 1, `${q.id}: id must appear exactly once in the pack`);
   }
 });
 
 test('check answers are supported by the WEB text they cite', () => {
-  const byId = new Map(DRAFT.questions.map((q) => [q.id, q]));
+  const byId = new Map(FAMILY_QS.map((q) => [q.id, q]));
   const textOf = (q) => passageText({ start: q.refStart, end: q.refEnd }).toLowerCase();
   assert.match(textOf(byId.get('family-1-q1')), /twelve years old/);
   assert.match(textOf(byId.get('family-1-q2')), /in the temple/);
@@ -141,15 +143,16 @@ test('listen-all script: Scripture, explanation and family parts in order; paren
 
 // ---- Sabbath and rest (family-2) ----
 
-test('the Sabbath lesson is a complete draft family session', () => {
-  assert.equal(sabbath.review.status, 'draft');
+test('the Sabbath lesson is an approved, complete family session', () => {
+  assert.equal(sabbath.review.status, 'approved');
   assert.deepEqual(C.familySessionProblems(sabbath.family), []);
   assert.equal(sabbath.questionIds.length, C.CHECK_SIZE);
-  assert.ok(!SHIPPED.topics.flatMap((t) => t.lessons).some((l) => l.id === 'family-2'));
+  const bank = new Set(PACK.questions.map((q) => q.id));
+  for (const id of sabbath.questionIds) assert.ok(bank.has(id), id);
 });
 
 test('Sabbath check answers are supported by the WEB text they cite', () => {
-  const byId = new Map(DRAFT.questions.map((q) => [q.id, q]));
+  const byId = new Map(FAMILY_QS.map((q) => [q.id, q]));
   const textOf = (id) => { const q = byId.get(id); return passageText({ start: q.refStart, end: q.refEnd }); };
   assert.match(textOf('family-2-q1'), /rested on the seventh day/);
   assert.match(textOf('family-2-q2'), /blessed the seventh day, and made it holy/);
@@ -179,7 +182,7 @@ test('the Sabbath lesson presents rest as a gift and names that Christians diffe
 
 test('listen-all never reads a chapter:verse as a time ("Isaiah 40 hours 28")', async () => {
   const L = await import('../../src/lib/learn/listenScript.ts');
-  for (const l of DRAFT.topics.find((t) => t.id === 'family').lessons) {
+  for (const l of FAMILY.lessons) {
     const script = L.lessonListenScript(l, {});
     for (const s of script) assert.ok(!/\d:\d/.test(s.text), `${l.id} ${s.section}: ${s.text.slice(0, 80)}`);
   }

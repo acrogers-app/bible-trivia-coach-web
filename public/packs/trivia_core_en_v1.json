@@ -183364,6 +183364,206 @@
       "playful": false,
       "sourceType": "scripture",
       "correctIndex": 2
+    },
+    {
+      "id": "family-1-q1",
+      "difficulty": "easy",
+      "category": "Gospels",
+      "playful": false,
+      "sourceType": "scripture",
+      "learnMore": "",
+      "sources": [],
+      "text": "In Luke 2, how old was Jesus when his family went up to Jerusalem for the Passover?",
+      "options": [
+        "Eight",
+        "Twelve",
+        "Fifteen",
+        "Thirty"
+      ],
+      "correctIndex": 1,
+      "explanation": "Luke 2:42 says he was twelve years old.",
+      "refStart": "Luke 2:42",
+      "refEnd": "Luke 2:42"
+    },
+    {
+      "id": "family-1-q2",
+      "difficulty": "easy",
+      "category": "Gospels",
+      "playful": false,
+      "sourceType": "scripture",
+      "learnMore": "",
+      "sources": [],
+      "text": "Where did Mary and Joseph find Jesus after three days?",
+      "options": [
+        "At the market",
+        "In the temple",
+        "In a boat on the lake",
+        "At a friend's house in Nazareth"
+      ],
+      "correctIndex": 1,
+      "explanation": "Luke 2:46 says they found him in the temple, sitting among the teachers.",
+      "refStart": "Luke 2:46",
+      "refEnd": "Luke 2:46"
+    },
+    {
+      "id": "family-1-q3",
+      "difficulty": "easy",
+      "category": "Gospels",
+      "playful": false,
+      "sourceType": "scripture",
+      "learnMore": "",
+      "sources": [],
+      "text": "What was Jesus doing with the teachers in the temple?",
+      "options": [
+        "Listening to them and asking them questions",
+        "Selling doves",
+        "Writing a letter",
+        "Sleeping"
+      ],
+      "correctIndex": 0,
+      "explanation": "Luke 2:46 says he was both listening to them and asking them questions.",
+      "refStart": "Luke 2:46",
+      "refEnd": "Luke 2:46"
+    },
+    {
+      "id": "family-1-q4",
+      "difficulty": "easy",
+      "category": "Gospels",
+      "playful": false,
+      "sourceType": "scripture",
+      "learnMore": "",
+      "sources": [],
+      "text": "According to Luke 2:52, Jesus increased in what?",
+      "options": [
+        "Wealth and power",
+        "Wisdom and stature",
+        "Fame and riches",
+        "Speed only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Luke 2:52 says Jesus increased in wisdom and stature, and in favor with God and men.",
+      "refStart": "Luke 2:52",
+      "refEnd": "Luke 2:52"
+    },
+    {
+      "id": "family-1-q5",
+      "difficulty": "easy",
+      "category": "Law",
+      "playful": false,
+      "sourceType": "scripture",
+      "learnMore": "",
+      "sources": [],
+      "text": "In Deuteronomy 6:7, when are parents told to talk about God's words?",
+      "options": [
+        "Only on the Sabbath",
+        "Only at the temple",
+        "At home, on the road, at bedtime and in the morning",
+        "Only once a year"
+      ],
+      "correctIndex": 2,
+      "explanation": "Deuteronomy 6:7 names sitting in the house, walking by the way, lying down and rising up.",
+      "refStart": "Deuteronomy 6:7",
+      "refEnd": "Deuteronomy 6:7"
+    },
+    {
+      "id": "family-2-q1",
+      "difficulty": "easy",
+      "category": "Law",
+      "playful": false,
+      "sourceType": "scripture",
+      "learnMore": "",
+      "sources": [],
+      "text": "In Genesis 2:2, on which day did God rest from all his work?",
+      "options": [
+        "The first day",
+        "The third day",
+        "The sixth day",
+        "The seventh day"
+      ],
+      "correctIndex": 3,
+      "explanation": "Genesis 2:2 says he rested on the seventh day from all his work.",
+      "refStart": "Genesis 2:2",
+      "refEnd": "Genesis 2:2"
+    },
+    {
+      "id": "family-2-q2",
+      "difficulty": "easy",
+      "category": "Law",
+      "playful": false,
+      "sourceType": "scripture",
+      "learnMore": "",
+      "sources": [],
+      "text": "What did God do to the seventh day in Genesis 2:3?",
+      "options": [
+        "He forgot about it",
+        "He blessed it and made it holy",
+        "He made it shorter",
+        "He gave it to the animals"
+      ],
+      "correctIndex": 1,
+      "explanation": "Genesis 2:3 says God blessed the seventh day and made it holy.",
+      "refStart": "Genesis 2:3",
+      "refEnd": "Genesis 2:3"
+    },
+    {
+      "id": "family-2-q3",
+      "difficulty": "easy",
+      "category": "Law",
+      "playful": false,
+      "sourceType": "scripture",
+      "learnMore": "",
+      "sources": [],
+      "text": "According to Exodus 20:10, who was to rest on the Sabbath?",
+      "options": [
+        "Only the priests",
+        "Only the parents",
+        "Everyone in the household, including servants, animals and visitors",
+        "Only the children"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exodus 20:10 names you, your son and daughter, your servants, your livestock and the stranger within your gates.",
+      "refStart": "Exodus 20:10",
+      "refEnd": "Exodus 20:10"
+    },
+    {
+      "id": "family-2-q4",
+      "difficulty": "easy",
+      "category": "Law",
+      "playful": false,
+      "sourceType": "scripture",
+      "learnMore": "",
+      "sources": [],
+      "text": "What reason does Exodus 20:11 give for the Sabbath?",
+      "options": [
+        "The LORD made heaven and earth in six days and rested the seventh day",
+        "The people were too tired to work",
+        "It was a holiday for the king",
+        "It was the only day it didn’t rain"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exodus 20:11 points back to creation: in six days the LORD made heaven and earth, and rested the seventh day.",
+      "refStart": "Exodus 20:11",
+      "refEnd": "Exodus 20:11"
+    },
+    {
+      "id": "family-2-q5",
+      "difficulty": "easy",
+      "category": "Gospels",
+      "playful": false,
+      "sourceType": "scripture",
+      "learnMore": "",
+      "sources": [],
+      "text": "In Mark 2:27, Jesus said the Sabbath was made for whom?",
+      "options": [
+        "For the priests",
+        "For people (man)",
+        "For the Pharisees",
+        "For the angels"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jesus said, “The Sabbath was made for man, not man for the Sabbath.”",
+      "refStart": "Mark 2:27",
+      "refEnd": "Mark 2:27"
     }
   ]
 }
