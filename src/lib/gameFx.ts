@@ -51,7 +51,7 @@ export const VERSION_SEEN_KEY = 'bible-version-seen';
  * In-app "What's New" popup. Shown once per device for each WHATS_NEW_VERSION (exact match on
  * the saved value). Bump it only when the popup text changes, not for every patch.
  */
-export const WHATS_NEW_VERSION = '1.2.7';
+export const WHATS_NEW_VERSION = '1.2.8';
 export const WHATS_NEW_SEEN_KEY = 'bible-whats-new-seen';
 export const FAMILY_SAFETY_SEEN_KEY = 'bible-family-safety-seen';
 export const PLAYER_NAME_KEY = 'bible-player-name';

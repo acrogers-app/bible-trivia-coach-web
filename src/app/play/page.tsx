@@ -3186,6 +3186,15 @@ function WhatsNewModal() {
       <div className="btc-modal">
         <h3>🎉 What&apos;s New in {WHATS_NEW_VERSION}</h3>
         <div className="btc-modal-row">
+          <span className="icon">👨‍👩‍👧</span>
+          <span>
+            <strong>Family lessons</strong>
+            <br />
+            Two new Learn lessons to read with your child: &ldquo;Growing in wisdom&rdquo; and
+            &ldquo;Why God made a day of rest.&rdquo;
+          </span>
+        </div>
+        <div className="btc-modal-row">
           <span className="icon">🎓</span>
           <span>
             <strong>Learn</strong>
